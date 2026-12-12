@@ -1,0 +1,42 @@
+\RequirePackage{fix-cm}
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=1.6cm]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{helvet}
+\usepackage{xcolor}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,positioning,calc,shapes.geometric}
+
+\pagestyle{empty}
+\begin{document}
+\section*{Fig. 1 -- System Architecture}
+\noindent\input{fig1_architecture.tex}
+
+\vspace{1.0cm}
+\section*{Fig. 2 -- Provider Service Outcomes}
+\noindent\input{fig2_provider_service.tex}
+
+\clearpage
+\section*{Fig. 3 -- Exclusivity, Admission, and Safety Frontier}
+\noindent\input{fig3_tradeoff.tex}
+
+\vspace{1.0cm}
+\section*{Fig. 4 -- Fixed-Wait Pareto Frontier}
+\begin{minipage}{0.48\textwidth}
+\input{fig4_pareto.tex}
+\end{minipage}
+
+\clearpage
+\section*{Fig. 5 -- Speed Crossover and Approach Trajectories}
+\noindent\input{fig5_phase_and_speed.tex}
+
+\vspace{1.0cm}
+\section*{Fig. 6 -- Execution, Host Latency, and Fault Replay}
+\noindent\input{fig6_faults.tex}
+
+\clearpage
+\section*{Fig. S1 -- Timing Window Separation}
+\begin{center}
+\input{figS1_timing_window.tex}
+\end{center}
+\end{document}
