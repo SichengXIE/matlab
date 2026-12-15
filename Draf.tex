@@ -1,4 +1,4 @@
-.% !TeX program = pdflatex
+% !TeX program = pdflatex
 \RequirePackage{fix-cm}
 \documentclass[journal]{IEEEtran}
 \usepackage[T1]{fontenc}
@@ -1182,9 +1182,7 @@ Paired \(\pm 1\) ms boundary checks at 6, 8, and 10 m/s (18 pairs) admit permits
 \label{sec:discussion}
 This work demonstrates why cross-domain quantum authorization and onboard corridor admission require coordinated design. Because physical erasure and channel noise force token length \(n\) to trade exclusivity against availability, fixed aircraft timeouts transmit token-layer losses directly into physical boundary breaches (or permanently sacrifice half of mission admissions under conservative thresholds). Binding state-driven revocation to a persistent monotonic aircraft epoch decouples physical stopping safety from upstream permit availability under declared bounds, raising the zero-reach admission frontier nearly twofold across every tested \((n,\ell,\text{QBER})\) operating point while keeping quantum hardware entirely ground-side.
 
-Our extended stress analysis highlights two practical design lessons for airspace and avionics engineers. First, online stopping-margin feedback outperforms matched per-class lookup tables whenever approach speed fluctuates or navigation is biased, and absorbs continuous first-order braking-actuator lag within the declared stopping reserve. Second, post-receipt geometric vetoes expose an explicit coupling between navigation uncertainty and corridor geometry: enforcing \eqref{eq:entry_envelope} strictly onboard on a fixed undersized \([-5,5]\) m gate closes all residual reaches at a 42.4\% admission penalty (361 to 208), whereas airspace authorities sizing entry gates via \(W_G\ge 2e_x+2v^+\tau_n^+\) (\([-6.5,6.5]\) m here) allow zero-reach admission without losing high-speed approaches. Extending the same stopping envelope to continuous command scaling during waiting---as explored in one-dimensional command-governor filters---provides a natural path for future closed-loop optimization.
-
-# leave to Yuanrui Guo
+Our extended stress analysis highlights two practical design lessons for airspace and avionics engineers. First, online stopping-margin feedback outperforms matched per-class lookup tables whenever approach speed fluctuates or navigation is biased, and absorbs continuous first-order braking-actuator lag within the declared stopping reserve. Second, post-receipt geometric vetoes expose an explicit coupling between navigation uncertainty and corridor geometry: enforcing \eqref{eq:entry_envelope} strictly onboard on a fixed undersized \([-5,5]\) m gate closes all residual reaches at a 42.4\% admission penalty (361 to 208), whereas airspace authorities sizing entry gates via \(W_G\ge 2e_x+2v^+\tau_n^+\) (\([-6.5,6.5]\) m here) allow zero-reach admission without losing high-speed approaches. Extending the same stopping envelope to continuous command scaling during waiting---as explored in one-dimensional command-governor filters~\cite{balachandran2018} (illustrated in Supplementary Section~\ref{SM-sec:command_governor})---provides a natural path for future closed-loop optimization.
 
 \emph{Limitations and deployment validation.}
 Several validation boundaries remain between the present software-and-model evidence and flight qualification. First, although Table~\ref{tab:stress} extends beyond constant-velocity dynamics to variable speed, navigation bias, and first-order actuator lag, full six-degree-of-freedom autopilot dynamics (e.g., PX4 software-in-the-loop or hardware-in-the-loop flight tests in 3D wind fields) remain future work. Second, our 36 software probes measure durable SQLite/Ed25519 latency on a macOS ARM64 host, while scheduling interference is evaluated via a discrete preemptive model; target-platform worst-case execution time on a real-time kernel (such as Linux \texttt{PREEMPT\_RT} or certified ARINC~653 IMA partitions) and power-loss journal recovery require hardware qualification. Third, while Proposition~\ref{prop:threshold} establishes a rigorous finite-size coherent-attack upper bound up to the asymptotic (\(n\to\infty\)) QBER threshold of 7.32\% and our sweep spans \(\ell\in\{0,0.001,0.005,0.01\}\), physical verification of optical-memory retention and multi-photon side-channel countermeasures~\cite{bozzio2021,schiansky2023} over operational presentation windows remains an experimental requirement at the ground photonic terminal.
@@ -1567,7 +1565,7 @@ Sicheng Xie\textsuperscript{1,2}, Yuanrui Guo\textsuperscript{3}, Yiming You\tex
 \fi
 \end{center}
 
-\noindent This supplement derives the zero-error and noise-tolerant threshold token bounds and their propagation to two independent domain starts. It develops response closure, domain-bound provenance, local durable execution, timeout and state-driven revocation, and the probability, statistical, and trajectory calculations used in the evaluation. Sections~S1--S10 present the provider-game, physical-channel, timing, and execution derivations (including a slot-second quota replay supporting the capacity-oversubscription interpretation). Section~S11 details the state-driven gate, $(n,\ell,\mathrm{QBER})$ composition, prospective entry-envelope guards, and actuator-ramp sensitivity evaluation.
+\noindent This supplement derives the zero-error and noise-tolerant threshold token bounds and their propagation to two independent domain starts. It develops response closure, domain-bound provenance, local durable execution, timeout and state-driven revocation, and the probability, statistical, and trajectory calculations used in the evaluation. Sections~S1--S10 present the provider-game, physical-channel, timing, and execution derivations (including a slot-second quota replay supporting the capacity-oversubscription interpretation). Section~S11 details the state-driven gate, $(n,\ell,\mathrm{QBER})$ composition, prospective entry-envelope guards, and actuator-ramp sensitivity evaluation. Section~S12 illustrates a continuous one-dimensional command-governor extension.
 
 \subsection*{Supplementary contents}
 \noindent\hyperref[SM-sec:chain]{\ref*{SM-sec:chain}\quad Evidence Chain and Notation}\dotfill\pageref{SM-sec:chain}\par
@@ -2732,6 +2730,9 @@ Unmod.\ ramp & 462, 402+18 & 207, 78+9 & 407, 42+10 & 345, 0+6 & 200, 0 & 361, 0
 \end{tabular}
 \end{table}
 
+\subsection{Reproducibility}
+From the \code{quantum\_avionics/} directory, \code{make check} validates all frozen archives and SHA-256 digests, \code{make replay} regenerates \code{data/new\_results.json}, \code{make extended} reproduces the SDP threshold verification, \((n,\ell,\mathrm{QBER})\) sweeps, lookup baselines, prospective entry guards, and actuator-ramp stress matrix in \code{data/extended\_results.json}, and \code{make nature-figures} regenerates all standalone vector TikZ figures. The companion script \code{run\_geofence\_1d.m} reproduces the continuous command-governor comparison in Section~\ref{SM-sec:command_governor}.
+
 \section{Continuous One-Dimensional Command-Governor Extension}
 \label{SM-sec:command_governor}
 \subsection{Speed Limit and Predictive Command Scaling}
@@ -2993,13 +2994,13 @@ Without scaling, the vehicle crosses the boundary at \(5.1544\,\mathrm{s}\) by l
 \end{scope}
 \end{tikzpicture}%
 }
-\caption{The boundary is at \(d=0\). At \(6\,\mathrm{s}\), the input drops to zero and \(\gamma_k\) returns to unity as the vehicle coasts.}
+\caption{One-dimensional predictive command-governor comparison from \code{run\_geofence\_1d.m}. The boundary is at \(d=0\). At \(6\,\mathrm{s}\), the input drops to zero and \(\gamma_k\) returns to unity as the vehicle coasts.}
 \label{SM-fig:gov1d}
 \end{figure}
 
 \begin{table}[!htbp]
 \centering
-\normalsize
+\small
 \caption{One-dimensional geofence comparison over \(20\,\mathrm{s}\).}
 \label{SM-tab:gov1d}
 
@@ -3012,9 +3013,5 @@ Governed & None & \(0.6515\) & \(0.1282\) & \(1.66\times10^{-4}\) \\
 \bottomrule
 \end{tabular*}
 \end{table}
-
-
-\subsection{Reproducibility}
-From the \code{quantum\_avionics/} directory, \code{make check} validates all frozen archives and SHA-256 digests, \code{make replay} regenerates \code{data/new\_results.json}, \code{make extended} reproduces the SDP threshold verification, \((n,\ell,\mathrm{QBER})\) sweeps, lookup baselines, prospective entry guards, and actuator-ramp stress matrix in \code{data/extended\_results.json}, and \code{make nature-figures} regenerates all standalone vector TikZ figures.
 
 \end{document}
