@@ -1,0 +1,87 @@
+{
+  "scope": "Two domain abstractions; the detailed local crash/epoch proof is reused compositionally.",
+  "soundness_obligation": "Every concrete start projects to INTENT->START with its own authenticated ACCEPT; recovery never projects to a new start.",
+  "normal": {
+    "states": 196,
+    "transitions": 448,
+    "mutation": "NONE",
+    "at_most_one_accept": false,
+    "provenance_violation": null,
+    "dual_start_trace": [
+      "V0:ACCEPT",
+      "E0:RECEIVE_FROM_V0",
+      "E0:COMMIT_INTENT",
+      "E0:START",
+      "V1:ACCEPT",
+      "E1:RECEIVE_FROM_V1",
+      "E1:COMMIT_INTENT",
+      "E1:START"
+    ],
+    "max_local_starts": 1
+  },
+  "one_accept": {
+    "states": 96,
+    "transitions": 208,
+    "mutation": "NONE",
+    "at_most_one_accept": true,
+    "provenance_violation": null,
+    "dual_start_trace": null,
+    "max_local_starts": 1
+  },
+  "mutations": [
+    {
+      "states": 96,
+      "transitions": 208,
+      "mutation": "NO_DOMAIN_CHECK",
+      "at_most_one_accept": true,
+      "provenance_violation": null,
+      "dual_start_trace": null,
+      "max_local_starts": 1
+    },
+    {
+      "states": 416,
+      "transitions": 1048,
+      "mutation": "FOREIGN_PROVENANCE",
+      "at_most_one_accept": true,
+      "provenance_violation": [
+        "V0:ACCEPT",
+        "E1:RECEIVE_FROM_V0",
+        "E1:COMMIT_INTENT",
+        "E1:START"
+      ],
+      "dual_start_trace": [
+        "V0:ACCEPT",
+        "E0:RECEIVE_FROM_V0",
+        "E0:COMMIT_INTENT",
+        "E0:START",
+        "E1:RECEIVE_FROM_V0",
+        "E1:COMMIT_INTENT",
+        "E1:START"
+      ],
+      "max_local_starts": 1
+    },
+    {
+      "states": 384,
+      "transitions": 860,
+      "mutation": "NO_ACCEPT_GUARD",
+      "at_most_one_accept": true,
+      "provenance_violation": [
+        "V0:REJECT",
+        "E0:RECEIVE_FROM_V0",
+        "E0:COMMIT_INTENT",
+        "E0:START"
+      ],
+      "dual_start_trace": [
+        "V0:REJECT",
+        "E0:RECEIVE_FROM_V0",
+        "E0:COMMIT_INTENT",
+        "E0:START",
+        "V1:REJECT",
+        "E1:RECEIVE_FROM_V1",
+        "E1:COMMIT_INTENT",
+        "E1:START"
+      ],
+      "max_local_starts": 1
+    }
+  ]
+}

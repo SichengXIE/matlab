@@ -1,0 +1,9 @@
+min_grid_wait_s,max_grid_wait_s,matching_grid_settings,dominated_by_state,boundary_reaches,admissions,assigned,admission_pct
+5.05,5.25,5,True,0,216,1152,18.75
+7.05,7.05,1,True,72,288,1152,25.0
+9.05,9.3,6,True,231,360,1152,31.25
+10.55,10.8,6,False,300,432,1152,37.5
+12.1,12.15,2,False,333,588,1152,51.04166667
+13.05,13.45,9,False,354,636,1152,55.20833333
+15.05,15.2,4,False,402,660,1152,57.29166667
+16.55,16.8,6,False,420,684,1152,59.375

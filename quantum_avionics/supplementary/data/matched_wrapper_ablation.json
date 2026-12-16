@@ -1,0 +1,375 @@
+{
+  "status": "DETERMINISTIC_MATCHED_WRAPPER_REANALYSIS",
+  "source_run": "run_003",
+  "original_counts_reproduced": true,
+  "trials_per_configuration": 200000,
+  "replications": [
+    {
+      "replication": 0,
+      "untimed_copyable": 7655,
+      "timed_copyable": 3411,
+      "timed_quantum_reference": 27
+    },
+    {
+      "replication": 1,
+      "untimed_copyable": 7712,
+      "timed_copyable": 3574,
+      "timed_quantum_reference": 31
+    },
+    {
+      "replication": 2,
+      "untimed_copyable": 7676,
+      "timed_copyable": 3350,
+      "timed_quantum_reference": 21
+    },
+    {
+      "replication": 3,
+      "untimed_copyable": 7672,
+      "timed_copyable": 3548,
+      "timed_quantum_reference": 31
+    },
+    {
+      "replication": 4,
+      "untimed_copyable": 7641,
+      "timed_copyable": 3456,
+      "timed_quantum_reference": 22
+    },
+    {
+      "replication": 5,
+      "untimed_copyable": 7666,
+      "timed_copyable": 3504,
+      "timed_quantum_reference": 31
+    },
+    {
+      "replication": 6,
+      "untimed_copyable": 7612,
+      "timed_copyable": 3510,
+      "timed_quantum_reference": 29
+    },
+    {
+      "replication": 7,
+      "untimed_copyable": 7752,
+      "timed_copyable": 3471,
+      "timed_quantum_reference": 24
+    },
+    {
+      "replication": 8,
+      "untimed_copyable": 7666,
+      "timed_copyable": 3514,
+      "timed_quantum_reference": 22
+    },
+    {
+      "replication": 9,
+      "untimed_copyable": 7656,
+      "timed_copyable": 3530,
+      "timed_quantum_reference": 30
+    },
+    {
+      "replication": 10,
+      "untimed_copyable": 7640,
+      "timed_copyable": 3516,
+      "timed_quantum_reference": 19
+    },
+    {
+      "replication": 11,
+      "untimed_copyable": 7692,
+      "timed_copyable": 3477,
+      "timed_quantum_reference": 25
+    },
+    {
+      "replication": 12,
+      "untimed_copyable": 7706,
+      "timed_copyable": 3430,
+      "timed_quantum_reference": 19
+    },
+    {
+      "replication": 13,
+      "untimed_copyable": 7676,
+      "timed_copyable": 3443,
+      "timed_quantum_reference": 27
+    },
+    {
+      "replication": 14,
+      "untimed_copyable": 7713,
+      "timed_copyable": 3485,
+      "timed_quantum_reference": 21
+    },
+    {
+      "replication": 15,
+      "untimed_copyable": 7744,
+      "timed_copyable": 3521,
+      "timed_quantum_reference": 25
+    },
+    {
+      "replication": 16,
+      "untimed_copyable": 7608,
+      "timed_copyable": 3454,
+      "timed_quantum_reference": 28
+    },
+    {
+      "replication": 17,
+      "untimed_copyable": 7715,
+      "timed_copyable": 3414,
+      "timed_quantum_reference": 29
+    },
+    {
+      "replication": 18,
+      "untimed_copyable": 7684,
+      "timed_copyable": 3536,
+      "timed_quantum_reference": 16
+    },
+    {
+      "replication": 19,
+      "untimed_copyable": 7740,
+      "timed_copyable": 3462,
+      "timed_quantum_reference": 26
+    }
+  ],
+  "rows": [
+    {
+      "scheme": "untimed_copyable",
+      "sync_delay_ms": 0,
+      "dual_count": 0,
+      "trials": 200000,
+      "rate": 0.0,
+      "wilson_95": [
+        0.0,
+        1.9206925190409658e-05
+      ]
+    },
+    {
+      "scheme": "timed_copyable",
+      "sync_delay_ms": 0,
+      "dual_count": 0,
+      "trials": 200000,
+      "rate": 0.0,
+      "wilson_95": [
+        0.0,
+        1.9206925190409658e-05
+      ]
+    },
+    {
+      "scheme": "timed_quantum_reference",
+      "sync_delay_ms": 0,
+      "dual_count": 0,
+      "trials": 200000,
+      "rate": 0.0,
+      "wilson_95": [
+        0.0,
+        1.9206925190409658e-05
+      ]
+    },
+    {
+      "scheme": "untimed_copyable",
+      "sync_delay_ms": 100,
+      "dual_count": 51092,
+      "trials": 200000,
+      "rate": 0.25546,
+      "wilson_95": [
+        0.2535533667355506,
+        0.25737602698742157
+      ]
+    },
+    {
+      "scheme": "timed_copyable",
+      "sync_delay_ms": 100,
+      "dual_count": 69606,
+      "trials": 200000,
+      "rate": 0.34803,
+      "wilson_95": [
+        0.34594529866007095,
+        0.3501205390927714
+      ]
+    },
+    {
+      "scheme": "timed_quantum_reference",
+      "sync_delay_ms": 100,
+      "dual_count": 503,
+      "trials": 200000,
+      "rate": 0.002515,
+      "wilson_95": [
+        0.0023048389088961728,
+        0.0027442714054605293
+      ]
+    },
+    {
+      "scheme": "untimed_copyable",
+      "sync_delay_ms": 500,
+      "dual_count": 153626,
+      "trials": 200000,
+      "rate": 0.76813,
+      "wilson_95": [
+        0.7662752822701812,
+        0.7699744178241162
+      ]
+    },
+    {
+      "scheme": "timed_copyable",
+      "sync_delay_ms": 500,
+      "dual_count": 69606,
+      "trials": 200000,
+      "rate": 0.34803,
+      "wilson_95": [
+        0.34594529866007095,
+        0.3501205390927714
+      ]
+    },
+    {
+      "scheme": "timed_quantum_reference",
+      "sync_delay_ms": 500,
+      "dual_count": 503,
+      "trials": 200000,
+      "rate": 0.002515,
+      "wilson_95": [
+        0.0023048389088961728,
+        0.0027442714054605293
+      ]
+    },
+    {
+      "scheme": "untimed_copyable",
+      "sync_delay_ms": 1000,
+      "dual_count": 153626,
+      "trials": 200000,
+      "rate": 0.76813,
+      "wilson_95": [
+        0.7662752822701812,
+        0.7699744178241162
+      ]
+    },
+    {
+      "scheme": "timed_copyable",
+      "sync_delay_ms": 1000,
+      "dual_count": 69606,
+      "trials": 200000,
+      "rate": 0.34803,
+      "wilson_95": [
+        0.34594529866007095,
+        0.3501205390927714
+      ]
+    },
+    {
+      "scheme": "timed_quantum_reference",
+      "sync_delay_ms": 1000,
+      "dual_count": 503,
+      "trials": 200000,
+      "rate": 0.002515,
+      "wilson_95": [
+        0.0023048389088961728,
+        0.0027442714054605293
+      ]
+    },
+    {
+      "scheme": "untimed_copyable",
+      "sync_delay_ms": 3000,
+      "dual_count": 153626,
+      "trials": 200000,
+      "rate": 0.76813,
+      "wilson_95": [
+        0.7662752822701812,
+        0.7699744178241162
+      ]
+    },
+    {
+      "scheme": "timed_copyable",
+      "sync_delay_ms": 3000,
+      "dual_count": 69606,
+      "trials": 200000,
+      "rate": 0.34803,
+      "wilson_95": [
+        0.34594529866007095,
+        0.3501205390927714
+      ]
+    },
+    {
+      "scheme": "timed_quantum_reference",
+      "sync_delay_ms": 3000,
+      "dual_count": 503,
+      "trials": 200000,
+      "rate": 0.002515,
+      "wilson_95": [
+        0.0023048389088961728,
+        0.0027442714054605293
+      ]
+    },
+    {
+      "scheme": "untimed_copyable",
+      "sync_delay_ms": 10000,
+      "dual_count": 153626,
+      "trials": 200000,
+      "rate": 0.76813,
+      "wilson_95": [
+        0.7662752822701812,
+        0.7699744178241162
+      ]
+    },
+    {
+      "scheme": "timed_copyable",
+      "sync_delay_ms": 10000,
+      "dual_count": 69606,
+      "trials": 200000,
+      "rate": 0.34803,
+      "wilson_95": [
+        0.34594529866007095,
+        0.3501205390927714
+      ]
+    },
+    {
+      "scheme": "timed_quantum_reference",
+      "sync_delay_ms": 10000,
+      "dual_count": 503,
+      "trials": 200000,
+      "rate": 0.002515,
+      "wilson_95": [
+        0.0023048389088961728,
+        0.0027442714054605293
+      ]
+    }
+  ],
+  "at_sync_1000_ms": {
+    "matched_copyable": {
+      "scheme": "timed_copyable",
+      "sync_delay_ms": 1000,
+      "dual_count": 69606,
+      "trials": 200000,
+      "rate": 0.34803,
+      "wilson_95": [
+        0.34594529866007095,
+        0.3501205390927714
+      ]
+    },
+    "quantum_reference": {
+      "scheme": "timed_quantum_reference",
+      "sync_delay_ms": 1000,
+      "dual_count": 503,
+      "trials": 200000,
+      "rate": 0.002515,
+      "wilson_95": [
+        0.0023048389088961728,
+        0.0027442714054605293
+      ]
+    },
+    "untimed_copyable": {
+      "scheme": "untimed_copyable",
+      "sync_delay_ms": 1000,
+      "dual_count": 153626,
+      "trials": 200000,
+      "rate": 0.76813,
+      "wilson_95": [
+        0.7662752822701812,
+        0.7699744178241162
+      ]
+    },
+    "matched_ratio": 138.3817097415507,
+    "paired_replication_bootstrap_ratio_95": [
+      128.94795659730605,
+      150.2003455723542
+    ],
+    "matched_relative_reduction": 0.9927736114702755,
+    "architecture_ratio": 305.4194831013917
+  },
+  "interpretation": "Controlled profile substitution at equal timing and processing cost; not a comparison to every classical architecture. Quantum data are an explicit joint-input reference strategy, not an empirical optimum certificate.",
+  "runtime": {
+    "numpy": "2.4.6",
+    "bootstrap_seed": 20261028
+  }
+}

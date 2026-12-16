@@ -1,0 +1,29 @@
+[
+  {
+    "scenario": "nominal",
+    "model": "PREEMPTIVE_FIXED_PRIORITY_SYNTHETIC",
+    "fcc_completed": 200,
+    "fcc_deadline_misses": 0,
+    "max_fcc_response_ms": 1.5,
+    "aag_dropped_jobs": 0,
+    "assumption_violation_injected": false
+  },
+  {
+    "scenario": "flood_preemptive",
+    "model": "PREEMPTIVE_FIXED_PRIORITY_SYNTHETIC",
+    "fcc_completed": 200,
+    "fcc_deadline_misses": 0,
+    "max_fcc_response_ms": 1.5,
+    "aag_dropped_jobs": 3112,
+    "assumption_violation_injected": false
+  },
+  {
+    "scenario": "shared_blocking_counterexample",
+    "model": "PREEMPTIVE_FIXED_PRIORITY_SYNTHETIC",
+    "fcc_completed": 196,
+    "fcc_deadline_misses": 4,
+    "max_fcc_response_ms": 1.5,
+    "aag_dropped_jobs": 3129,
+    "assumption_violation_injected": true
+  }
+]

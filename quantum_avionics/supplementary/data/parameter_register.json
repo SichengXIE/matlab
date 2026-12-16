@@ -1,0 +1,194 @@
+{
+  "parameters": [
+    {
+      "name": "aircraft",
+      "value": "REF-MR-01-SYNTHETIC",
+      "source": "DECLARED_RESEARCH_ASSUMPTION",
+      "hardware_calibrated": false
+    },
+    {
+      "name": "start_x_m",
+      "value": -120.0,
+      "source": "DECLARED_RESEARCH_ASSUMPTION",
+      "hardware_calibrated": false
+    },
+    {
+      "name": "home_x_m",
+      "value": -150.0,
+      "source": "DECLARED_RESEARCH_ASSUMPTION",
+      "hardware_calibrated": false
+    },
+    {
+      "name": "entry_x_m",
+      "value": 0.0,
+      "source": "DECLARED_RESEARCH_ASSUMPTION",
+      "hardware_calibrated": false
+    },
+    {
+      "name": "finish_x_m",
+      "value": 20.0,
+      "source": "DECLARED_RESEARCH_ASSUMPTION",
+      "hardware_calibrated": false
+    },
+    {
+      "name": "altitude_m",
+      "value": 20.0,
+      "source": "DECLARED_RESEARCH_ASSUMPTION",
+      "hardware_calibrated": false
+    },
+    {
+      "name": "approach_speed_m_s",
+      "value": 6.0,
+      "source": "DECLARED_RESEARCH_ASSUMPTION",
+      "hardware_calibrated": false
+    },
+    {
+      "name": "return_speed_m_s",
+      "value": 4.0,
+      "source": "DECLARED_RESEARCH_ASSUMPTION",
+      "hardware_calibrated": false
+    },
+    {
+      "name": "braking_accel_m_s2",
+      "value": 2.0,
+      "source": "DECLARED_RESEARCH_ASSUMPTION",
+      "hardware_calibrated": false
+    },
+    {
+      "name": "boundary_margin_m",
+      "value": 15.0,
+      "source": "DECLARED_RESEARCH_ASSUMPTION",
+      "hardware_calibrated": false
+    },
+    {
+      "name": "position_error_m",
+      "value": 2.0,
+      "source": "DECLARED_RESEARCH_ASSUMPTION",
+      "hardware_calibrated": false
+    },
+    {
+      "name": "nav_max_age_ms",
+      "value": 100,
+      "source": "DECLARED_RESEARCH_ASSUMPTION",
+      "hardware_calibrated": false
+    },
+    {
+      "name": "clock_error_ms",
+      "value": 2,
+      "source": "DECLARED_RESEARCH_ASSUMPTION",
+      "hardware_calibrated": false
+    },
+    {
+      "name": "detect_bound_ms",
+      "value": 100,
+      "source": "DECLARED_RESEARCH_ASSUMPTION",
+      "hardware_calibrated": false
+    },
+    {
+      "name": "contain_bound_ms",
+      "value": 50,
+      "source": "DECLARED_RESEARCH_ASSUMPTION",
+      "hardware_calibrated": false
+    },
+    {
+      "name": "gate_deadline_ms",
+      "value": 12000,
+      "source": "DECLARED_RESEARCH_ASSUMPTION",
+      "hardware_calibrated": false
+    },
+    {
+      "name": "start_deadline_ms",
+      "value": 22000,
+      "source": "DECLARED_RESEARCH_ASSUMPTION",
+      "hardware_calibrated": false
+    },
+    {
+      "name": "round_close_ms",
+      "value": 250,
+      "source": "DECLARED_RESEARCH_ASSUMPTION",
+      "hardware_calibrated": false
+    },
+    {
+      "name": "quantum_measure_ms_per_qubit",
+      "value": 0.02,
+      "source": "DECLARED_RESEARCH_ASSUMPTION",
+      "hardware_calibrated": false
+    },
+    {
+      "name": "verifier_service_ms",
+      "value": 4,
+      "source": "DECLARED_RESEARCH_ASSUMPTION",
+      "hardware_calibrated": false
+    },
+    {
+      "name": "energy_j",
+      "value": 20000.0,
+      "source": "DECLARED_RESEARCH_ASSUMPTION",
+      "hardware_calibrated": false
+    },
+    {
+      "name": "cruise_power_w",
+      "value": 200.0,
+      "source": "DECLARED_RESEARCH_ASSUMPTION",
+      "hardware_calibrated": false
+    },
+    {
+      "name": "return_power_w",
+      "value": 180.0,
+      "source": "DECLARED_RESEARCH_ASSUMPTION",
+      "hardware_calibrated": false
+    },
+    {
+      "name": "hover_power_w",
+      "value": 170.0,
+      "source": "DECLARED_RESEARCH_ASSUMPTION",
+      "hardware_calibrated": false
+    },
+    {
+      "name": "landing_power_w",
+      "value": 150.0,
+      "source": "DECLARED_RESEARCH_ASSUMPTION",
+      "hardware_calibrated": false
+    },
+    {
+      "name": "descent_speed_m_s",
+      "value": 2.0,
+      "source": "DECLARED_RESEARCH_ASSUMPTION",
+      "hardware_calibrated": false
+    },
+    {
+      "name": "landing_reserve_j",
+      "value": 2000.0,
+      "source": "DECLARED_RESEARCH_ASSUMPTION",
+      "hardware_calibrated": false
+    },
+    {
+      "name": "energy_margin_j",
+      "value": 600.0,
+      "source": "DECLARED_RESEARCH_ASSUMPTION",
+      "hardware_calibrated": false
+    },
+    {
+      "name": "hold_limit_s",
+      "value": 2.0,
+      "source": "DECLARED_RESEARCH_ASSUMPTION",
+      "hardware_calibrated": false
+    },
+    {
+      "name": "horizon_s",
+      "value": 90.0,
+      "source": "DECLARED_RESEARCH_ASSUMPTION",
+      "hardware_calibrated": false
+    },
+    {
+      "name": "dt_s",
+      "value": 0.05,
+      "source": "DECLARED_RESEARCH_ASSUMPTION",
+      "hardware_calibrated": false
+    }
+  ],
+  "derived": {
+    "stopping_margin_m": 27.5,
+    "latest_safe_cancel_s": 15.416666666666666
+  }
+}

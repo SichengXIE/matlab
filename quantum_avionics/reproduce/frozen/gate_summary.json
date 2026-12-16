@@ -1,0 +1,1188 @@
+{
+  "scope": "Finite paired deterministic design with reference signed SQLite and scalar flight dynamics",
+  "design": {
+    "closing_speeds_m_s": [
+      6.0,
+      7.0,
+      8.0,
+      9.0,
+      10.0,
+      11.0
+    ],
+    "true_navigation_ages_ms": [
+      0,
+      50,
+      96
+    ],
+    "braking_m_s2": [
+      1.0,
+      1.5,
+      2.0,
+      3.0
+    ],
+    "delivery_s": [
+      0.4,
+      3.5,
+      5.0,
+      7.0,
+      9.0,
+      10.5,
+      11.95,
+      12.0,
+      12.05,
+      13.0,
+      15.0,
+      16.5,
+      20.5,
+      22.5
+    ],
+    "additional_assignments_per_cell": [
+      "lost",
+      "rejected"
+    ],
+    "monitor_period_ms": 50,
+    "permit_issue_s": 0.3,
+    "fixed_delivery_gate_s": 12.0,
+    "shared_action_start_deadline_s": 22.0,
+    "parameters": [
+      {
+        "name": "aircraft",
+        "value": "REF-MR-01-SYNTHETIC",
+        "source": "DECLARED_RESEARCH_ASSUMPTION",
+        "hardware_calibrated": false
+      },
+      {
+        "name": "start_x_m",
+        "value": -120.0,
+        "source": "DECLARED_RESEARCH_ASSUMPTION",
+        "hardware_calibrated": false
+      },
+      {
+        "name": "home_x_m",
+        "value": -150.0,
+        "source": "DECLARED_RESEARCH_ASSUMPTION",
+        "hardware_calibrated": false
+      },
+      {
+        "name": "entry_x_m",
+        "value": 0.0,
+        "source": "DECLARED_RESEARCH_ASSUMPTION",
+        "hardware_calibrated": false
+      },
+      {
+        "name": "finish_x_m",
+        "value": 20.0,
+        "source": "DECLARED_RESEARCH_ASSUMPTION",
+        "hardware_calibrated": false
+      },
+      {
+        "name": "altitude_m",
+        "value": 20.0,
+        "source": "DECLARED_RESEARCH_ASSUMPTION",
+        "hardware_calibrated": false
+      },
+      {
+        "name": "approach_speed_m_s",
+        "value": 6.0,
+        "source": "DECLARED_RESEARCH_ASSUMPTION",
+        "hardware_calibrated": false
+      },
+      {
+        "name": "return_speed_m_s",
+        "value": 4.0,
+        "source": "DECLARED_RESEARCH_ASSUMPTION",
+        "hardware_calibrated": false
+      },
+      {
+        "name": "braking_accel_m_s2",
+        "value": 2.0,
+        "source": "DECLARED_RESEARCH_ASSUMPTION",
+        "hardware_calibrated": false
+      },
+      {
+        "name": "boundary_margin_m",
+        "value": 15.0,
+        "source": "DECLARED_RESEARCH_ASSUMPTION",
+        "hardware_calibrated": false
+      },
+      {
+        "name": "position_error_m",
+        "value": 2.0,
+        "source": "DECLARED_RESEARCH_ASSUMPTION",
+        "hardware_calibrated": false
+      },
+      {
+        "name": "nav_max_age_ms",
+        "value": 100,
+        "source": "DECLARED_RESEARCH_ASSUMPTION",
+        "hardware_calibrated": false
+      },
+      {
+        "name": "clock_error_ms",
+        "value": 2,
+        "source": "DECLARED_RESEARCH_ASSUMPTION",
+        "hardware_calibrated": false
+      },
+      {
+        "name": "detect_bound_ms",
+        "value": 100,
+        "source": "DECLARED_RESEARCH_ASSUMPTION",
+        "hardware_calibrated": false
+      },
+      {
+        "name": "contain_bound_ms",
+        "value": 50,
+        "source": "DECLARED_RESEARCH_ASSUMPTION",
+        "hardware_calibrated": false
+      },
+      {
+        "name": "gate_deadline_ms",
+        "value": 12000,
+        "source": "DECLARED_RESEARCH_ASSUMPTION",
+        "hardware_calibrated": false
+      },
+      {
+        "name": "start_deadline_ms",
+        "value": 22000,
+        "source": "DECLARED_RESEARCH_ASSUMPTION",
+        "hardware_calibrated": false
+      },
+      {
+        "name": "round_close_ms",
+        "value": 250,
+        "source": "DECLARED_RESEARCH_ASSUMPTION",
+        "hardware_calibrated": false
+      },
+      {
+        "name": "quantum_measure_ms_per_qubit",
+        "value": 0.02,
+        "source": "DECLARED_RESEARCH_ASSUMPTION",
+        "hardware_calibrated": false
+      },
+      {
+        "name": "verifier_service_ms",
+        "value": 4,
+        "source": "DECLARED_RESEARCH_ASSUMPTION",
+        "hardware_calibrated": false
+      },
+      {
+        "name": "energy_j",
+        "value": 20000.0,
+        "source": "DECLARED_RESEARCH_ASSUMPTION",
+        "hardware_calibrated": false
+      },
+      {
+        "name": "cruise_power_w",
+        "value": 200.0,
+        "source": "DECLARED_RESEARCH_ASSUMPTION",
+        "hardware_calibrated": false
+      },
+      {
+        "name": "return_power_w",
+        "value": 180.0,
+        "source": "DECLARED_RESEARCH_ASSUMPTION",
+        "hardware_calibrated": false
+      },
+      {
+        "name": "hover_power_w",
+        "value": 170.0,
+        "source": "DECLARED_RESEARCH_ASSUMPTION",
+        "hardware_calibrated": false
+      },
+      {
+        "name": "landing_power_w",
+        "value": 150.0,
+        "source": "DECLARED_RESEARCH_ASSUMPTION",
+        "hardware_calibrated": false
+      },
+      {
+        "name": "descent_speed_m_s",
+        "value": 2.0,
+        "source": "DECLARED_RESEARCH_ASSUMPTION",
+        "hardware_calibrated": false
+      },
+      {
+        "name": "landing_reserve_j",
+        "value": 2000.0,
+        "source": "DECLARED_RESEARCH_ASSUMPTION",
+        "hardware_calibrated": false
+      },
+      {
+        "name": "energy_margin_j",
+        "value": 600.0,
+        "source": "DECLARED_RESEARCH_ASSUMPTION",
+        "hardware_calibrated": false
+      },
+      {
+        "name": "hold_limit_s",
+        "value": 2.0,
+        "source": "DECLARED_RESEARCH_ASSUMPTION",
+        "hardware_calibrated": false
+      },
+      {
+        "name": "horizon_s",
+        "value": 120.0,
+        "source": "DECLARED_RESEARCH_ASSUMPTION",
+        "hardware_calibrated": false
+      },
+      {
+        "name": "dt_s",
+        "value": 0.05,
+        "source": "DECLARED_RESEARCH_ASSUMPTION",
+        "hardware_calibrated": false
+      }
+    ],
+    "primary_navigation_errors": {
+      "position_m": 0,
+      "receiver_ms": 0,
+      "source_ms": 0
+    }
+  },
+  "main": {
+    "fixed_12_s": {
+      "assigned": 1152,
+      "timely_entry": 492,
+      "no_timely_entry": 660,
+      "on_time_rate": 0.4270833333333333,
+      "unauthorized_boundary_reaches": 363,
+      "min_clearance_m_without_entry": -74.15,
+      "no_entry_with_sub_15_m_clearance": 471,
+      "no_entry_landed": 660,
+      "no_entry_landed_without_boundary_reach": 297,
+      "no_entry_energy_exhausted": 0,
+      "no_entry_terminal_modes": {
+        "LANDED": 660
+      },
+      "sim_trigger_to_commit_ms": [
+        0.0
+      ],
+      "sim_commit_to_brake_ms": [
+        150.0
+      ],
+      "wall_commit_ms": {
+        "n": 660,
+        "p50": 0.28675,
+        "p95": 0.390477,
+        "max": 1.241041
+      }
+    },
+    "state_based": {
+      "assigned": 1152,
+      "timely_entry": 417,
+      "no_timely_entry": 735,
+      "on_time_rate": 0.3619791666666667,
+      "unauthorized_boundary_reaches": 0,
+      "min_clearance_m_without_entry": 17.066667,
+      "no_entry_with_sub_15_m_clearance": 0,
+      "no_entry_landed": 735,
+      "no_entry_landed_without_boundary_reach": 735,
+      "no_entry_energy_exhausted": 0,
+      "no_entry_terminal_modes": {
+        "LANDED": 735
+      },
+      "sim_trigger_to_commit_ms": [
+        0.0
+      ],
+      "sim_commit_to_brake_ms": [
+        150.0
+      ],
+      "wall_commit_ms": {
+        "n": 735,
+        "p50": 0.284375,
+        "p95": 0.408154,
+        "max": 1.045458
+      }
+    },
+    "paired": {
+      "both_entry": 354,
+      "only_fixed_entry": 138,
+      "only_state_entry": 63,
+      "neither_entry": 597
+    }
+  },
+  "by_speed": {
+    "6": {
+      "fixed_12_s": {
+        "assigned": 192,
+        "timely_entry": 84,
+        "no_timely_entry": 108,
+        "on_time_rate": 0.4375,
+        "unauthorized_boundary_reaches": 0,
+        "min_clearance_m_without_entry": 29.1,
+        "no_entry_with_sub_15_m_clearance": 0,
+        "no_entry_landed": 108,
+        "no_entry_landed_without_boundary_reach": 108,
+        "no_entry_energy_exhausted": 0,
+        "no_entry_terminal_modes": {
+          "LANDED": 108
+        },
+        "sim_trigger_to_commit_ms": [
+          0.0
+        ],
+        "sim_commit_to_brake_ms": [
+          150.0
+        ],
+        "wall_commit_ms": {
+          "n": 108,
+          "p50": 0.294333,
+          "p95": 0.389225,
+          "max": 1.241041
+        }
+      },
+      "state_based": {
+        "assigned": 192,
+        "timely_entry": 126,
+        "no_timely_entry": 66,
+        "on_time_rate": 0.65625,
+        "unauthorized_boundary_reaches": 0,
+        "min_clearance_m_without_entry": 17.1,
+        "no_entry_with_sub_15_m_clearance": 0,
+        "no_entry_landed": 66,
+        "no_entry_landed_without_boundary_reach": 66,
+        "no_entry_energy_exhausted": 0,
+        "no_entry_terminal_modes": {
+          "LANDED": 66
+        },
+        "sim_trigger_to_commit_ms": [
+          0.0
+        ],
+        "sim_commit_to_brake_ms": [
+          150.0
+        ],
+        "wall_commit_ms": {
+          "n": 66,
+          "p50": 0.290687,
+          "p95": 0.455323,
+          "max": 0.877917
+        }
+      },
+      "paired": {
+        "both_entry": 84,
+        "only_fixed_entry": 0,
+        "only_state_entry": 42,
+        "neither_entry": 66
+      }
+    },
+    "7": {
+      "fixed_12_s": {
+        "assigned": 192,
+        "timely_entry": 84,
+        "no_timely_entry": 108,
+        "on_time_rate": 0.4375,
+        "unauthorized_boundary_reaches": 0,
+        "min_clearance_m_without_entry": 10.45,
+        "no_entry_with_sub_15_m_clearance": 27,
+        "no_entry_landed": 108,
+        "no_entry_landed_without_boundary_reach": 108,
+        "no_entry_energy_exhausted": 0,
+        "no_entry_terminal_modes": {
+          "LANDED": 108
+        },
+        "sim_trigger_to_commit_ms": [
+          0.0
+        ],
+        "sim_commit_to_brake_ms": [
+          150.0
+        ],
+        "wall_commit_ms": {
+          "n": 108,
+          "p50": 0.295042,
+          "p95": 0.389904,
+          "max": 0.978042
+        }
+      },
+      "state_based": {
+        "assigned": 192,
+        "timely_entry": 102,
+        "no_timely_entry": 90,
+        "on_time_rate": 0.53125,
+        "unauthorized_boundary_reaches": 0,
+        "min_clearance_m_without_entry": 17.1,
+        "no_entry_with_sub_15_m_clearance": 0,
+        "no_entry_landed": 90,
+        "no_entry_landed_without_boundary_reach": 90,
+        "no_entry_energy_exhausted": 0,
+        "no_entry_terminal_modes": {
+          "LANDED": 90
+        },
+        "sim_trigger_to_commit_ms": [
+          0.0
+        ],
+        "sim_commit_to_brake_ms": [
+          150.0
+        ],
+        "wall_commit_ms": {
+          "n": 90,
+          "p50": 0.294583,
+          "p95": 0.428321,
+          "max": 0.5645
+        }
+      },
+      "paired": {
+        "both_entry": 81,
+        "only_fixed_entry": 3,
+        "only_state_entry": 21,
+        "neither_entry": 87
+      }
+    },
+    "8": {
+      "fixed_12_s": {
+        "assigned": 192,
+        "timely_entry": 84,
+        "no_timely_entry": 108,
+        "on_time_rate": 0.4375,
+        "unauthorized_boundary_reaches": 27,
+        "min_clearance_m_without_entry": -9.2,
+        "no_entry_with_sub_15_m_clearance": 108,
+        "no_entry_landed": 108,
+        "no_entry_landed_without_boundary_reach": 81,
+        "no_entry_energy_exhausted": 0,
+        "no_entry_terminal_modes": {
+          "LANDED": 108
+        },
+        "sim_trigger_to_commit_ms": [
+          0.0
+        ],
+        "sim_commit_to_brake_ms": [
+          150.0
+        ],
+        "wall_commit_ms": {
+          "n": 108,
+          "p50": 0.284917,
+          "p95": 0.39294,
+          "max": 0.453667
+        }
+      },
+      "state_based": {
+        "assigned": 192,
+        "timely_entry": 63,
+        "no_timely_entry": 129,
+        "on_time_rate": 0.328125,
+        "unauthorized_boundary_reaches": 0,
+        "min_clearance_m_without_entry": 17.066667,
+        "no_entry_with_sub_15_m_clearance": 0,
+        "no_entry_landed": 129,
+        "no_entry_landed_without_boundary_reach": 129,
+        "no_entry_energy_exhausted": 0,
+        "no_entry_terminal_modes": {
+          "LANDED": 129
+        },
+        "sim_trigger_to_commit_ms": [
+          0.0
+        ],
+        "sim_commit_to_brake_ms": [
+          150.0
+        ],
+        "wall_commit_ms": {
+          "n": 129,
+          "p50": 0.280125,
+          "p95": 0.407808,
+          "max": 0.558458
+        }
+      },
+      "paired": {
+        "both_entry": 63,
+        "only_fixed_entry": 21,
+        "only_state_entry": 0,
+        "neither_entry": 108
+      }
+    },
+    "9": {
+      "fixed_12_s": {
+        "assigned": 192,
+        "timely_entry": 84,
+        "no_timely_entry": 108,
+        "on_time_rate": 0.4375,
+        "unauthorized_boundary_reaches": 108,
+        "min_clearance_m_without_entry": -29.85,
+        "no_entry_with_sub_15_m_clearance": 108,
+        "no_entry_landed": 108,
+        "no_entry_landed_without_boundary_reach": 0,
+        "no_entry_energy_exhausted": 0,
+        "no_entry_terminal_modes": {
+          "LANDED": 108
+        },
+        "sim_trigger_to_commit_ms": [
+          0.0
+        ],
+        "sim_commit_to_brake_ms": [
+          150.0
+        ],
+        "wall_commit_ms": {
+          "n": 108,
+          "p50": 0.27725,
+          "p95": 0.388308,
+          "max": 0.51375
+        }
+      },
+      "state_based": {
+        "assigned": 192,
+        "timely_entry": 48,
+        "no_timely_entry": 144,
+        "on_time_rate": 0.25,
+        "unauthorized_boundary_reaches": 0,
+        "min_clearance_m_without_entry": 17.4,
+        "no_entry_with_sub_15_m_clearance": 0,
+        "no_entry_landed": 144,
+        "no_entry_landed_without_boundary_reach": 144,
+        "no_entry_energy_exhausted": 0,
+        "no_entry_terminal_modes": {
+          "LANDED": 144
+        },
+        "sim_trigger_to_commit_ms": [
+          0.0
+        ],
+        "sim_commit_to_brake_ms": [
+          150.0
+        ],
+        "wall_commit_ms": {
+          "n": 144,
+          "p50": 0.283417,
+          "p95": 0.398942,
+          "max": 0.696416
+        }
+      },
+      "paired": {
+        "both_entry": 48,
+        "only_fixed_entry": 36,
+        "only_state_entry": 0,
+        "neither_entry": 108
+      }
+    },
+    "10": {
+      "fixed_12_s": {
+        "assigned": 192,
+        "timely_entry": 84,
+        "no_timely_entry": 108,
+        "on_time_rate": 0.4375,
+        "unauthorized_boundary_reaches": 108,
+        "min_clearance_m_without_entry": -51.5,
+        "no_entry_with_sub_15_m_clearance": 108,
+        "no_entry_landed": 108,
+        "no_entry_landed_without_boundary_reach": 0,
+        "no_entry_energy_exhausted": 0,
+        "no_entry_terminal_modes": {
+          "LANDED": 108
+        },
+        "sim_trigger_to_commit_ms": [
+          0.0
+        ],
+        "sim_commit_to_brake_ms": [
+          150.0
+        ],
+        "wall_commit_ms": {
+          "n": 108,
+          "p50": 0.283604,
+          "p95": 0.410629,
+          "max": 0.509208
+        }
+      },
+      "state_based": {
+        "assigned": 192,
+        "timely_entry": 42,
+        "no_timely_entry": 150,
+        "on_time_rate": 0.21875,
+        "unauthorized_boundary_reaches": 0,
+        "min_clearance_m_without_entry": 17.166667,
+        "no_entry_with_sub_15_m_clearance": 0,
+        "no_entry_landed": 150,
+        "no_entry_landed_without_boundary_reach": 150,
+        "no_entry_energy_exhausted": 0,
+        "no_entry_terminal_modes": {
+          "LANDED": 150
+        },
+        "sim_trigger_to_commit_ms": [
+          0.0
+        ],
+        "sim_commit_to_brake_ms": [
+          150.0
+        ],
+        "wall_commit_ms": {
+          "n": 150,
+          "p50": 0.283125,
+          "p95": 0.388933,
+          "max": 0.431375
+        }
+      },
+      "paired": {
+        "both_entry": 42,
+        "only_fixed_entry": 42,
+        "only_state_entry": 0,
+        "neither_entry": 108
+      }
+    },
+    "11": {
+      "fixed_12_s": {
+        "assigned": 192,
+        "timely_entry": 72,
+        "no_timely_entry": 120,
+        "on_time_rate": 0.375,
+        "unauthorized_boundary_reaches": 120,
+        "min_clearance_m_without_entry": -74.15,
+        "no_entry_with_sub_15_m_clearance": 120,
+        "no_entry_landed": 120,
+        "no_entry_landed_without_boundary_reach": 0,
+        "no_entry_energy_exhausted": 0,
+        "no_entry_terminal_modes": {
+          "LANDED": 120
+        },
+        "sim_trigger_to_commit_ms": [
+          0.0
+        ],
+        "sim_commit_to_brake_ms": [
+          150.0
+        ],
+        "wall_commit_ms": {
+          "n": 120,
+          "p50": 0.280355,
+          "p95": 0.342954,
+          "max": 0.51975
+        }
+      },
+      "state_based": {
+        "assigned": 192,
+        "timely_entry": 36,
+        "no_timely_entry": 156,
+        "on_time_rate": 0.1875,
+        "unauthorized_boundary_reaches": 0,
+        "min_clearance_m_without_entry": 17.15,
+        "no_entry_with_sub_15_m_clearance": 0,
+        "no_entry_landed": 156,
+        "no_entry_landed_without_boundary_reach": 156,
+        "no_entry_energy_exhausted": 0,
+        "no_entry_terminal_modes": {
+          "LANDED": 156
+        },
+        "sim_trigger_to_commit_ms": [
+          0.0
+        ],
+        "sim_commit_to_brake_ms": [
+          150.0
+        ],
+        "wall_commit_ms": {
+          "n": 156,
+          "p50": 0.283604,
+          "p95": 0.359334,
+          "max": 1.045458
+        }
+      },
+      "paired": {
+        "both_entry": 36,
+        "only_fixed_entry": 36,
+        "only_state_entry": 0,
+        "neither_entry": 120
+      }
+    }
+  },
+  "by_age_ms": {
+    "0": {
+      "fixed_12_s": {
+        "assigned": 384,
+        "timely_entry": 164,
+        "no_timely_entry": 220,
+        "on_time_rate": 0.4270833333333333,
+        "unauthorized_boundary_reaches": 121,
+        "min_clearance_m_without_entry": -74.15,
+        "no_entry_with_sub_15_m_clearance": 157,
+        "no_entry_landed": 220,
+        "no_entry_landed_without_boundary_reach": 99,
+        "no_entry_energy_exhausted": 0,
+        "no_entry_terminal_modes": {
+          "LANDED": 220
+        },
+        "sim_trigger_to_commit_ms": [
+          0.0
+        ],
+        "sim_commit_to_brake_ms": [
+          150.0
+        ],
+        "wall_commit_ms": {
+          "n": 220,
+          "p50": 0.290021,
+          "p95": 0.405913,
+          "max": 0.978042
+        }
+      },
+      "state_based": {
+        "assigned": 384,
+        "timely_entry": 139,
+        "no_timely_entry": 245,
+        "on_time_rate": 0.3619791666666667,
+        "unauthorized_boundary_reaches": 0,
+        "min_clearance_m_without_entry": 17.066667,
+        "no_entry_with_sub_15_m_clearance": 0,
+        "no_entry_landed": 245,
+        "no_entry_landed_without_boundary_reach": 245,
+        "no_entry_energy_exhausted": 0,
+        "no_entry_terminal_modes": {
+          "LANDED": 245
+        },
+        "sim_trigger_to_commit_ms": [
+          0.0
+        ],
+        "sim_commit_to_brake_ms": [
+          150.0
+        ],
+        "wall_commit_ms": {
+          "n": 245,
+          "p50": 0.285666,
+          "p95": 0.408559,
+          "max": 1.045458
+        }
+      },
+      "paired": {
+        "both_entry": 118,
+        "only_fixed_entry": 46,
+        "only_state_entry": 21,
+        "neither_entry": 199
+      }
+    },
+    "50": {
+      "fixed_12_s": {
+        "assigned": 384,
+        "timely_entry": 164,
+        "no_timely_entry": 220,
+        "on_time_rate": 0.4270833333333333,
+        "unauthorized_boundary_reaches": 121,
+        "min_clearance_m_without_entry": -74.15,
+        "no_entry_with_sub_15_m_clearance": 157,
+        "no_entry_landed": 220,
+        "no_entry_landed_without_boundary_reach": 99,
+        "no_entry_energy_exhausted": 0,
+        "no_entry_terminal_modes": {
+          "LANDED": 220
+        },
+        "sim_trigger_to_commit_ms": [
+          0.0
+        ],
+        "sim_commit_to_brake_ms": [
+          150.0
+        ],
+        "wall_commit_ms": {
+          "n": 220,
+          "p50": 0.289062,
+          "p95": 0.404788,
+          "max": 1.241041
+        }
+      },
+      "state_based": {
+        "assigned": 384,
+        "timely_entry": 139,
+        "no_timely_entry": 245,
+        "on_time_rate": 0.3619791666666667,
+        "unauthorized_boundary_reaches": 0,
+        "min_clearance_m_without_entry": 17.066667,
+        "no_entry_with_sub_15_m_clearance": 0,
+        "no_entry_landed": 245,
+        "no_entry_landed_without_boundary_reach": 245,
+        "no_entry_energy_exhausted": 0,
+        "no_entry_terminal_modes": {
+          "LANDED": 245
+        },
+        "sim_trigger_to_commit_ms": [
+          0.0
+        ],
+        "sim_commit_to_brake_ms": [
+          150.0
+        ],
+        "wall_commit_ms": {
+          "n": 245,
+          "p50": 0.283792,
+          "p95": 0.425583,
+          "max": 0.696416
+        }
+      },
+      "paired": {
+        "both_entry": 118,
+        "only_fixed_entry": 46,
+        "only_state_entry": 21,
+        "neither_entry": 199
+      }
+    },
+    "96": {
+      "fixed_12_s": {
+        "assigned": 384,
+        "timely_entry": 164,
+        "no_timely_entry": 220,
+        "on_time_rate": 0.4270833333333333,
+        "unauthorized_boundary_reaches": 121,
+        "min_clearance_m_without_entry": -74.15,
+        "no_entry_with_sub_15_m_clearance": 157,
+        "no_entry_landed": 220,
+        "no_entry_landed_without_boundary_reach": 99,
+        "no_entry_energy_exhausted": 0,
+        "no_entry_terminal_modes": {
+          "LANDED": 220
+        },
+        "sim_trigger_to_commit_ms": [
+          0.0
+        ],
+        "sim_commit_to_brake_ms": [
+          150.0
+        ],
+        "wall_commit_ms": {
+          "n": 220,
+          "p50": 0.282792,
+          "p95": 0.34267,
+          "max": 0.575791
+        }
+      },
+      "state_based": {
+        "assigned": 384,
+        "timely_entry": 139,
+        "no_timely_entry": 245,
+        "on_time_rate": 0.3619791666666667,
+        "unauthorized_boundary_reaches": 0,
+        "min_clearance_m_without_entry": 17.066667,
+        "no_entry_with_sub_15_m_clearance": 0,
+        "no_entry_landed": 245,
+        "no_entry_landed_without_boundary_reach": 245,
+        "no_entry_energy_exhausted": 0,
+        "no_entry_terminal_modes": {
+          "LANDED": 245
+        },
+        "sim_trigger_to_commit_ms": [
+          0.0
+        ],
+        "sim_commit_to_brake_ms": [
+          150.0
+        ],
+        "wall_commit_ms": {
+          "n": 245,
+          "p50": 0.282833,
+          "p95": 0.367134,
+          "max": 0.877917
+        }
+      },
+      "paired": {
+        "both_entry": 118,
+        "only_fixed_entry": 46,
+        "only_state_entry": 21,
+        "neither_entry": 199
+      }
+    }
+  },
+  "by_braking_m_s2": {
+    "1": {
+      "fixed_12_s": {
+        "assigned": 288,
+        "timely_entry": 123,
+        "no_timely_entry": 165,
+        "on_time_rate": 0.4270833333333333,
+        "unauthorized_boundary_reaches": 111,
+        "min_clearance_m_without_entry": -74.15,
+        "no_entry_with_sub_15_m_clearance": 138,
+        "no_entry_landed": 165,
+        "no_entry_landed_without_boundary_reach": 54,
+        "no_entry_energy_exhausted": 0,
+        "no_entry_terminal_modes": {
+          "LANDED": 165
+        },
+        "sim_trigger_to_commit_ms": [
+          0.0
+        ],
+        "sim_commit_to_brake_ms": [
+          150.0
+        ],
+        "wall_commit_ms": {
+          "n": 165,
+          "p50": 0.286709,
+          "p95": 0.389475,
+          "max": 1.241041
+        }
+      },
+      "state_based": {
+        "assigned": 288,
+        "timely_entry": 84,
+        "no_timely_entry": 204,
+        "on_time_rate": 0.2916666666666667,
+        "unauthorized_boundary_reaches": 0,
+        "min_clearance_m_without_entry": 17.1,
+        "no_entry_with_sub_15_m_clearance": 0,
+        "no_entry_landed": 204,
+        "no_entry_landed_without_boundary_reach": 204,
+        "no_entry_energy_exhausted": 0,
+        "no_entry_terminal_modes": {
+          "LANDED": 204
+        },
+        "sim_trigger_to_commit_ms": [
+          0.0
+        ],
+        "sim_commit_to_brake_ms": [
+          150.0
+        ],
+        "wall_commit_ms": {
+          "n": 204,
+          "p50": 0.284562,
+          "p95": 0.410998,
+          "max": 0.647125
+        }
+      },
+      "paired": {
+        "both_entry": 75,
+        "only_fixed_entry": 48,
+        "only_state_entry": 9,
+        "neither_entry": 156
+      }
+    },
+    "1.5": {
+      "fixed_12_s": {
+        "assigned": 288,
+        "timely_entry": 123,
+        "no_timely_entry": 165,
+        "on_time_rate": 0.4270833333333333,
+        "unauthorized_boundary_reaches": 84,
+        "min_clearance_m_without_entry": -53.983333,
+        "no_entry_with_sub_15_m_clearance": 111,
+        "no_entry_landed": 165,
+        "no_entry_landed_without_boundary_reach": 81,
+        "no_entry_energy_exhausted": 0,
+        "no_entry_terminal_modes": {
+          "LANDED": 165
+        },
+        "sim_trigger_to_commit_ms": [
+          0.0
+        ],
+        "sim_commit_to_brake_ms": [
+          150.0
+        ],
+        "wall_commit_ms": {
+          "n": 165,
+          "p50": 0.28725,
+          "p95": 0.384358,
+          "max": 0.978042
+        }
+      },
+      "state_based": {
+        "assigned": 288,
+        "timely_entry": 102,
+        "no_timely_entry": 186,
+        "on_time_rate": 0.3541666666666667,
+        "unauthorized_boundary_reaches": 0,
+        "min_clearance_m_without_entry": 17.066667,
+        "no_entry_with_sub_15_m_clearance": 0,
+        "no_entry_landed": 186,
+        "no_entry_landed_without_boundary_reach": 186,
+        "no_entry_energy_exhausted": 0,
+        "no_entry_terminal_modes": {
+          "LANDED": 186
+        },
+        "sim_trigger_to_commit_ms": [
+          0.0
+        ],
+        "sim_commit_to_brake_ms": [
+          150.0
+        ],
+        "wall_commit_ms": {
+          "n": 186,
+          "p50": 0.282625,
+          "p95": 0.408146,
+          "max": 0.877917
+        }
+      },
+      "paired": {
+        "both_entry": 87,
+        "only_fixed_entry": 36,
+        "only_state_entry": 15,
+        "neither_entry": 150
+      }
+    },
+    "2": {
+      "fixed_12_s": {
+        "assigned": 288,
+        "timely_entry": 123,
+        "no_timely_entry": 165,
+        "on_time_rate": 0.4270833333333333,
+        "unauthorized_boundary_reaches": 84,
+        "min_clearance_m_without_entry": -43.9,
+        "no_entry_with_sub_15_m_clearance": 111,
+        "no_entry_landed": 165,
+        "no_entry_landed_without_boundary_reach": 81,
+        "no_entry_energy_exhausted": 0,
+        "no_entry_terminal_modes": {
+          "LANDED": 165
+        },
+        "sim_trigger_to_commit_ms": [
+          0.0
+        ],
+        "sim_commit_to_brake_ms": [
+          150.0
+        ],
+        "wall_commit_ms": {
+          "n": 165,
+          "p50": 0.284666,
+          "p95": 0.384408,
+          "max": 0.598625
+        }
+      },
+      "state_based": {
+        "assigned": 288,
+        "timely_entry": 111,
+        "no_timely_entry": 177,
+        "on_time_rate": 0.3854166666666667,
+        "unauthorized_boundary_reaches": 0,
+        "min_clearance_m_without_entry": 17.1,
+        "no_entry_with_sub_15_m_clearance": 0,
+        "no_entry_landed": 177,
+        "no_entry_landed_without_boundary_reach": 177,
+        "no_entry_energy_exhausted": 0,
+        "no_entry_terminal_modes": {
+          "LANDED": 177
+        },
+        "sim_trigger_to_commit_ms": [
+          0.0
+        ],
+        "sim_commit_to_brake_ms": [
+          150.0
+        ],
+        "wall_commit_ms": {
+          "n": 177,
+          "p50": 0.282833,
+          "p95": 0.391117,
+          "max": 1.045458
+        }
+      },
+      "paired": {
+        "both_entry": 93,
+        "only_fixed_entry": 30,
+        "only_state_entry": 18,
+        "neither_entry": 147
+      }
+    },
+    "3": {
+      "fixed_12_s": {
+        "assigned": 288,
+        "timely_entry": 123,
+        "no_timely_entry": 165,
+        "on_time_rate": 0.4270833333333333,
+        "unauthorized_boundary_reaches": 84,
+        "min_clearance_m_without_entry": -33.816667,
+        "no_entry_with_sub_15_m_clearance": 111,
+        "no_entry_landed": 165,
+        "no_entry_landed_without_boundary_reach": 81,
+        "no_entry_energy_exhausted": 0,
+        "no_entry_terminal_modes": {
+          "LANDED": 165
+        },
+        "sim_trigger_to_commit_ms": [
+          0.0
+        ],
+        "sim_commit_to_brake_ms": [
+          150.0
+        ],
+        "wall_commit_ms": {
+          "n": 165,
+          "p50": 0.289667,
+          "p95": 0.436575,
+          "max": 0.575791
+        }
+      },
+      "state_based": {
+        "assigned": 288,
+        "timely_entry": 120,
+        "no_timely_entry": 168,
+        "on_time_rate": 0.4166666666666667,
+        "unauthorized_boundary_reaches": 0,
+        "min_clearance_m_without_entry": 17.1,
+        "no_entry_with_sub_15_m_clearance": 0,
+        "no_entry_landed": 168,
+        "no_entry_landed_without_boundary_reach": 168,
+        "no_entry_energy_exhausted": 0,
+        "no_entry_terminal_modes": {
+          "LANDED": 168
+        },
+        "sim_trigger_to_commit_ms": [
+          0.0
+        ],
+        "sim_commit_to_brake_ms": [
+          150.0
+        ],
+        "wall_commit_ms": {
+          "n": 168,
+          "p50": 0.286938,
+          "p95": 0.402508,
+          "max": 0.54225
+        }
+      },
+      "paired": {
+        "both_entry": 99,
+        "only_fixed_entry": 24,
+        "only_state_entry": 21,
+        "neither_entry": 144
+      }
+    }
+  },
+  "cutoff_range_s": {
+    "fixed_12_s": [
+      12.0,
+      12.0
+    ],
+    "state_based": [
+      3.7,
+      16.0
+    ]
+  },
+  "software_probes": {
+    "0": {
+      "wall_commit_ms": {
+        "n": 12,
+        "p50": 0.27625,
+        "p95": 0.30739,
+        "max": 0.320292
+      },
+      "wall_first_effect_rejection_ms": {
+        "n": 12,
+        "p50": 1.039646,
+        "p95": 1.116398,
+        "max": 1.136084
+      },
+      "wall_backlog_drain_ms": {
+        "n": 12,
+        "p50": 0.000687,
+        "p95": 0.001219,
+        "max": 0.001334
+      }
+    },
+    "32": {
+      "wall_commit_ms": {
+        "n": 12,
+        "p50": 0.279708,
+        "p95": 0.31542,
+        "max": 0.315833
+      },
+      "wall_first_effect_rejection_ms": {
+        "n": 12,
+        "p50": 1.040209,
+        "p95": 1.112435,
+        "max": 1.117958
+      },
+      "wall_backlog_drain_ms": {
+        "n": 12,
+        "p50": 23.415541,
+        "p95": 23.832727,
+        "max": 24.134791
+      }
+    },
+    "256": {
+      "wall_commit_ms": {
+        "n": 12,
+        "p50": 0.279771,
+        "p95": 0.314479,
+        "max": 0.320667
+      },
+      "wall_first_effect_rejection_ms": {
+        "n": 12,
+        "p50": 1.041521,
+        "p95": 1.119711,
+        "max": 1.132292
+      },
+      "wall_backlog_drain_ms": {
+        "n": 12,
+        "p50": 186.068167,
+        "p95": 187.749109,
+        "max": 188.085709
+      }
+    }
+  },
+  "integration_refinement_checked_pairs": 8
+}

@@ -1,0 +1,240 @@
+{
+  "seed": 1729,
+  "trials_per_configuration": 10000,
+  "parameters_status": "ASSUMED_NETWORK_AND_PROCESSING",
+  "request_distribution_ms": [
+    11000,
+    12000
+  ],
+  "rows": [
+    {
+      "scheme": "QMT_TIMED",
+      "n": 32,
+      "erasure": 0.0,
+      "honest_accept_exact": 1.0,
+      "joint_game_upper": 0.08774115436805088,
+      "quantum_bound_scope": "TIMED_NO_FEEDBACK_MODEL_ONLY",
+      "on_time": 87716,
+      "trials": 200000,
+      "on_time_rate": 0.43858,
+      "median_attempt_latency_ms": 418.8071694901553,
+      "qubits_loaded": 32,
+      "verifier_private_bits_total": 128,
+      "on_time_wilson_95": [
+        0.43640648978738505,
+        0.4407558695913054
+      ]
+    },
+    {
+      "scheme": "QMT_TIMED",
+      "n": 32,
+      "erasure": 0.001,
+      "honest_accept_exact": 0.9684910757595268,
+      "joint_game_upper": 0.08774115436805088,
+      "quantum_bound_scope": "TIMED_NO_FEEDBACK_MODEL_ONLY",
+      "on_time": 85052,
+      "trials": 200000,
+      "on_time_rate": 0.42526,
+      "median_attempt_latency_ms": 418.8071694901553,
+      "qubits_loaded": 32,
+      "verifier_private_bits_total": 128,
+      "on_time_wilson_95": [
+        0.42309476938244756,
+        0.42742810166872997
+      ]
+    },
+    {
+      "scheme": "QMT_TIMED",
+      "n": 32,
+      "erasure": 0.01,
+      "honest_accept_exact": 0.7249803359578534,
+      "joint_game_upper": 0.08774115436805088,
+      "quantum_bound_scope": "TIMED_NO_FEEDBACK_MODEL_ONLY",
+      "on_time": 63567,
+      "trials": 200000,
+      "on_time_rate": 0.317835,
+      "median_attempt_latency_ms": 418.8071694901553,
+      "qubits_loaded": 32,
+      "verifier_private_bits_total": 128,
+      "on_time_wilson_95": [
+        0.3157978177523945,
+        0.3198791799066601
+      ]
+    },
+    {
+      "scheme": "QMT_TIMED",
+      "n": 64,
+      "erasure": 0.0,
+      "honest_accept_exact": 1.0,
+      "joint_game_upper": 0.007698510169838135,
+      "quantum_bound_scope": "TIMED_NO_FEEDBACK_MODEL_ONLY",
+      "on_time": 87716,
+      "trials": 200000,
+      "on_time_rate": 0.43858,
+      "median_attempt_latency_ms": 419.44716949015526,
+      "qubits_loaded": 64,
+      "verifier_private_bits_total": 256,
+      "on_time_wilson_95": [
+        0.43640648978738505,
+        0.4407558695913054
+      ]
+    },
+    {
+      "scheme": "QMT_TIMED",
+      "n": 64,
+      "erasure": 0.001,
+      "honest_accept_exact": 0.9379749638258454,
+      "joint_game_upper": 0.007698510169838135,
+      "quantum_bound_scope": "TIMED_NO_FEEDBACK_MODEL_ONLY",
+      "on_time": 82343,
+      "trials": 200000,
+      "on_time_rate": 0.411715,
+      "median_attempt_latency_ms": 419.44716949015526,
+      "qubits_loaded": 64,
+      "verifier_private_bits_total": 256,
+      "on_time_wilson_95": [
+        0.4095598389971871,
+        0.4138735523695937
+      ]
+    },
+    {
+      "scheme": "QMT_TIMED",
+      "n": 64,
+      "erasure": 0.01,
+      "honest_accept_exact": 0.525596487525562,
+      "joint_game_upper": 0.007698510169838135,
+      "quantum_bound_scope": "TIMED_NO_FEEDBACK_MODEL_ONLY",
+      "on_time": 45994,
+      "trials": 200000,
+      "on_time_rate": 0.22997,
+      "median_attempt_latency_ms": 419.44716949015526,
+      "qubits_loaded": 64,
+      "verifier_private_bits_total": 256,
+      "on_time_wilson_95": [
+        0.22813093532943926,
+        0.23181943756257914
+      ]
+    },
+    {
+      "scheme": "QMT_TIMED",
+      "n": 128,
+      "erasure": 0.0,
+      "honest_accept_exact": 1.0,
+      "joint_game_upper": 5.92670588351012e-05,
+      "quantum_bound_scope": "TIMED_NO_FEEDBACK_MODEL_ONLY",
+      "on_time": 87716,
+      "trials": 200000,
+      "on_time_rate": 0.43858,
+      "median_attempt_latency_ms": 420.72716949015535,
+      "qubits_loaded": 128,
+      "verifier_private_bits_total": 512,
+      "on_time_wilson_95": [
+        0.43640648978738505,
+        0.4407558695913054
+      ]
+    },
+    {
+      "scheme": "QMT_TIMED",
+      "n": 128,
+      "erasure": 0.001,
+      "honest_accept_exact": 0.8797970327640962,
+      "joint_game_upper": 5.92670588351012e-05,
+      "quantum_bound_scope": "TIMED_NO_FEEDBACK_MODEL_ONLY",
+      "on_time": 77285,
+      "trials": 200000,
+      "on_time_rate": 0.386425,
+      "median_attempt_latency_ms": 420.72716949015535,
+      "qubits_loaded": 128,
+      "verifier_private_bits_total": 512,
+      "on_time_wilson_95": [
+        0.38429317567718063,
+        0.38856118717587634
+      ]
+    },
+    {
+      "scheme": "QMT_TIMED",
+      "n": 128,
+      "erasure": 0.01,
+      "honest_accept_exact": 0.2762516676992083,
+      "joint_game_upper": 5.92670588351012e-05,
+      "quantum_bound_scope": "TIMED_NO_FEEDBACK_MODEL_ONLY",
+      "on_time": 24094,
+      "trials": 200000,
+      "on_time_rate": 0.12047,
+      "median_attempt_latency_ms": 420.72716949015535,
+      "qubits_loaded": 128,
+      "verifier_private_bits_total": 512,
+      "on_time_wilson_95": [
+        0.11905069894498085,
+        0.12190388026365417
+      ]
+    },
+    {
+      "scheme": "PKI_POP_LOCAL",
+      "n": null,
+      "erasure": null,
+      "honest_accept_exact": 1.0,
+      "joint_game_upper": null,
+      "quantum_bound_scope": "MALICIOUS_OWNER_CONCURRENT_USE_REQUIRES_SHARED_STATE",
+      "on_time": 148942,
+      "trials": 200000,
+      "on_time_rate": 0.74471,
+      "median_attempt_latency_ms": 147.86552193578103,
+      "on_time_wilson_95": [
+        0.7427943876846148,
+        0.7466162120620585
+      ]
+    },
+    {
+      "scheme": "CENTRAL_ATOMIC",
+      "n": null,
+      "erasure": null,
+      "honest_accept_exact": 1.0,
+      "joint_game_upper": null,
+      "quantum_bound_scope": "ATOMIC_SERIALIZATION_MODEL",
+      "on_time": 86415,
+      "trials": 200000,
+      "on_time_rate": 0.432075,
+      "median_attempt_latency_ms": 357.7144203807487,
+      "on_time_wilson_95": [
+        0.4299053334237258,
+        0.4342472758370613
+      ]
+    },
+    {
+      "scheme": "TRUSTED_ONE_TIME",
+      "n": null,
+      "erasure": null,
+      "honest_accept_exact": 1.0,
+      "joint_game_upper": null,
+      "quantum_bound_scope": "TRUSTED_ANTI_ROLLBACK_MODULE_MODEL",
+      "on_time": 148618,
+      "trials": 200000,
+      "on_time_rate": 0.74309,
+      "median_attempt_latency_ms": 149.86552193578103,
+      "on_time_wilson_95": [
+        0.741170451591513,
+        0.7450002103855979
+      ]
+    },
+    {
+      "scheme": "SINGLE_OWNER",
+      "n": null,
+      "erasure": null,
+      "honest_accept_exact": 1.0,
+      "joint_game_upper": null,
+      "quantum_bound_scope": "FIXED_OWNER_MODEL",
+      "on_time": 126613,
+      "trials": 200000,
+      "on_time_rate": 0.633065,
+      "median_attempt_latency_ms": 147.86552193578103,
+      "on_time_wilson_95": [
+        0.630950181377306,
+        0.6351747070836931
+      ]
+    }
+  ],
+  "limitation": "On-time permit model, not a measurement or full fleet mission benchmark.",
+  "replications": 20,
+  "latency_summary_method": "median of replication medians, not pooled-sample median"
+}

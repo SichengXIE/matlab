@@ -1,0 +1,50 @@
+[
+  {
+    "scenario": "normal",
+    "same_terminal": true,
+    "time_difference_s": 8.526512829121202e-13,
+    "energy_difference_j": 8.185452315956354e-11
+  },
+  {
+    "scenario": "authorization_outage",
+    "same_terminal": true,
+    "time_difference_s": 8.952838470577262e-13,
+    "energy_difference_j": 2.9103830456733704e-11
+  },
+  {
+    "scenario": "late_permit",
+    "same_terminal": true,
+    "time_difference_s": 8.952838470577262e-13,
+    "energy_difference_j": 2.9103830456733704e-11
+  },
+  {
+    "scenario": "aag_crash_with_queued_permit",
+    "same_terminal": true,
+    "time_difference_s": 1.2434497875801753e-12,
+    "energy_difference_j": 5.638867150992155e-11
+  },
+  {
+    "scenario": "navigation_loss_and_outage",
+    "same_terminal": true,
+    "time_difference_s": 0.0,
+    "energy_difference_j": 1.0913936421275139e-11
+  },
+  {
+    "scenario": "low_energy_and_outage",
+    "same_terminal": true,
+    "time_difference_s": 0.0,
+    "energy_difference_j": 1.0231815394945443e-11
+  },
+  {
+    "scenario": "c2_loss_during_authorization",
+    "same_terminal": true,
+    "time_difference_s": 1.1830536550405668e-12,
+    "energy_difference_j": 2.000888343900442e-11
+  },
+  {
+    "scenario": "infeasible_energy_stress",
+    "same_terminal": true,
+    "time_difference_s": 1.9539925233402755e-14,
+    "energy_difference_j": 0.0
+  }
+]

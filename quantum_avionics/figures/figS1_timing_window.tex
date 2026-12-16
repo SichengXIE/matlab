@@ -1,0 +1,21 @@
+\begin{tikzpicture}[>=Stealth,font=\sffamily\small]
+\definecolor{pltInk}{RGB}{26,26,26}
+\definecolor{pltSub}{RGB}{72,78,86}
+\definecolor{pltBlue}{RGB}{60,84,136}
+\definecolor{pltTeal}{RGB}{0,139,116}
+
+\draw[->, line width=0.75pt, pltInk] (0,0) -- (13.8,0) node[right, font=\sffamily\small, text=pltInk]{Real time};
+\draw[fill=pltBlue!14, draw=pltBlue, line width=0.7pt] (5.2,-0.19) rectangle (7.2,0.19);
+\draw[fill=pltTeal!14, draw=pltTeal, line width=0.7pt] (9.2,-0.19) rectangle (12.4,0.19);
+
+\draw[pltInk, line width=0.65pt] (5.2,0.28) -- (5.2,-0.28) node[below=2.5mm, text=pltInk]{\(C-\delta\)};
+\draw[pltInk, line width=0.65pt] (7.2,0.28) -- (7.2,-0.28) node[below=2.5mm, text=pltInk]{\(C+\delta\)};
+\draw[pltInk, line width=0.65pt] (9.2,0.28) -- (9.2,-0.28) node[below=2.5mm, text=pltInk]{\(C+\delta+s\)};
+
+\node[align=center, text=pltSub, font=\sffamily\footnotesize] at (2.4,0.88){First answer fixed\\One challenge per verifier};
+\node[align=center, text=pltBlue, font=\sffamily\footnotesize\bfseries] at (6.2,0.92){Clock-dependent\\window closure};
+\node[align=center, text=pltTeal, font=\sffamily\footnotesize\bfseries] at (10.8,0.92){Private output\\can begin};
+
+\draw[<->, pltInk, line width=0.65pt] (7.25,-1.08) -- (9.15,-1.08)
+  node[midway, below=1.5pt, font=\sffamily\footnotesize, text=pltInk]{Separation \(s\)};
+\end{tikzpicture}

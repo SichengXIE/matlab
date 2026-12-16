@@ -1,0 +1,72 @@
+[
+  {
+    "source": "uav_joint_assurance_20261028/results/run_003/quantum_results.json",
+    "copy": "data/quantum_results.json",
+    "sha256": "aea2350d5648e7341ac1a10ab05308a032cfb8fdefd7eebb8bc2fc649a5c942e"
+  },
+  {
+    "source": "uav_joint_assurance_20261028/results/run_003/concurrency_results.json",
+    "copy": "data/concurrency_results.json",
+    "sha256": "fe562ad58ba23491f93da8a66e0aa1940c4a42718e129c9a6f9cbfd1850c6b10"
+  },
+  {
+    "source": "uav_joint_assurance_20261028/results/run_003/model_results.json",
+    "copy": "data/model_results.json",
+    "sha256": "6a74caf125f7407e35fb405edf7e1a53edd69a0a90c985835211a22c71aa6060"
+  },
+  {
+    "source": "uav_joint_assurance_20261028/results/run_003/mutation_results.json",
+    "copy": "data/mutation_results.json",
+    "sha256": "3623c2d064c65dbc88428a1b62135b4ae33bf6bc93668c7935a682384885b2b5"
+  },
+  {
+    "source": "uav_joint_assurance_20261028/results/run_003/mission_results.json",
+    "copy": "data/mission_results.json",
+    "sha256": "346474e8337f541ea57ba8a643ba92f7e368d3aa18b45d9e6ba842f5054e561e"
+  },
+  {
+    "source": "uav_joint_assurance_20261028/results/run_003/navigation_results.json",
+    "copy": "data/navigation_results.json",
+    "sha256": "aef15a9d3333d1364ce2dd6fde046753078e6fa0eef423eca27a795148cb10b5"
+  },
+  {
+    "source": "uav_joint_assurance_20261028/results/run_003/scheduling_results.json",
+    "copy": "data/scheduling_results.json",
+    "sha256": "d26a648a3650ab85a3180dda695dcae0784a4d06c54269f758bdfaa4d97a6851"
+  },
+  {
+    "source": "uav_joint_assurance_20261028/results/run_003/comparison_results.json",
+    "copy": "data/comparison_results.json",
+    "sha256": "f65fd57b9f427dcca553bc09a06cfd0d7be5af90bbca061e59de3d359a0b1319"
+  },
+  {
+    "source": "uav_joint_assurance_20261028/results/run_003/step_refinement.json",
+    "copy": "data/step_refinement.json",
+    "sha256": "f99ac3a7cb8d163ddc1961575af8f3ebcaa0661d9ca3e95c7576af3be2180a06"
+  },
+  {
+    "source": "uav_joint_assurance_20261028/results/run_003/test_results.json",
+    "copy": "data/test_results.json",
+    "sha256": "b0f91af78aace2fafebb0c3ee6dded8f0f091a2ef45a0c4a061dfc7d34aead92"
+  },
+  {
+    "source": "uav_joint_assurance_20261028/results/run_003/parameter_register.json",
+    "copy": "data/parameter_register.json",
+    "sha256": "90a209a245b799aacbcff74af7cfd90eed1776cfde3a24d65ee39b915caedfaa"
+  },
+  {
+    "source": "uav_tase_manuscript_20261028/data/matched_wrapper_ablation.json",
+    "copy": "data/matched_wrapper_ablation.json",
+    "sha256": "2f75c788eb6ed02bdb6b9c2b5332de5bb2d936a1f8dd72a7e78a64c35ec27abd"
+  },
+  {
+    "source": "uav_tase_manuscript_20261028/data/quantum_all_configurations.csv",
+    "copy": "data/quantum_all_configurations.csv",
+    "sha256": "958f3af8c07417e5be58c224b64ac88a4aa897eb610a7e2ad395ad806302108f"
+  },
+  {
+    "source": "uav_tase_manuscript_20261028/data/results_macros.tex",
+    "copy": "data/results_macros.tex",
+    "sha256": "e976f2c90ce059b1c4e97e2ecc4edf62616eea6bc114dfeb32a312a0399ee100"
+  }
+]

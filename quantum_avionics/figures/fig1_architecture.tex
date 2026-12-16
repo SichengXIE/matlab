@@ -1,0 +1,97 @@
+\resizebox{\textwidth}{!}{%
+\begin{tikzpicture}[x=1cm, y=1cm, font=\sffamily, >=Stealth, every node/.style={inner sep=0pt, outer sep=0pt}]
+
+\definecolor{pltInk}{RGB}{26,26,26}
+\definecolor{pltSub}{RGB}{72,78,86}
+\definecolor{pltMute}{RGB}{138,146,156}
+\definecolor{pltRule}{RGB}{204,210,218}
+\definecolor{pltBlue}{RGB}{60,84,136}
+\definecolor{pltBlueTint}{RGB}{244,247,251}
+\definecolor{pltTeal}{RGB}{0,139,116}
+\definecolor{pltTealTint}{RGB}{242,249,247}
+\definecolor{pltRed}{RGB}{207,74,54}
+\definecolor{pltRedMid}{RGB}{224,116,86}
+\definecolor{pltRedDark}{RGB}{152,32,28}
+\definecolor{pltCoral}{RGB}{232,163,150}
+\definecolor{pltGray}{RGB}{184,191,200}
+\definecolor{pltSlate}{RGB}{98,108,120}
+
+\useasboundingbox (0,0) rectangle (18.2,7.15);
+
+\fill[pltBlueTint] (0.05,1.35) rectangle (5.50,6.68);
+\draw[pltBlue, line width=1.0pt] (0.05,6.68) -- (5.50,6.68);
+\node[anchor=west, font=\sffamily\fontsize{8.0}{9.4}\bfseries\selectfont, text=pltBlue] at (0.10,6.92) {Provider domains (ground-side)};
+
+\fill[pltTealTint] (7.40,1.35) rectangle (18.15,6.68);
+\draw[pltTeal, line width=1.0pt] (7.40,6.68) -- (18.15,6.68);
+\node[anchor=west, font=\sffamily\fontsize{8.0}{9.4}\bfseries\selectfont, text=pltTeal] at (7.46,6.92) {Aircraft avionics};
+
+\draw[pltMute, line width=0.55pt, dash pattern=on 2.5pt off 2.2pt] (6.45,1.35) -- (6.45,6.68);
+\node[anchor=south, font=\sffamily\fontsize{6.3}{7.4}\selectfont, text=pltSub] at (6.45,6.78) {Air--ground link};
+
+\draw[pltMute, line width=0.55pt, dash pattern=on 2.5pt off 2.2pt] (12.36,1.35) -- (12.36,6.68);
+\node[anchor=south, font=\sffamily\fontsize{6.3}{7.4}\selectfont, text=pltSub] at (12.36,6.78) {IMA partition};
+
+\fill[white] (0.28,3.88) rectangle (5.28,6.36);
+\draw[pltBlue, line width=0.72pt] (0.28,3.88) rectangle (5.28,6.36);
+\node[anchor=west, font=\sffamily\fontsize{7.9}{9.2}\bfseries\selectfont, text=pltInk] at (0.48,6.07) {Domain A};
+\node[anchor=east, font=\sffamily\fontsize{7.0}{8.2}\itshape\selectfont, text=pltBlue] at (5.08,6.07) {selected};
+\draw[pltBlue!28, line width=0.45pt] (0.46,5.84) -- (5.10,5.84);
+\node[anchor=west, font=\sffamily\fontsize{7.4}{8.8}\selectfont, text=pltInk] at (0.48,5.42) {BB84 response verification};
+\node[anchor=west, font=\sffamily\fontsize{7.4}{8.8}\selectfont, text=pltInk] at (0.48,4.88) {Local log and accepting proof};
+\node[anchor=west, font=\sffamily\fontsize{7.4}{8.8}\selectfont, text=pltInk] at (0.48,4.34) {Provider session start};
+
+\draw[pltSub, line width=0.68pt, <->] (0.92,3.10) -- (0.92,3.85);
+\node[anchor=west, font=\sffamily\fontsize{6.8}{8.0}\selectfont, text=pltSub] at (1.13,3.47) {Asynchronous spending notices};
+
+\fill[white] (0.28,1.62) rectangle (5.28,3.06);
+\draw[pltBlue!70, line width=0.65pt] (0.28,1.62) rectangle (5.28,3.06);
+\node[anchor=west, font=\sffamily\fontsize{7.8}{9.2}\bfseries\selectfont, text=pltInk] at (0.48,2.78) {Domain B};
+\node[anchor=east, font=\sffamily\fontsize{7.0}{8.2}\itshape\selectfont, text=pltSub] at (5.08,2.78) {alternate};
+\draw[pltBlue!22, line width=0.45pt] (0.46,2.56) -- (5.10,2.56);
+\node[anchor=west, font=\sffamily\fontsize{7.4}{8.8}\selectfont, text=pltSub] at (0.48,2.10) {Own verifier, log, and start};
+
+\fill[white] (7.62,3.34) rectangle (11.68,6.36);
+\draw[pltTeal, line width=0.72pt] (7.62,3.34) rectangle (11.68,6.36);
+\node[anchor=west, font=\sffamily\fontsize{7.9}{9.2}\bfseries\selectfont, text=pltInk] at (7.84,6.07) {Gateway (AAG)};
+\draw[pltTeal!28, line width=0.45pt] (7.82,5.84) -- (11.48,5.84);
+\node[anchor=west, font=\sffamily\fontsize{7.4}{8.8}\selectfont, text=pltInk] at (7.84,5.42) {Verify signed A status};
+\node[anchor=west, font=\sffamily\fontsize{7.4}{8.8}\selectfont, text=pltInk] at (7.84,4.88) {Bind mission and epoch};
+\node[anchor=west, font=\sffamily\fontsize{7.4}{8.8}\selectfont, text=pltInk] at (7.84,4.34) {Issue corridor permit};
+\node[anchor=west, font=\sffamily\fontsize{7.4}{8.8}\selectfont, text=pltSub] at (7.84,3.80) {Lower-priority work};
+
+\fill[white] (13.05,3.34) rectangle (17.90,6.36);
+\draw[pltTeal, line width=1.1pt] (13.05,3.34) rectangle (17.90,6.36);
+\node[anchor=west, font=\sffamily\fontsize{7.9}{9.2}\bfseries\selectfont, text=pltTeal] at (13.27,6.07) {Protected flight control (FCC)};
+\draw[pltTeal!45, line width=0.55pt] (13.25,5.84) -- (17.70,5.84);
+\node[anchor=west, font=\sffamily\fontsize{7.4}{8.8}\selectfont, text=pltInk] at (13.27,5.42) {Check stopping margin $R$};
+\node[anchor=west, font=\sffamily\fontsize{7.4}{8.8}\selectfont, text=pltInk] at (13.27,4.88) {Own revoke / restore epoch};
+\node[anchor=west, font=\sffamily\fontsize{7.4}{8.8}\selectfont, text=pltInk] at (13.27,4.34) {Check entry envelope \& permit};
+\node[anchor=west, font=\sffamily\fontsize{7.4}{8.8}\selectfont, text=pltInk] at (13.27,3.80) {Brake or enter corridor};
+
+\draw[pltInk, line width=0.82pt, ->] (5.30,4.96) -- (7.60,4.96);
+\node[fill=white, inner xsep=2.5pt, inner ysep=1.2pt, align=center,
+      font=\sffamily\fontsize{6.8}{8.0}\selectfont, text=pltInk] at (6.45,5.42) {Classical\\[-0.5pt]signed status};
+
+\draw[pltInk, line width=0.82pt, ->] (11.70,4.96) -- (13.03,4.96);
+\node[fill=pltTealTint, inner xsep=2.5pt, inner ysep=1.2pt, align=center,
+      font=\sffamily\fontsize{6.8}{8.0}\selectfont, text=pltInk] at (12.36,5.42) {Async\\[-0.5pt]permit};
+
+\draw[pltInk, line width=0.82pt, ->] (15.475,3.32) -- (15.475,2.30);
+\node[anchor=west, font=\sffamily\fontsize{6.8}{8.0}\selectfont, text=pltSub] at (15.65,2.82) {Brake or entry};
+
+\draw[pltRed, line width=1.15pt, dash pattern=on 4pt off 2.2pt] (13.10,2.22) -- (17.85,2.22);
+\foreach \xx in {13.25,13.60,13.95,14.30,14.65,15.00,15.35,15.70,16.05,16.40,16.75,17.10,17.45,17.75}{
+  \draw[pltRed!45, line width=0.45pt] (\xx,2.22) -- (\xx-0.14,2.04);
+}
+\node[anchor=north, font=\sffamily\fontsize{7.5}{8.8}\bfseries\selectfont, text=pltRed] at (15.475,1.86) {Physical corridor boundary};
+
+\draw[pltRule, line width=0.55pt] (0.05,1.08) -- (18.15,1.08);
+\node[anchor=west, font=\sffamily\fontsize{7.5}{8.8}\bfseries\selectfont, text=pltBlue] at (0.10,0.74) {Provider timing};
+\node[anchor=west, font=\sffamily\fontsize{7.1}{8.4}\selectfont, text=pltSub] at (0.10,0.34) {2 ms clock bound  \textbullet{}  250 ms evidence window  \textbullet{}  1 s spend-delay comparison};
+
+\node[anchor=west, font=\sffamily\fontsize{7.5}{8.8}\bfseries\selectfont, text=pltTeal] at (10.75,0.74) {Aircraft timing};
+\node[anchor=west, font=\sffamily\fontsize{7.1}{8.4}\selectfont, text=pltSub] at (10.75,0.34) {50 ms checks  \textbullet{}  150 ms modeled brake response};
+
+\end{tikzpicture}%
+}%
