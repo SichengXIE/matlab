@@ -1,0 +1,25 @@
+nominal/stress 0 pre 417 old 417 veto 0 prosp 252 new 417 veto 0
+lookup: symmetric, precheck, directional 417 252 417
+ties 6
+guaranteed 414 0.30876055709093364
+eligible; classical ceiling 417 0.19805555555555557
+nominal/stress 0.05 pre 368 old 361 veto 7 prosp 208 new 368 veto 0
+lookup: symmetric, precheck, directional 345 200 351
+A directional 785
+A symmetric 0
+A unsafe precommit rejected
+A 0 False False
+A 0 True True
+A 32 False False
+A 32 True True
+A 256 False False
+A 256 True True
+B directional 785
+B symmetric 0
+B unsafe precommit rejected
+B 0 False False
+B 0 True True
+B 32 False False
+B 32 True True
+B 256 False False
+B 256 True True

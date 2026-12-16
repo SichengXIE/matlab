@@ -25,7 +25,7 @@ T_{\mathrm{reach}}(v,a)=\frac{D_0}{v}-\tau_f-\frac{v}{2a}.
 
 连续时间下，最先约束固定门的是 11 m/s、1 m/s² 工况，\(T_{\mathrm{reach}}=1157/220\approx 5.25909\) s。该时刻已到达边界，因此零越界固定门须严格早于它。5.25 s 和 10.55 s 各用全部 1,152 案例复跑签名闭环。其余前沿点、5.30 s 边界复核和原 12 s 门用全部 50 ms 导航年龄案例复跑。5,376 条固定门复跑记录与解析判定逐条一致。
 
-[图 1　固定阈值 Pareto 前沿](fig1_fixed_threshold_pareto.pdf)
+[图 1　固定阈值 Pareto 前沿](fig1_fixed_threshold_pareto.png)
 
 ## 2. 配对准入与闭合速度
 
@@ -47,7 +47,7 @@ T_{\mathrm{reach}}(v,a)=\frac{D_0}{v}-\tau_f-\frac{v}{2a}.
 
 每档速度有 192 个请求。7–8 m/s 区间按 0.01 m/s 细扫显示两个离散换号断点。原标量模型在 **约 7.314–7.337 m/s** 出现等准入区间，两个边界分别由 2 m/s² 制动工况中的 12.05 s 和 12.00 s 送达触发。签名闭环复跑覆盖 7.31、7.32、7.33、7.34 m/s 的各 192 对，差值依次为 **+1.56、0、0、−1.56 pp**。
 
-[图 2　准入率随闭合速度变化](fig2_admission_by_speed.pdf) · [配对表的 LaTeX 源码](paired_admissions_table.tex)
+[图 2　准入率随闭合速度变化](fig2_admission_by_speed.png) · [配对数据 CSV](paired_admissions.csv)
 
 ## 3. 决策相位与 363 次边界事件
 
@@ -55,7 +55,7 @@ T_{\mathrm{reach}}(v,a)=\frac{D_0}{v}-\tau_f-\frac{v}{2a}.
 
 在名义时钟和匀速进近下，导航位置是 \(x_0+v(t-\tau)\)，年龄上界为 \(\tau^+=\tau+4\,\mathrm{ms}\)。用年龄上界外推位置时，\(\tau\) 项抵消，仍保留 4 ms 时钟裕量。因而在有效年龄区间内，决定提前撤权的主要变量是闭合速度和保证制动能力，相位边界竖直。真实年龄超过 96 ms 时，年龄上界超过 100 ms，两种门都触发时效保护。加速段或额外时钟残差可改变这个相位边界。本图使用原试验的名义匀速与时钟条件。
 
-[图 3　闭合速度与导航年龄决策相位图](fig3_decision_phases.pdf) · [363 条边界事件](fixed_12s_boundary_events.csv)
+[图 3　闭合速度与导航年龄决策相位图](fig3_decision_phases.png) · [363 条边界事件](../reproduce/frozen/fixed_12s_boundary_events.csv)
 
 ## 可放入正文的结果表述
 
@@ -65,11 +65,11 @@ T_{\mathrm{reach}}(v,a)=\frac{D_0}{v}-\tau_f-\frac{v}{2a}.
 
 ## 复现
 
-在解包后的顶层目录使用 Python 3.12 和 requirements.txt 的依赖版本运行以下命令。
+在 quantum_avionics/reproduce 目录使用 Python 3.12 和 requirements.txt 的依赖版本运行以下命令。
 
     python -m pip install -r requirements.txt
-    python -B -m uav_tase_manuscript_20261028.analysis.gate_pareto --input input/trials.csv --output rerun
+    python -B -m uav_tase_manuscript_20261028.analysis.gate_pareto --input frozen/gate_trials.csv --output rerun
     python -B -m uav_tase_manuscript_20261028.analysis.gate_pareto_figures --output rerun
     python -B -m unittest uav_tase_manuscript_20261028.analysis.test_gate_pareto
 
-输入 trials.csv 的 SHA-256 为 76a3576c1f40ea60dff969cfe23943fc8a5313f533dd1dfee6b6cf5f4039f70a。signed_replay.csv 保留新增的 6,912 条签名闭环记录。fixed_continuous_regimes.csv 保存连续门限的精确有理数端点。小数速度复跑修正了到达入口后浮点残差造成的零步长，原 2,304 条主记录按相同逻辑重现，140 项回归测试通过。
+输入 gate_trials.csv 的 SHA-256 为 76a3576c1f40ea60dff969cfe23943fc8a5313f533dd1dfee6b6cf5f4039f70a。signed_replay.csv 保留新增的 6,912 条签名闭环记录。fixed_continuous_regimes.csv 保存连续门限的精确有理数端点。小数速度复跑修正了到达入口后浮点残差造成的零步长，原 2,304 条主记录按相同逻辑重现，140 项回归测试通过。

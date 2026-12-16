@@ -2884,9 +2884,9 @@ Unmod.\ ramp & 462, 402+18 & 207, 78+9 & 407, 42+10 & 345, 0+6 & 200, 0 & 361, 0
 
 \label{SM-replay}
 The replay scripts, pinned dependencies and reference outputs are available in the project repository under \path{quantum_avionics/reproduce}:\par
-\noindent\url{https://github.com/gyr-z/matlab/tree/main/quantum_avionics/reproduce}
+\noindent\url{https://github.com/SichengXIE/matlab/tree/main/quantum_avionics/reproduce}
 
-With Python 3.12, install the packages in \path{requirements.txt} and run \path{verify_replays.py} from that directory. The numerical replay computes the eligibility counts, admission bounds, delay map in Fig.~\ref{fig:map} and two-threshold examples. The signed integration test uses temporary journals to check the selected route, directional geometry and stale permits after restart. The verifier compares both outputs with the archived reference values and checks the matched service comparison and two-domain state model. The separate MATLAB experiment in Section~\ref{SM-sec:command_governor} uses \path{run_geofence_1d.m} at the repository root.
+With Python 3.12, install the packages in \path{requirements.txt} and run \path{verify_replays.py} from that directory. The numerical replay computes the eligibility counts, admission bounds, delay map in Fig.~\ref{fig:map} and two-threshold examples. The signed integration test uses temporary journals to check the selected route, directional geometry and stale permits after restart. The verifier compares both outputs with the archived reference values and checks the matched service comparison and two-domain state model. The separate MATLAB experiment in Section~\ref{SM-sec:command_governor} uses \path{matlab/run_geofence_1d.m}.
 
 \section{Continuous One-Dimensional Command-Governor Extension}
 \label{SM-sec:command_governor}

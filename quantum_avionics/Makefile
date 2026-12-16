@@ -25,3 +25,7 @@ test: test-extended
 		uav_joint_assurance_20261028.test_joint \
 		uav_tase_manuscript_20261028.analysis.test_gate_comparison \
 		uav_tase_manuscript_20261028.analysis.test_gate_pareto
+
+.PHONY: verify
+verify:
+	"$(PYTHON)" -B reproduce/verify_replays.py

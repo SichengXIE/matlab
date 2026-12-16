@@ -1,0 +1,12 @@
+*.aux
+*.log
+*.out
+*.synctex.gz
+*.toc
+*.fls
+*.fdb_latexmk
+.DS_Store
+__pycache__/
+.venv/
+matlab/结果/
+manuscript/Draf.pdf
