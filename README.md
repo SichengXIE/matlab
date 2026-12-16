@@ -18,7 +18,7 @@ How long can an aircraft wait for two providers to agree before it must brake? T
 
 The bounds assume identical approaches, a fixed waiting policy and the paper’s transport model. Evidence includes mathematical proofs, simulation and signed software tests. Flight trials and physical quantum memories remain untested.
 
-上述界限假设两条航线的进近条件相同，等待策略固定，并采用论文的传输模型。证据包括数学证明、仿真和签名软件测试，尚未开展实飞或物理量子存储验证。
+上述界限假设两条航线的进近条件相同，等待策略固定，并采用论文的传输模型。证据包括数学证明、仿真和签名软件测试。
 
 ## Quick start / 快速开始
 
