@@ -1,4 +1,4 @@
-outputFolder = fullfile(fileparts(mfilename('fullpath')), '结果');
+outputFolder = fullfile(fileparts(mfilename('fullpath')), 'results');
 if ~isfolder(outputFolder)
     mkdir(outputFolder);
 end
@@ -11,19 +11,19 @@ distanceGrid = 0:0.1:14.9;
 speedLimit = closureSpeedLimit(distanceGrid, positionUpdateInterval, ...
     brakingDeceleration, positionStd);
 
-figure1 = figure('Name', '图 1 最大允许接近速度', 'NumberTitle', 'off', ...
+figure1 = figure('Name', 'Figure 1 - Maximum Allowable Closure Speed', 'NumberTitle', 'off', ...
     'Color', 'w', 'Visible', 'off', 'Position', [100 100 720 500]);
 ax1 = axes(figure1);
 plot(ax1, distanceGrid, speedLimit, 'b-', 'LineWidth', 1.6);
-title(ax1, '图 1　距边界距离与最大允许接近速度');
-xlabel(ax1, '距边界距离 (m)');
-ylabel(ax1, '最大允许接近速度 (m/s)');
+title(ax1, 'Figure 1. Maximum Allowable Closure Speed vs. Distance to Boundary');
+xlabel(ax1, 'Distance to boundary (m)');
+ylabel(ax1, 'Maximum allowable closure speed (m/s)');
 xlim(ax1, [0 15]);
 ylim(ax1, [0 9]);
 xticks(ax1, 0:2:14);
 yticks(ax1, 0:9);
-set(ax1, 'FontName', 'Microsoft YaHei', 'FontSize', 11, 'Box', 'on');
-exportgraphics(ax1, fullfile(outputFolder, '图1_最大允许接近速度.png'), ...
+set(ax1, 'FontName', 'Arial', 'FontSize', 11, 'Box', 'on');
+exportgraphics(ax1, fullfile(outputFolder, 'Figure1_Maximum_Allowable_Closure_Speed.png'), ...
     'Resolution', 180);
 modelStep = 0.1;
 A = [1 modelStep; 0 0.94];
@@ -55,7 +55,7 @@ for k = 1:numel(pilotCommand)
         positionUpdateInterval, brakingDeceleration, positionStd);
     if ~feasible(1)
         if ~feasible(0)
-            error('t = %.1f s：零指令也无法满足预测围栏约束。', time(k));
+            error('At t = %.1f s, even zero input violates the predicted geofence constraint.', time(k));
         end
         lower = 0;
         upper = 1;
@@ -81,7 +81,7 @@ limitFiltered = closureSpeedLimit(distanceFiltered, positionUpdateInterval, ...
 
 rawColor = [0.76 0.28 0.13];
 filteredColor = [0.08 0.34 0.68];
-compareFigure = figure('Name', '一维电子围栏仿真对照', 'NumberTitle', 'off', ...
+compareFigure = figure('Name', 'One-Dimensional Geofence Simulation', 'NumberTitle', 'off', ...
     'Color', 'w', 'Visible', 'off', 'Position', [100 100 900 790]);
 tiles = tiledlayout(compareFigure, 3, 1, 'TileSpacing', 'compact', 'Padding', 'compact');
 
@@ -89,15 +89,18 @@ distanceAx = nexttile(tiles);
 plot(distanceAx, time, distanceRaw, 'Color', rawColor, 'LineWidth', 1.7);
 hold(distanceAx, 'on');
 plot(distanceAx, time, distanceFiltered, 'Color', filteredColor, 'LineWidth', 1.7);
-yline(distanceAx, 0, ':k', '越界线', 'LabelHorizontalAlignment', 'left');
-title(distanceAx, '边界距离（对应图 2、图 4 的轨迹对照）');
-ylabel(distanceAx, '有符号距离 (m)');
-legend(distanceAx, '关闭滤波', '启用滤波', 'Location', 'northeast');
+yline(distanceAx, 0, ':k', 'Boundary', 'LabelHorizontalAlignment', 'left');
+title(distanceAx, 'Distance to the Geofence Boundary (Figs. 2 and 4)');
+ylabel(distanceAx, 'Signed distance (m)');
+legend(distanceAx, 'Filter off', 'Filter on', 'Location', 'northeast');
 
 calloutOffset = 0.04*(time(end) - time(1));
 distanceSpan = diff(ylim(distanceAx));
 firstRawBreach = find(distanceRaw < 0, 1);
 if ~isempty(firstRawBreach) && firstRawBreach > 1
+    % Estimate the crossing time by linear interpolation between the last
+    % nonnegative sample and the first negative one. crossingFraction gives
+    % the fraction of the 0.1 s interval elapsed when the distance reaches zero.
     previousSample = firstRawBreach - 1;
     crossingFraction = distanceRaw(previousSample) / ...
         (distanceRaw(previousSample) - distanceRaw(firstRawBreach));
@@ -108,27 +111,27 @@ if ~isempty(firstRawBreach) && firstRawBreach > 1
         'Color', rawColor, 'HandleVisibility', 'off');
     plot(distanceAx, rawBreachTime, 0, 'o', 'Color', rawColor, ...
         'MarkerFaceColor', 'w', 'LineWidth', 1.5, 'HandleVisibility', 'off');
-    breachLabel = sprintf('越界约 %.2f s', rawBreachTime);
+    breachLabel = sprintf('Crossing at %.2f s', rawBreachTime);
     text(distanceAx, breachLabelX, breachLabelY, breachLabel, ...
         'Color', rawColor, 'HorizontalAlignment', 'right', ...
-        'VerticalAlignment', 'middle', 'FontName', 'Microsoft YaHei', ...
+        'VerticalAlignment', 'middle', 'FontName', 'Arial', ...
         'BackgroundColor', 'w', 'Margin', 4);
 end
 
 [minFilteredDistance, minFilteredIndex] = min(distanceFiltered);
 minFilteredTime = time(minFilteredIndex);
-minLabelX = minFilteredTime - calloutOffset;
+minLabelX = minFilteredTime - 5*calloutOffset;
 minLabelY = minFilteredDistance + 0.24*distanceSpan;
 line(distanceAx, [minLabelX minFilteredTime], [minLabelY minFilteredDistance], ...
     'Color', filteredColor, 'HandleVisibility', 'off');
 plot(distanceAx, minFilteredTime, minFilteredDistance, 'o', ...
     'Color', filteredColor, 'MarkerFaceColor', 'w', 'LineWidth', 1.5, ...
     'Clipping', 'off', 'HandleVisibility', 'off');
-minLabel = sprintf('最小边界距离 %.2f m\n结束时接近速度 %.5f m/s', ...
+minLabel = sprintf('Minimum clearance: %.2f m\nFinal closure speed: %.5f m/s', ...
     minFilteredDistance, stateFiltered(2, end));
 text(distanceAx, minLabelX, minLabelY, minLabel, ...
     'Color', filteredColor, 'HorizontalAlignment', 'right', ...
-    'VerticalAlignment', 'middle', 'FontName', 'Microsoft YaHei', ...
+    'VerticalAlignment', 'middle', 'FontName', 'Arial', ...
     'BackgroundColor', 'w', 'Margin', 4);
 
 speedAx = nexttile(tiles);
@@ -137,29 +140,31 @@ hold(speedAx, 'on');
 plot(speedAx, time, stateFiltered(2, :), 'Color', filteredColor, 'LineWidth', 1.7);
 plot(speedAx, time, limitRaw, '--', 'Color', rawColor, 'LineWidth', 1.2);
 plot(speedAx, time, limitFiltered, '--', 'Color', filteredColor, 'LineWidth', 1.2);
-title(speedAx, '实际接近速度与各自位置的速度上限');
-ylabel(speedAx, '接近速度 (m/s)');
-legend(speedAx, '关闭滤波速度', '启用滤波速度', '关闭滤波位置的上限', ...
-    '启用滤波位置的上限', 'Location', 'northeast');
+title(speedAx, 'Closure Speed and Position-Dependent Speed Limits');
+ylabel(speedAx, 'Closure speed (m/s)');
+legend(speedAx, 'Speed (filter off)', 'Speed (filter on)', 'Speed limit (filter off)', ...
+    'Speed limit (filter on)', 'Location', 'northeast');
 
 betaAx = nexttile(tiles);
 stairs(betaAx, time, ones(size(time)), ':', 'Color', rawColor, 'LineWidth', 1.5);
 hold(betaAx, 'on');
+% beta has one value per control interval, so it is one sample shorter than time.
+% Repeat beta(end) to match the time vector and extend the last step to the end.
 stairs(betaAx, time, [beta beta(end)], 'Color', filteredColor, 'LineWidth', 1.7);
-title(betaAx, '指令缩放（对应图 3、图 5 的 beta 对照）');
+title(betaAx, 'Command Scaling (Figs. 3 and 5)');
 ylabel(betaAx, '\beta');
-xlabel(betaAx, '仿真时间 (s)');
+xlabel(betaAx, 'Simulation time (s)');
 ylim(betaAx, [-0.05 1.15]);
-legend(betaAx, '关闭滤波', '启用滤波', 'Location', 'southwest');
+legend(betaAx, 'Filter off', 'Filter on', 'Location', 'southwest');
 
 allAxes = [distanceAx speedAx betaAx];
 linkaxes(allAxes, 'x');
 xlim(betaAx, [time(1) time(end)]);
-set(allAxes, 'FontName', 'Microsoft YaHei', 'FontSize', 11, 'Box', 'on');
+set(allAxes, 'FontName', 'Arial', 'FontSize', 11, 'Box', 'on');
 grid(distanceAx, 'on');
 grid(speedAx, 'on');
 grid(betaAx, 'on');
-comparisonFilename = sprintf('图2至图5_一维滤波对照_%gs.png', simulationEndTime);
+comparisonFilename = sprintf('Figures2to5_1D_Filter_Comparison_%gs.png', simulationEndTime);
 exportgraphics(tiles, fullfile(outputFolder, comparisonFilename), ...
     'Resolution', 180);
 if batchStartupOptionUsed
