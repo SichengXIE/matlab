@@ -1,6 +1,6 @@
 # Deadline-constrained corridor admission / 截止时间约束下的走廊准入
 
-Use the full SichengXIE/matlab checkout. From quantum_avionics/reproduce, with Python 3.12 in a fresh virtual environment, run
+Use the full gyr-z/matlab checkout. From quantum_avionics/reproduce, with Python 3.12 in a fresh virtual environment, run
 
     python -m pip install -r requirements.txt
     python verify_replays.py
