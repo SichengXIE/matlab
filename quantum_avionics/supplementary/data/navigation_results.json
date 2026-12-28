@@ -1,0 +1,729 @@
+{
+  "clock_model": "each clock absolute error <= delta; relative error <= 2delta",
+  "entry_transition_region_m": [
+    -5,
+    5
+  ],
+  "rows": [
+    {
+      "true_age_ms": 0,
+      "receiver_error_ms": -2,
+      "source_error_ms": -2,
+      "position_error_m": -2.0,
+      "age_upper_ms": 4,
+      "age_bound_valid": true,
+      "position_interval_m": [
+        -4.024,
+        0.02400000000000002
+      ],
+      "truth_contained": true,
+      "fresh": true,
+      "entry_region_valid": true
+    },
+    {
+      "true_age_ms": 0,
+      "receiver_error_ms": -2,
+      "source_error_ms": -2,
+      "position_error_m": 2.0,
+      "age_upper_ms": 4,
+      "age_bound_valid": true,
+      "position_interval_m": [
+        -0.02400000000000002,
+        4.024
+      ],
+      "truth_contained": true,
+      "fresh": true,
+      "entry_region_valid": true
+    },
+    {
+      "true_age_ms": 0,
+      "receiver_error_ms": -2,
+      "source_error_ms": 2,
+      "position_error_m": -2.0,
+      "age_upper_ms": 0,
+      "age_bound_valid": true,
+      "position_interval_m": [
+        -4.0,
+        0.0
+      ],
+      "truth_contained": true,
+      "fresh": true,
+      "entry_region_valid": true
+    },
+    {
+      "true_age_ms": 0,
+      "receiver_error_ms": -2,
+      "source_error_ms": 2,
+      "position_error_m": 2.0,
+      "age_upper_ms": 0,
+      "age_bound_valid": true,
+      "position_interval_m": [
+        0.0,
+        4.0
+      ],
+      "truth_contained": true,
+      "fresh": true,
+      "entry_region_valid": true
+    },
+    {
+      "true_age_ms": 0,
+      "receiver_error_ms": 2,
+      "source_error_ms": -2,
+      "position_error_m": -2.0,
+      "age_upper_ms": 8,
+      "age_bound_valid": true,
+      "position_interval_m": [
+        -4.048,
+        0.04800000000000004
+      ],
+      "truth_contained": true,
+      "fresh": true,
+      "entry_region_valid": true
+    },
+    {
+      "true_age_ms": 0,
+      "receiver_error_ms": 2,
+      "source_error_ms": -2,
+      "position_error_m": 2.0,
+      "age_upper_ms": 8,
+      "age_bound_valid": true,
+      "position_interval_m": [
+        -0.04800000000000004,
+        4.048
+      ],
+      "truth_contained": true,
+      "fresh": true,
+      "entry_region_valid": true
+    },
+    {
+      "true_age_ms": 0,
+      "receiver_error_ms": 2,
+      "source_error_ms": 2,
+      "position_error_m": -2.0,
+      "age_upper_ms": 4,
+      "age_bound_valid": true,
+      "position_interval_m": [
+        -4.024,
+        0.02400000000000002
+      ],
+      "truth_contained": true,
+      "fresh": true,
+      "entry_region_valid": true
+    },
+    {
+      "true_age_ms": 0,
+      "receiver_error_ms": 2,
+      "source_error_ms": 2,
+      "position_error_m": 2.0,
+      "age_upper_ms": 4,
+      "age_bound_valid": true,
+      "position_interval_m": [
+        -0.02400000000000002,
+        4.024
+      ],
+      "truth_contained": true,
+      "fresh": true,
+      "entry_region_valid": true
+    },
+    {
+      "true_age_ms": 50,
+      "receiver_error_ms": -2,
+      "source_error_ms": -2,
+      "position_error_m": -2.0,
+      "age_upper_ms": 54,
+      "age_bound_valid": true,
+      "position_interval_m": [
+        -4.624,
+        0.02400000000000002
+      ],
+      "truth_contained": true,
+      "fresh": true,
+      "entry_region_valid": true
+    },
+    {
+      "true_age_ms": 50,
+      "receiver_error_ms": -2,
+      "source_error_ms": -2,
+      "position_error_m": 2.0,
+      "age_upper_ms": 54,
+      "age_bound_valid": true,
+      "position_interval_m": [
+        -0.6239999999999999,
+        4.024
+      ],
+      "truth_contained": true,
+      "fresh": true,
+      "entry_region_valid": true
+    },
+    {
+      "true_age_ms": 50,
+      "receiver_error_ms": -2,
+      "source_error_ms": 2,
+      "position_error_m": -2.0,
+      "age_upper_ms": 50,
+      "age_bound_valid": true,
+      "position_interval_m": [
+        -4.6,
+        0.0
+      ],
+      "truth_contained": true,
+      "fresh": true,
+      "entry_region_valid": true
+    },
+    {
+      "true_age_ms": 50,
+      "receiver_error_ms": -2,
+      "source_error_ms": 2,
+      "position_error_m": 2.0,
+      "age_upper_ms": 50,
+      "age_bound_valid": true,
+      "position_interval_m": [
+        -0.5999999999999999,
+        4.0
+      ],
+      "truth_contained": true,
+      "fresh": true,
+      "entry_region_valid": true
+    },
+    {
+      "true_age_ms": 50,
+      "receiver_error_ms": 2,
+      "source_error_ms": -2,
+      "position_error_m": -2.0,
+      "age_upper_ms": 58,
+      "age_bound_valid": true,
+      "position_interval_m": [
+        -4.648,
+        0.04800000000000004
+      ],
+      "truth_contained": true,
+      "fresh": true,
+      "entry_region_valid": true
+    },
+    {
+      "true_age_ms": 50,
+      "receiver_error_ms": 2,
+      "source_error_ms": -2,
+      "position_error_m": 2.0,
+      "age_upper_ms": 58,
+      "age_bound_valid": true,
+      "position_interval_m": [
+        -0.6479999999999999,
+        4.048
+      ],
+      "truth_contained": true,
+      "fresh": true,
+      "entry_region_valid": true
+    },
+    {
+      "true_age_ms": 50,
+      "receiver_error_ms": 2,
+      "source_error_ms": 2,
+      "position_error_m": -2.0,
+      "age_upper_ms": 54,
+      "age_bound_valid": true,
+      "position_interval_m": [
+        -4.624,
+        0.02400000000000002
+      ],
+      "truth_contained": true,
+      "fresh": true,
+      "entry_region_valid": true
+    },
+    {
+      "true_age_ms": 50,
+      "receiver_error_ms": 2,
+      "source_error_ms": 2,
+      "position_error_m": 2.0,
+      "age_upper_ms": 54,
+      "age_bound_valid": true,
+      "position_interval_m": [
+        -0.6239999999999999,
+        4.024
+      ],
+      "truth_contained": true,
+      "fresh": true,
+      "entry_region_valid": true
+    },
+    {
+      "true_age_ms": 96,
+      "receiver_error_ms": -2,
+      "source_error_ms": -2,
+      "position_error_m": -2.0,
+      "age_upper_ms": 100,
+      "age_bound_valid": true,
+      "position_interval_m": [
+        -5.176,
+        0.02400000000000002
+      ],
+      "truth_contained": true,
+      "fresh": true,
+      "entry_region_valid": false
+    },
+    {
+      "true_age_ms": 96,
+      "receiver_error_ms": -2,
+      "source_error_ms": -2,
+      "position_error_m": 2.0,
+      "age_upper_ms": 100,
+      "age_bound_valid": true,
+      "position_interval_m": [
+        -1.1760000000000002,
+        4.024
+      ],
+      "truth_contained": true,
+      "fresh": true,
+      "entry_region_valid": true
+    },
+    {
+      "true_age_ms": 96,
+      "receiver_error_ms": -2,
+      "source_error_ms": 2,
+      "position_error_m": -2.0,
+      "age_upper_ms": 96,
+      "age_bound_valid": true,
+      "position_interval_m": [
+        -5.152,
+        0.0
+      ],
+      "truth_contained": true,
+      "fresh": true,
+      "entry_region_valid": false
+    },
+    {
+      "true_age_ms": 96,
+      "receiver_error_ms": -2,
+      "source_error_ms": 2,
+      "position_error_m": 2.0,
+      "age_upper_ms": 96,
+      "age_bound_valid": true,
+      "position_interval_m": [
+        -1.1520000000000001,
+        4.0
+      ],
+      "truth_contained": true,
+      "fresh": true,
+      "entry_region_valid": true
+    },
+    {
+      "true_age_ms": 96,
+      "receiver_error_ms": 2,
+      "source_error_ms": -2,
+      "position_error_m": -2.0,
+      "age_upper_ms": 104,
+      "age_bound_valid": true,
+      "position_interval_m": [
+        -5.2,
+        0.04800000000000004
+      ],
+      "truth_contained": true,
+      "fresh": false,
+      "entry_region_valid": false
+    },
+    {
+      "true_age_ms": 96,
+      "receiver_error_ms": 2,
+      "source_error_ms": -2,
+      "position_error_m": 2.0,
+      "age_upper_ms": 104,
+      "age_bound_valid": true,
+      "position_interval_m": [
+        -1.2000000000000002,
+        4.048
+      ],
+      "truth_contained": true,
+      "fresh": false,
+      "entry_region_valid": true
+    },
+    {
+      "true_age_ms": 96,
+      "receiver_error_ms": 2,
+      "source_error_ms": 2,
+      "position_error_m": -2.0,
+      "age_upper_ms": 100,
+      "age_bound_valid": true,
+      "position_interval_m": [
+        -5.176,
+        0.02400000000000002
+      ],
+      "truth_contained": true,
+      "fresh": true,
+      "entry_region_valid": false
+    },
+    {
+      "true_age_ms": 96,
+      "receiver_error_ms": 2,
+      "source_error_ms": 2,
+      "position_error_m": 2.0,
+      "age_upper_ms": 100,
+      "age_bound_valid": true,
+      "position_interval_m": [
+        -1.1760000000000002,
+        4.024
+      ],
+      "truth_contained": true,
+      "fresh": true,
+      "entry_region_valid": true
+    },
+    {
+      "true_age_ms": 100,
+      "receiver_error_ms": -2,
+      "source_error_ms": -2,
+      "position_error_m": -2.0,
+      "age_upper_ms": 104,
+      "age_bound_valid": true,
+      "position_interval_m": [
+        -5.224,
+        0.02400000000000002
+      ],
+      "truth_contained": true,
+      "fresh": false,
+      "entry_region_valid": false
+    },
+    {
+      "true_age_ms": 100,
+      "receiver_error_ms": -2,
+      "source_error_ms": -2,
+      "position_error_m": 2.0,
+      "age_upper_ms": 104,
+      "age_bound_valid": true,
+      "position_interval_m": [
+        -1.2240000000000002,
+        4.024
+      ],
+      "truth_contained": true,
+      "fresh": false,
+      "entry_region_valid": true
+    },
+    {
+      "true_age_ms": 100,
+      "receiver_error_ms": -2,
+      "source_error_ms": 2,
+      "position_error_m": -2.0,
+      "age_upper_ms": 100,
+      "age_bound_valid": true,
+      "position_interval_m": [
+        -5.2,
+        0.0
+      ],
+      "truth_contained": true,
+      "fresh": true,
+      "entry_region_valid": false
+    },
+    {
+      "true_age_ms": 100,
+      "receiver_error_ms": -2,
+      "source_error_ms": 2,
+      "position_error_m": 2.0,
+      "age_upper_ms": 100,
+      "age_bound_valid": true,
+      "position_interval_m": [
+        -1.2000000000000002,
+        4.0
+      ],
+      "truth_contained": true,
+      "fresh": true,
+      "entry_region_valid": true
+    },
+    {
+      "true_age_ms": 100,
+      "receiver_error_ms": 2,
+      "source_error_ms": -2,
+      "position_error_m": -2.0,
+      "age_upper_ms": 108,
+      "age_bound_valid": true,
+      "position_interval_m": [
+        -5.248,
+        0.04800000000000004
+      ],
+      "truth_contained": true,
+      "fresh": false,
+      "entry_region_valid": false
+    },
+    {
+      "true_age_ms": 100,
+      "receiver_error_ms": 2,
+      "source_error_ms": -2,
+      "position_error_m": 2.0,
+      "age_upper_ms": 108,
+      "age_bound_valid": true,
+      "position_interval_m": [
+        -1.2480000000000002,
+        4.048
+      ],
+      "truth_contained": true,
+      "fresh": false,
+      "entry_region_valid": true
+    },
+    {
+      "true_age_ms": 100,
+      "receiver_error_ms": 2,
+      "source_error_ms": 2,
+      "position_error_m": -2.0,
+      "age_upper_ms": 104,
+      "age_bound_valid": true,
+      "position_interval_m": [
+        -5.224,
+        0.02400000000000002
+      ],
+      "truth_contained": true,
+      "fresh": false,
+      "entry_region_valid": false
+    },
+    {
+      "true_age_ms": 100,
+      "receiver_error_ms": 2,
+      "source_error_ms": 2,
+      "position_error_m": 2.0,
+      "age_upper_ms": 104,
+      "age_bound_valid": true,
+      "position_interval_m": [
+        -1.2240000000000002,
+        4.024
+      ],
+      "truth_contained": true,
+      "fresh": false,
+      "entry_region_valid": true
+    },
+    {
+      "true_age_ms": 104,
+      "receiver_error_ms": -2,
+      "source_error_ms": -2,
+      "position_error_m": -2.0,
+      "age_upper_ms": 108,
+      "age_bound_valid": true,
+      "position_interval_m": [
+        -5.272,
+        0.02400000000000002
+      ],
+      "truth_contained": true,
+      "fresh": false,
+      "entry_region_valid": false
+    },
+    {
+      "true_age_ms": 104,
+      "receiver_error_ms": -2,
+      "source_error_ms": -2,
+      "position_error_m": 2.0,
+      "age_upper_ms": 108,
+      "age_bound_valid": true,
+      "position_interval_m": [
+        -1.2720000000000002,
+        4.024
+      ],
+      "truth_contained": true,
+      "fresh": false,
+      "entry_region_valid": true
+    },
+    {
+      "true_age_ms": 104,
+      "receiver_error_ms": -2,
+      "source_error_ms": 2,
+      "position_error_m": -2.0,
+      "age_upper_ms": 104,
+      "age_bound_valid": true,
+      "position_interval_m": [
+        -5.248,
+        0.0
+      ],
+      "truth_contained": true,
+      "fresh": false,
+      "entry_region_valid": false
+    },
+    {
+      "true_age_ms": 104,
+      "receiver_error_ms": -2,
+      "source_error_ms": 2,
+      "position_error_m": 2.0,
+      "age_upper_ms": 104,
+      "age_bound_valid": true,
+      "position_interval_m": [
+        -1.2480000000000002,
+        4.0
+      ],
+      "truth_contained": true,
+      "fresh": false,
+      "entry_region_valid": true
+    },
+    {
+      "true_age_ms": 104,
+      "receiver_error_ms": 2,
+      "source_error_ms": -2,
+      "position_error_m": -2.0,
+      "age_upper_ms": 112,
+      "age_bound_valid": true,
+      "position_interval_m": [
+        -5.296,
+        0.04800000000000004
+      ],
+      "truth_contained": true,
+      "fresh": false,
+      "entry_region_valid": false
+    },
+    {
+      "true_age_ms": 104,
+      "receiver_error_ms": 2,
+      "source_error_ms": -2,
+      "position_error_m": 2.0,
+      "age_upper_ms": 112,
+      "age_bound_valid": true,
+      "position_interval_m": [
+        -1.2960000000000003,
+        4.048
+      ],
+      "truth_contained": true,
+      "fresh": false,
+      "entry_region_valid": true
+    },
+    {
+      "true_age_ms": 104,
+      "receiver_error_ms": 2,
+      "source_error_ms": 2,
+      "position_error_m": -2.0,
+      "age_upper_ms": 108,
+      "age_bound_valid": true,
+      "position_interval_m": [
+        -5.272,
+        0.02400000000000002
+      ],
+      "truth_contained": true,
+      "fresh": false,
+      "entry_region_valid": false
+    },
+    {
+      "true_age_ms": 104,
+      "receiver_error_ms": 2,
+      "source_error_ms": 2,
+      "position_error_m": 2.0,
+      "age_upper_ms": 108,
+      "age_bound_valid": true,
+      "position_interval_m": [
+        -1.2720000000000002,
+        4.024
+      ],
+      "truth_contained": true,
+      "fresh": false,
+      "entry_region_valid": true
+    },
+    {
+      "true_age_ms": 150,
+      "receiver_error_ms": -2,
+      "source_error_ms": -2,
+      "position_error_m": -2.0,
+      "age_upper_ms": 154,
+      "age_bound_valid": true,
+      "position_interval_m": [
+        -5.824,
+        0.02400000000000002
+      ],
+      "truth_contained": true,
+      "fresh": false,
+      "entry_region_valid": false
+    },
+    {
+      "true_age_ms": 150,
+      "receiver_error_ms": -2,
+      "source_error_ms": -2,
+      "position_error_m": 2.0,
+      "age_upper_ms": 154,
+      "age_bound_valid": true,
+      "position_interval_m": [
+        -1.8239999999999998,
+        4.024
+      ],
+      "truth_contained": true,
+      "fresh": false,
+      "entry_region_valid": true
+    },
+    {
+      "true_age_ms": 150,
+      "receiver_error_ms": -2,
+      "source_error_ms": 2,
+      "position_error_m": -2.0,
+      "age_upper_ms": 150,
+      "age_bound_valid": true,
+      "position_interval_m": [
+        -5.8,
+        0.0
+      ],
+      "truth_contained": true,
+      "fresh": false,
+      "entry_region_valid": false
+    },
+    {
+      "true_age_ms": 150,
+      "receiver_error_ms": -2,
+      "source_error_ms": 2,
+      "position_error_m": 2.0,
+      "age_upper_ms": 150,
+      "age_bound_valid": true,
+      "position_interval_m": [
+        -1.7999999999999998,
+        4.0
+      ],
+      "truth_contained": true,
+      "fresh": false,
+      "entry_region_valid": true
+    },
+    {
+      "true_age_ms": 150,
+      "receiver_error_ms": 2,
+      "source_error_ms": -2,
+      "position_error_m": -2.0,
+      "age_upper_ms": 158,
+      "age_bound_valid": true,
+      "position_interval_m": [
+        -5.848,
+        0.04800000000000004
+      ],
+      "truth_contained": true,
+      "fresh": false,
+      "entry_region_valid": false
+    },
+    {
+      "true_age_ms": 150,
+      "receiver_error_ms": 2,
+      "source_error_ms": -2,
+      "position_error_m": 2.0,
+      "age_upper_ms": 158,
+      "age_bound_valid": true,
+      "position_interval_m": [
+        -1.8479999999999999,
+        4.048
+      ],
+      "truth_contained": true,
+      "fresh": false,
+      "entry_region_valid": true
+    },
+    {
+      "true_age_ms": 150,
+      "receiver_error_ms": 2,
+      "source_error_ms": 2,
+      "position_error_m": -2.0,
+      "age_upper_ms": 154,
+      "age_bound_valid": true,
+      "position_interval_m": [
+        -5.824,
+        0.02400000000000002
+      ],
+      "truth_contained": true,
+      "fresh": false,
+      "entry_region_valid": false
+    },
+    {
+      "true_age_ms": 150,
+      "receiver_error_ms": 2,
+      "source_error_ms": 2,
+      "position_error_m": 2.0,
+      "age_upper_ms": 154,
+      "age_bound_valid": true,
+      "position_interval_m": [
+        -1.8239999999999998,
+        4.024
+      ],
+      "truth_contained": true,
+      "fresh": false,
+      "entry_region_valid": true
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+\documentclass[tikz,border=3pt]{standalone}
+\usepackage{helvet}
+\begin{document}
+\definecolor{ink}{HTML}{15283B}
+\definecolor{tealx}{HTML}{006F68}
+\definecolor{rust}{HTML}{B74724}
+\begin{tikzpicture}[font=\sffamily\footnotesize,text=ink]
+
+
+\node[anchor=west,font=\sffamily\small\bfseries] at (0,4.7) {(a) FCC deadline misses};
+\node[anchor=west,font=\sffamily\small\bfseries] at (5.5,4.7) {(b) Signed host replay};
+\node[anchor=west,font=\sffamily\small\bfseries] at (13,4.7) {(c) Serial timing model};
+\foreach \y in {0,1,2,3,4}{
+\node[left] at (0,\y) {\y};
+\draw[black!15] (0,\y)--(4,\y);}
+\fill[rust] (2.42,0) rectangle (3.58,4);
+\draw[tealx,very thick] (.42,0)--(1.58,0);
+\node at (1,.35) {0/200};
+\node[white] at (3,3.65) {4/200};
+\node[below] at (1,0) {Preemptive};
+\node[below] at (3,0) {40 ms block};
+\node[anchor=west] at (13,3.9) {Detection and command path};
+\foreach \x/\lab in {0/0,2.5/100,3.75/150,4.5/180}{
+\draw[black!30] (13+\x,1.4)--(13+\x,3.45);
+\node at (13+\x,1.1) {\lab};}
+\foreach \y in {1.7,2.8}{
+\fill[ink!78] (13,\y) rectangle ++(2.5,.5);
+\fill[tealx] (15.5,\y) rectangle ++(1.25,.5);}
+\fill[rust] (16.75,1.7) rectangle ++(.75,.5);
+\node[anchor=west] at (13,.52) {Elapsed time (ms)};
+\node[anchor=west,rust] at (13,-.08) {Extra serial allowance of 30 ms};
+
+\draw[black!15] (7.46,.6)--(7.46,4.14);\node at (7.46,.32) {0.1};
+\draw[black!15] (9.14,.6)--(9.14,4.14);\node at (9.14,.32) {1};
+\draw[black!15] (10.82,.6)--(10.82,4.14);\node at (10.82,.32) {10};
+\draw[black!15] (12.5,.6)--(12.5,4.14);\node at (12.5,.32) {100};
+\node[anchor=east] at (7.42,3.8) {Commit off};
+\draw[tealx,thick] (8.233044973386141,3.8)--(9.050211459082206,3.8);
+\filldraw[fill=tealx!20,draw=tealx] (8.297546703226024,3.61) rectangle (8.66412666014976,3.9899999999999998);
+\draw[tealx,thick] (8.43279600343981,3.5999999999999996)--(8.43279600343981,4.0);
+\foreach \z in {8.233044973386141,9.050211459082206}{\draw[tealx,thick] (\z,3.6999999999999997)--(\z,3.9);}
+\node[anchor=west,tealx,font=\sffamily\scriptsize] at (9.070211459082206,3.8) {0.884};
+\node[anchor=east] at (7.42,3.01) {Commit on};
+\draw[rust,thick] (10.822415908962046,3.01)--(11.552152791679195,3.01);
+\filldraw[fill=rust!20,draw=rust] (10.95364935353092,2.82) rectangle (11.013394669754632,3.1999999999999997);
+\draw[rust,thick] (10.972124771776306,2.8099999999999996)--(10.972124771776306,3.21);
+\foreach \z in {10.822415908962046,11.552152791679195}{\draw[rust,thick] (\z,2.9099999999999997)--(\z,3.11);}
+\node[anchor=west,rust,font=\sffamily\scriptsize] at (11.572152791679194,3.01) {27.278};
+\node[anchor=east] at (7.42,1.88) {Refusal off};
+\draw[tealx,thick] (9.172900415855906,1.88)--(9.90303976244277,1.88);
+\filldraw[fill=tealx!20,draw=tealx] (9.219851076592194,1.69) rectangle (9.558884419723915,2.07);
+\draw[tealx,thick] (9.375239236743143,1.68)--(9.375239236743143,2.08);
+\foreach \z in {9.172900415855906,9.90303976244277}{\draw[tealx,thick] (\z,1.7799999999999998)--(\z,1.98);}
+\node[anchor=west,tealx,font=\sffamily\scriptsize] at (9.92303976244277,1.88) {2.846};
+\node[anchor=east] at (7.42,1.0899999999999999) {Refusal on};
+\draw[rust,thick] (10.930790539012015,1.0899999999999999)--(11.619173348382565,1.0899999999999999);
+\filldraw[fill=rust!20,draw=rust] (11.042256243176258,0.8999999999999999) rectangle (11.10440331403781,1.2799999999999998);
+\draw[rust,thick] (11.085290705519133,0.8899999999999999)--(11.085290705519133,1.2899999999999998);
+\foreach \z in {10.930790539012015,11.619173348382565}{\draw[rust,thick] (\z,0.9899999999999999)--(\z,1.19);}
+\node[anchor=west,rust,font=\sffamily\scriptsize] at (11.639173348382565,1.0899999999999999) {29.902};
+\node at (9.98,-.18) {Latency (ms, log scale)};
+\end{tikzpicture}\end{document}

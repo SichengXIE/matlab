@@ -1,0 +1,15 @@
+# LaTeX build artifacts & generated outputs
+*.aux
+*.log
+*.out
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+*.pdf
+data/*_rows.tex
+rerun/
+
+# Python / OS artifacts
+__pycache__/
+*.py[cod]
+.DS_Store

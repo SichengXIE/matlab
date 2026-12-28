@@ -1,0 +1,149 @@
+\resizebox{\textwidth}{!}{%
+\begin{tikzpicture}[x=1cm, y=1cm, font=\sffamily, every node/.style={inner sep=0pt, outer sep=0pt}]
+
+\definecolor{pltInk}{RGB}{26,26,26}
+\definecolor{pltSub}{RGB}{72,78,86}
+\definecolor{pltMute}{RGB}{138,146,156}
+\definecolor{pltRule}{RGB}{204,210,218}
+\definecolor{pltBlue}{RGB}{60,84,136}
+\definecolor{pltBlueTint}{RGB}{244,247,251}
+\definecolor{pltTeal}{RGB}{0,139,116}
+\definecolor{pltTealTint}{RGB}{242,249,247}
+\definecolor{pltRed}{RGB}{207,74,54}
+\definecolor{pltRedMid}{RGB}{224,116,86}
+\definecolor{pltRedDark}{RGB}{152,32,28}
+\definecolor{pltCoral}{RGB}{232,163,150}
+\definecolor{pltGray}{RGB}{184,191,200}
+\definecolor{pltSlate}{RGB}{98,108,120}
+
+\useasboundingbox (0,0) rectangle (18.2,7.75);
+\node[anchor=west, font=\sffamily\fontsize{8.2}{9.6}\selectfont, text=pltInk] at (1.480,7.26) {\textbf{(a)}\hspace{4pt}Admission by closing speed};
+\draw[pltInk, line width=0.6pt] (1.480,1.350) -- (8.700,1.350);
+\draw[pltInk, line width=0.6pt] (1.480,1.350) -- (1.480,6.850);
+\draw[pltInk, line width=0.55pt] (1.6843,1.350) -- (1.6843,1.240);
+\node[anchor=north, font=\sffamily\fontsize{7.0}{8.2}\selectfont, text=pltInk] at (1.6843,1.170) {6};
+\draw[pltInk, line width=0.55pt] (3.0466,1.350) -- (3.0466,1.240);
+\node[anchor=north, font=\sffamily\fontsize{7.0}{8.2}\selectfont, text=pltInk] at (3.0466,1.170) {7};
+\draw[pltInk, line width=0.55pt] (4.4089,1.350) -- (4.4089,1.240);
+\node[anchor=north, font=\sffamily\fontsize{7.0}{8.2}\selectfont, text=pltInk] at (4.4089,1.170) {8};
+\draw[pltInk, line width=0.55pt] (5.7711,1.350) -- (5.7711,1.240);
+\node[anchor=north, font=\sffamily\fontsize{7.0}{8.2}\selectfont, text=pltInk] at (5.7711,1.170) {9};
+\draw[pltInk, line width=0.55pt] (7.1334,1.350) -- (7.1334,1.240);
+\node[anchor=north, font=\sffamily\fontsize{7.0}{8.2}\selectfont, text=pltInk] at (7.1334,1.170) {10};
+\draw[pltInk, line width=0.55pt] (8.4957,1.350) -- (8.4957,1.240);
+\node[anchor=north, font=\sffamily\fontsize{7.0}{8.2}\selectfont, text=pltInk] at (8.4957,1.170) {11};
+\node[anchor=north, font=\sffamily\fontsize{7.6}{8.8}\selectfont, text=pltInk] at (5.090,0.62) {Closing speed (m/s)};
+\draw[pltInk, line width=0.55pt] (1.480,1.8593) -- (1.370,1.8593);
+\node[anchor=east, font=\sffamily\fontsize{7.0}{8.2}\selectfont, text=pltInk] at (1.300,1.8593) {20};
+\draw[pltInk, line width=0.55pt] (1.480,2.8778) -- (1.370,2.8778);
+\node[anchor=east, font=\sffamily\fontsize{7.0}{8.2}\selectfont, text=pltInk] at (1.300,2.8778) {30};
+\draw[pltInk, line width=0.55pt] (1.480,3.8963) -- (1.370,3.8963);
+\node[anchor=east, font=\sffamily\fontsize{7.0}{8.2}\selectfont, text=pltInk] at (1.300,3.8963) {40};
+\draw[pltInk, line width=0.55pt] (1.480,4.9148) -- (1.370,4.9148);
+\node[anchor=east, font=\sffamily\fontsize{7.0}{8.2}\selectfont, text=pltInk] at (1.300,4.9148) {50};
+\draw[pltInk, line width=0.55pt] (1.480,5.9333) -- (1.370,5.9333);
+\node[anchor=east, font=\sffamily\fontsize{7.0}{8.2}\selectfont, text=pltInk] at (1.300,5.9333) {60};
+\node[rotate=90, anchor=south, font=\sffamily\fontsize{7.6}{8.8}\selectfont, text=pltInk] at (0.62,4.100) {On-time admission (\%)};
+\fill[pltTeal, opacity=0.075] (1.6843,4.2782) -- (1.6843,6.5062) -- (3.0466,5.2331) -- (3.6753,4.2782) -- cycle;
+\fill[pltRed, opacity=0.06] (3.6753,4.2782) -- (4.4089,4.2782) -- (5.7711,4.2782) -- (7.1334,4.2782) -- (8.4957,3.6417) -- (8.4957,1.7319) -- (7.1334,2.0502) -- (5.7711,2.3685) -- (4.4089,3.1642) -- cycle;
+\draw[pltRed, line width=1.25pt, dash pattern=on 4.2pt off 2.0pt] (1.6843,4.2782) -- (3.0466,4.2782) -- (4.4089,4.2782) -- (5.7711,4.2782) -- (7.1334,4.2782) -- (8.4957,3.6417);
+\filldraw[fill=pltRed, draw=white, line width=0.5pt] (1.6023,4.1962) rectangle (1.7663,4.3602);
+\filldraw[fill=pltRed, draw=white, line width=0.5pt] (2.9646,4.1962) rectangle (3.1286,4.3602);
+\filldraw[fill=pltRed, draw=white, line width=0.5pt] (4.3269,4.1962) rectangle (4.4909,4.3602);
+\filldraw[fill=pltRed, draw=white, line width=0.5pt] (5.6891,4.1962) rectangle (5.8531,4.3602);
+\filldraw[fill=pltRed, draw=white, line width=0.5pt] (7.0514,4.1962) rectangle (7.2154,4.3602);
+\filldraw[fill=pltRed, draw=white, line width=0.5pt] (8.4137,3.5597) rectangle (8.5777,3.7237);
+\draw[pltTeal, line width=1.45pt] (1.6843,6.5062) -- (3.0466,5.2331) -- (4.4089,3.1642) -- (5.7711,2.3685) -- (7.1334,2.0502) -- (8.4957,1.7319);
+\filldraw[fill=pltTeal, draw=white, line width=0.5pt] (1.6843,6.5062) circle (0.085cm);
+\filldraw[fill=pltTeal, draw=white, line width=0.5pt] (3.0466,5.2331) circle (0.085cm);
+\filldraw[fill=pltTeal, draw=white, line width=0.5pt] (4.4089,3.1642) circle (0.085cm);
+\filldraw[fill=pltTeal, draw=white, line width=0.5pt] (5.7711,2.3685) circle (0.085cm);
+\filldraw[fill=pltTeal, draw=white, line width=0.5pt] (7.1334,2.0502) circle (0.085cm);
+\filldraw[fill=pltTeal, draw=white, line width=0.5pt] (8.4957,1.7319) circle (0.085cm);
+\draw[pltRed, line width=1.25pt, dash pattern=on 4.0pt off 1.8pt] (1.750,2.250) -- (2.300,2.250);
+\filldraw[fill=pltRed, draw=white, line width=0.45pt] (1.955,2.180) rectangle (2.095,2.320);
+\node[anchor=west, font=\sffamily\fontsize{7.0}{8.2}\selectfont, text=pltInk] at (2.430,2.250) {Fixed 12 s};
+\draw[pltTeal, line width=1.45pt] (1.750,1.850) -- (2.300,1.850);
+\filldraw[fill=pltTeal, draw=white, line width=0.45pt] (2.025,1.850) circle (0.075cm);
+\node[anchor=west, font=\sffamily\fontsize{7.0}{8.2}\selectfont, text=pltInk] at (2.430,1.850) {State gate};
+\fill[pltTeal, opacity=0.11] (6.4830,4.920) rectangle (7.1645,6.740);
+\draw[pltMute, line width=0.45pt] (5.480,6.0925) -- (8.430,6.0925);
+\draw[pltTeal, line width=1.15pt] (5.4800,6.6395) -- (5.7750,6.6395) -- (5.7750,6.6395) -- (6.0700,6.6395) -- (6.0700,6.6395) -- (6.3650,6.6395) -- (6.3650,6.6395) -- (6.6600,6.6395) -- (6.6600,6.0925) -- (6.9550,6.0925) -- (6.9550,6.0925) -- (7.2500,6.0925) -- (7.2500,5.5458) -- (7.5450,5.5458) -- (7.5450,5.5458) -- (7.8400,5.5458) -- (7.8400,5.5458) -- (8.1350,5.5458) -- (8.1350,4.9988) -- (8.4300,4.9988) -- (8.4300,4.9988);
+\draw[pltInk, line width=0.55pt] (5.480,4.920) -- (8.430,4.920);
+\draw[pltInk, line width=0.55pt] (5.480,4.920) -- (5.480,6.740);
+\draw[pltInk, line width=0.5pt] (5.4800,4.920) -- (5.4800,4.840);
+\node[anchor=north, font=\sffamily\fontsize{6.0}{7.0}\selectfont, text=pltInk] at (5.4800,4.790) {7.28};
+\draw[pltInk, line width=0.5pt] (6.9550,4.920) -- (6.9550,4.840);
+\node[anchor=north, font=\sffamily\fontsize{6.0}{7.0}\selectfont, text=pltInk] at (6.9550,4.790) {7.33};
+\draw[pltInk, line width=0.5pt] (8.4300,4.920) -- (8.4300,4.840);
+\node[anchor=north, font=\sffamily\fontsize{6.0}{7.0}\selectfont, text=pltInk] at (8.4300,4.790) {7.38};
+\draw[pltInk, line width=0.5pt] (5.480,5.5465) -- (5.400,5.5465);
+\node[anchor=east, font=\sffamily\fontsize{6.0}{7.0}\selectfont, text=pltInk] at (5.350,5.5465) {\ensuremath{-}1.56};
+\draw[pltInk, line width=0.5pt] (5.480,6.0925) -- (5.400,6.0925);
+\node[anchor=east, font=\sffamily\fontsize{6.0}{7.0}\selectfont, text=pltInk] at (5.350,6.0925) {0};
+\draw[pltInk, line width=0.5pt] (5.480,6.6385) -- (5.400,6.6385);
+\node[anchor=east, font=\sffamily\fontsize{6.0}{7.0}\selectfont, text=pltInk] at (5.350,6.6385) {+1.56};
+\node[rotate=90, anchor=south, font=\sffamily\fontsize{6.2}{7.2}\selectfont, text=pltSub] at (4.640,5.830) {Diff. (pp)};
+\node[anchor=west, font=\sffamily\fontsize{8.2}{9.6}\selectfont, text=pltInk] at (10.850,7.26) {\textbf{(b)}\hspace{4pt}Reach timing and trajectories};
+\fill[pltRed] (10.850,6.34) rectangle (15.2481,6.86);
+\fill[pltCoral] (15.3081,6.34) rectangle (17.900,6.86);
+\node[font=\sffamily\fontsize{7.0}{8.2}\bfseries\selectfont, text=white] at (13.0640,6.60) {228 by trip};
+\node[font=\sffamily\fontsize{7.0}{8.2}\bfseries\selectfont, text=pltInk] at (16.5890,6.60) {135 after};
+\begin{scope}\clip (10.850,3.860) rectangle (17.900,5.700);
+\fill[pltRed, opacity=0.075] (10.850,5.3933) rectangle (17.900,5.700);
+\draw[pltInk, line width=0.55pt] (10.850,5.3933) -- (17.900,5.3933);
+\draw[pltMute, line width=0.6pt, dash pattern=on 1.2pt off 1.5pt] (13.6700,3.860) -- (13.6700,5.700);
+\draw[pltRed, line width=1.25pt, dash pattern=on 4.0pt off 1.8pt] (11.4610,3.8557) -- (13.4350,4.4049) -- (13.5995,4.4429) -- (13.7640,4.4755) -- (13.9285,4.5027) -- (14.0930,4.5245) -- (14.2575,4.5410) -- (14.4220,4.5521) -- (14.5865,4.5579) -- (14.7980,4.5588) -- (15.7850,4.5561) -- (15.9495,4.5480) -- (16.1140,4.5346) -- (16.2785,4.5158) -- (16.4430,4.4917) -- (16.6310,4.4580) -- (17.9000,4.2214) -- (17.9000,4.2214);
+\draw[pltTeal, line width=1.35pt] (11.4610,3.8557) -- (17.9254,5.6633) -- (17.9254,5.6633);
+\end{scope}
+\draw[pltInk, line width=0.6pt] (10.850,3.860) -- (17.900,3.860);
+\draw[pltInk, line width=0.6pt] (10.850,3.860) -- (10.850,5.700);
+\draw[pltInk, line width=0.5pt] (11.3200,3.860) -- (11.3200,3.770);
+\draw[pltInk, line width=0.5pt] (12.2600,3.860) -- (12.2600,3.770);
+\draw[pltInk, line width=0.5pt] (13.2000,3.860) -- (13.2000,3.770);
+\draw[pltInk, line width=0.5pt] (14.1400,3.860) -- (14.1400,3.770);
+\draw[pltInk, line width=0.5pt] (15.0800,3.860) -- (15.0800,3.770);
+\draw[pltInk, line width=0.5pt] (16.0200,3.860) -- (16.0200,3.770);
+\draw[pltInk, line width=0.5pt] (16.9600,3.860) -- (16.9600,3.770);
+\draw[pltInk, line width=0.5pt] (17.9000,3.860) -- (17.9000,3.770);
+\draw[pltInk, line width=0.55pt] (10.850,4.2981) -- (10.740,4.2981);
+\node[anchor=east, font=\sffamily\fontsize{7.0}{8.2}\selectfont, text=pltInk] at (10.670,4.2981) {\ensuremath{-}50};
+\draw[pltInk, line width=0.55pt] (10.850,5.3933) -- (10.740,5.3933);
+\node[anchor=east, font=\sffamily\fontsize{7.0}{8.2}\selectfont, text=pltInk] at (10.670,5.3933) {0};
+\node[rotate=90, anchor=south, font=\sffamily\fontsize{7.4}{8.6}\selectfont, text=pltInk] at (10.02,4.780) {Position (m)};
+\node[anchor=west, font=\sffamily\fontsize{7.2}{8.4}\bfseries\selectfont, text=pltInk] at (11.100,5.0867) {6 m/s};
+\node[anchor=west, font=\sffamily\fontsize{6.6}{7.8}\selectfont, text=pltSub] at (13.7875,5.0429) {Permit arrival};
+\begin{scope}\clip (10.850,1.350) rectangle (17.900,3.190);
+\fill[pltRed, opacity=0.085] (10.850,2.8833) rectangle (17.900,3.190);
+\draw[pltInk, line width=0.55pt] (10.850,2.8833) -- (17.900,2.8833);
+\draw[pltMute, line width=0.6pt, dash pattern=on 1.2pt off 1.5pt] (13.6700,1.350) -- (13.6700,3.190);
+\draw[pltRed, line width=1.25pt, dash pattern=on 4.0pt off 1.8pt] (10.8500,1.6348) -- (13.4350,2.7164) -- (13.6230,2.7856) -- (13.8110,2.8478) -- (13.9755,2.8965) -- (14.1400,2.9398) -- (14.3045,2.9777) -- (14.4690,3.0103) -- (14.6335,3.0375) -- (14.7980,3.0594) -- (14.9625,3.0759) -- (15.1270,3.0870) -- (15.2915,3.0927) -- (15.5030,3.0936) -- (16.4900,3.0909) -- (16.6545,3.0829) -- (16.8190,3.0695) -- (16.9835,3.0507) -- (17.1480,3.0265) -- (17.3360,2.9929) -- (17.9000,2.8877) -- (17.9000,2.8877);
+\draw[pltTeal, line width=1.35pt] (10.8500,1.6348) -- (12.0250,2.1249) -- (12.2130,2.1942) -- (12.4010,2.2564) -- (12.5655,2.3050) -- (12.7300,2.3484) -- (12.8945,2.3863) -- (13.0590,2.4189) -- (13.2235,2.4461) -- (13.3880,2.4680) -- (13.5525,2.4844) -- (13.7170,2.4956) -- (13.8815,2.5013) -- (14.0930,2.5022) -- (15.0800,2.4995) -- (15.2445,2.4915) -- (15.4090,2.4781) -- (15.5735,2.4593) -- (15.7380,2.4351) -- (15.9260,2.4014) -- (17.9000,2.0334) -- (17.9000,2.0334);
+\end{scope}
+\draw[pltInk, line width=0.6pt] (10.850,1.350) -- (17.900,1.350);
+\draw[pltInk, line width=0.6pt] (10.850,1.350) -- (10.850,3.190);
+\draw[pltInk, line width=0.55pt] (11.3200,1.350) -- (11.3200,1.240);
+\node[anchor=north, font=\sffamily\fontsize{7.0}{8.2}\selectfont, text=pltInk] at (11.3200,1.170) {8};
+\draw[pltInk, line width=0.55pt] (12.2600,1.350) -- (12.2600,1.240);
+\node[anchor=north, font=\sffamily\fontsize{7.0}{8.2}\selectfont, text=pltInk] at (12.2600,1.170) {10};
+\draw[pltInk, line width=0.55pt] (13.2000,1.350) -- (13.2000,1.240);
+\node[anchor=north, font=\sffamily\fontsize{7.0}{8.2}\selectfont, text=pltInk] at (13.2000,1.170) {12};
+\draw[pltInk, line width=0.55pt] (14.1400,1.350) -- (14.1400,1.240);
+\node[anchor=north, font=\sffamily\fontsize{7.0}{8.2}\selectfont, text=pltInk] at (14.1400,1.170) {14};
+\draw[pltInk, line width=0.55pt] (15.0800,1.350) -- (15.0800,1.240);
+\node[anchor=north, font=\sffamily\fontsize{7.0}{8.2}\selectfont, text=pltInk] at (15.0800,1.170) {16};
+\draw[pltInk, line width=0.55pt] (16.0200,1.350) -- (16.0200,1.240);
+\node[anchor=north, font=\sffamily\fontsize{7.0}{8.2}\selectfont, text=pltInk] at (16.0200,1.170) {18};
+\draw[pltInk, line width=0.55pt] (16.9600,1.350) -- (16.9600,1.240);
+\node[anchor=north, font=\sffamily\fontsize{7.0}{8.2}\selectfont, text=pltInk] at (16.9600,1.170) {20};
+\draw[pltInk, line width=0.55pt] (17.9000,1.350) -- (17.9000,1.240);
+\node[anchor=north, font=\sffamily\fontsize{7.0}{8.2}\selectfont, text=pltInk] at (17.9000,1.170) {22};
+\node[anchor=north, font=\sffamily\fontsize{7.6}{8.8}\selectfont, text=pltInk] at (14.375,0.62) {Mission time (s)};
+\draw[pltInk, line width=0.55pt] (10.850,1.7881) -- (10.740,1.7881);
+\node[anchor=east, font=\sffamily\fontsize{7.0}{8.2}\selectfont, text=pltInk] at (10.670,1.7881) {\ensuremath{-}50};
+\draw[pltInk, line width=0.55pt] (10.850,2.8833) -- (10.740,2.8833);
+\node[anchor=east, font=\sffamily\fontsize{7.0}{8.2}\selectfont, text=pltInk] at (10.670,2.8833) {0};
+\node[rotate=90, anchor=south, font=\sffamily\fontsize{7.4}{8.6}\selectfont, text=pltInk] at (10.02,2.270) {Position (m)};
+\node[anchor=west, font=\sffamily\fontsize{7.2}{8.4}\bfseries\selectfont, text=pltInk] at (11.100,2.5767) {9 m/s};
+\end{tikzpicture}%
+}%

@@ -1,0 +1,1788 @@
+{
+  "primary_input_sha256": "76a3576c1f40ea60dff969cfe23943fc8a5313f533dd1dfee6b6cf5f4039f70a",
+  "threshold_sdp_verification": {
+    "p_star": 0.9267766952966369,
+    "max_tolerable_eta": 0.03661165235168157,
+    "max_tolerable_matched_qber": 0.07322330470336313,
+    "max_relative_error_vs_sdp": 2.829041722847681e-10,
+    "verified_points": [
+      {
+        "n": 32,
+        "k": 0,
+        "eta": 0.0,
+        "bound_closed_form": 0.08774115436805088,
+        "bound_sdp": 0.08774115437115368,
+        "rel_err": 3.5363061044943066e-11
+      },
+      {
+        "n": 64,
+        "k": 0,
+        "eta": 0.0,
+        "bound_closed_form": 0.007698510169838135,
+        "bound_sdp": 0.007698510170382621,
+        "rel_err": 7.072608227416687e-11
+      },
+      {
+        "n": 64,
+        "k": 1,
+        "eta": 0.015625,
+        "bound_closed_form": 0.3523130454824536,
+        "bound_sdp": 0.35231304548253783,
+        "rel_err": 2.3902156760190726e-13
+      },
+      {
+        "n": 128,
+        "k": 0,
+        "eta": 0.0,
+        "bound_closed_form": 5.92670588351012e-05,
+        "bound_sdp": 5.926705884348465e-05,
+        "rel_err": 1.414521179553436e-10
+      },
+      {
+        "n": 128,
+        "k": 1,
+        "eta": 0.0078125,
+        "bound_closed_form": 0.011022732204679165,
+        "bound_sdp": 0.011022732204679968,
+        "rel_err": 7.286550688733162e-14
+      },
+      {
+        "n": 128,
+        "k": 2,
+        "eta": 0.015625,
+        "bound_closed_form": 0.12412448201712142,
+        "bound_sdp": 0.12412448201718078,
+        "rel_err": 4.781917111713313e-13
+      },
+      {
+        "n": 256,
+        "k": 0,
+        "eta": 0.0,
+        "bound_closed_form": 3.512584262963347e-09,
+        "bound_sdp": 3.512584263957072e-09,
+        "rel_err": 2.829041722847681e-10
+      },
+      {
+        "n": 256,
+        "k": 3,
+        "eta": 0.01171875,
+        "bound_closed_form": 0.0019372850490794364,
+        "bound_sdp": 0.001937285049080498,
+        "rel_err": 5.480095806253621e-13
+      },
+      {
+        "n": 256,
+        "k": 4,
+        "eta": 0.015625,
+        "bound_closed_form": 0.015406887036018698,
+        "bound_sdp": 0.015406887036033436,
+        "rel_err": 9.565988650039108e-13
+      },
+      {
+        "n": 512,
+        "k": 6,
+        "eta": 0.01171875,
+        "bound_closed_form": 3.7530733613867145e-06,
+        "bound_sdp": 3.753073361390828e-06,
+        "rel_err": 1.0960658405090646e-12
+      },
+      {
+        "n": 512,
+        "k": 8,
+        "eta": 0.015625,
+        "bound_closed_form": 0.00023737216814064105,
+        "bound_sdp": 0.00023737216814109517,
+        "rel_err": 1.913105835038303e-12
+      },
+      {
+        "n": 512,
+        "k": 10,
+        "eta": 0.01953125,
+        "bound_closed_form": 0.005290874589005691,
+        "bound_sdp": 0.00529087458910944,
+        "rel_err": 1.960913503885951e-11
+      },
+      {
+        "n": 512,
+        "k": 12,
+        "eta": 0.0234375,
+        "bound_closed_form": 0.051016644192675126,
+        "bound_sdp": 0.05101664419268564,
+        "rel_err": 2.060587173220775e-13
+      },
+      {
+        "n": 1024,
+        "k": 24,
+        "eta": 0.0234375,
+        "bound_closed_form": 0.0026026979846820127,
+        "bound_sdp": 0.0026026979846830852,
+        "rel_err": 4.1206962749221705e-13
+      },
+      {
+        "n": 2048,
+        "k": 48,
+        "eta": 0.0234375,
+        "bound_closed_form": 6.77403679946781e-06,
+        "bound_sdp": 6.774036799473394e-06,
+        "rel_err": 8.242708673709915e-13
+      }
+    ]
+  },
+  "sweeps": {
+    "separability": {
+      "zero_reach_admission_ratio": 1.931645790345549,
+      "gates": {
+        "fixed12": {
+          "a_copy_pct": 36.374,
+          "r_copy_pct": 34.6195,
+          "r_no_permit_pct": 54.075,
+          "delta_r_pp": 19.4555
+        },
+        "fixed525": {
+          "a_copy_pct": 17.2045,
+          "r_copy_pct": 0.0,
+          "r_no_permit_pct": 0.0,
+          "delta_r_pp": 0.0
+        },
+        "state": {
+          "a_copy_pct": 33.233,
+          "r_copy_pct": 0.0,
+          "r_no_permit_pct": 0.0,
+          "delta_r_pp": 0.0
+        }
+      }
+    },
+    "erasure_sweep": [
+      {
+        "n": 32,
+        "k": 0,
+        "erasure_ell": 0.0,
+        "qber": 0.0,
+        "coherent_bound": 0.08774115436805088,
+        "ticket_pass_prob": 1.0,
+        "assigned": 200000,
+        "session_starts": 171520,
+        "session_start_pct": 85.76,
+        "fixed12": {
+          "safe_entries": 72748,
+          "safe_pct": 36.374,
+          "unauthorized_reaches": 69239,
+          "reach_pct": 34.6195
+        },
+        "fixed525": {
+          "safe_entries": 34409,
+          "safe_pct": 17.2045,
+          "unauthorized_reaches": 0,
+          "reach_pct": 0.0
+        },
+        "state": {
+          "safe_entries": 66466,
+          "safe_pct": 33.233,
+          "unauthorized_reaches": 0,
+          "reach_pct": 0.0
+        }
+      },
+      {
+        "n": 64,
+        "k": 0,
+        "erasure_ell": 0.0,
+        "qber": 0.0,
+        "coherent_bound": 0.007698510169838135,
+        "ticket_pass_prob": 1.0,
+        "assigned": 200000,
+        "session_starts": 171520,
+        "session_start_pct": 85.76,
+        "fixed12": {
+          "safe_entries": 72748,
+          "safe_pct": 36.374,
+          "unauthorized_reaches": 69239,
+          "reach_pct": 34.6195
+        },
+        "fixed525": {
+          "safe_entries": 34409,
+          "safe_pct": 17.2045,
+          "unauthorized_reaches": 0,
+          "reach_pct": 0.0
+        },
+        "state": {
+          "safe_entries": 66466,
+          "safe_pct": 33.233,
+          "unauthorized_reaches": 0,
+          "reach_pct": 0.0
+        }
+      },
+      {
+        "n": 128,
+        "k": 0,
+        "erasure_ell": 0.0,
+        "qber": 0.0,
+        "coherent_bound": 5.92670588351012e-05,
+        "ticket_pass_prob": 1.0,
+        "assigned": 200000,
+        "session_starts": 171520,
+        "session_start_pct": 85.76,
+        "fixed12": {
+          "safe_entries": 72748,
+          "safe_pct": 36.374,
+          "unauthorized_reaches": 69239,
+          "reach_pct": 34.6195
+        },
+        "fixed525": {
+          "safe_entries": 34409,
+          "safe_pct": 17.2045,
+          "unauthorized_reaches": 0,
+          "reach_pct": 0.0
+        },
+        "state": {
+          "safe_entries": 66466,
+          "safe_pct": 33.233,
+          "unauthorized_reaches": 0,
+          "reach_pct": 0.0
+        }
+      },
+      {
+        "n": 256,
+        "k": 0,
+        "erasure_ell": 0.0,
+        "qber": 0.0,
+        "coherent_bound": 3.512584262963347e-09,
+        "ticket_pass_prob": 1.0,
+        "assigned": 200000,
+        "session_starts": 171520,
+        "session_start_pct": 85.76,
+        "fixed12": {
+          "safe_entries": 72748,
+          "safe_pct": 36.374,
+          "unauthorized_reaches": 69239,
+          "reach_pct": 34.6195
+        },
+        "fixed525": {
+          "safe_entries": 34409,
+          "safe_pct": 17.2045,
+          "unauthorized_reaches": 0,
+          "reach_pct": 0.0
+        },
+        "state": {
+          "safe_entries": 66466,
+          "safe_pct": 33.233,
+          "unauthorized_reaches": 0,
+          "reach_pct": 0.0
+        }
+      },
+      {
+        "n": 32,
+        "k": 0,
+        "erasure_ell": 0.001,
+        "qber": 0.0,
+        "coherent_bound": 0.08774115436805088,
+        "ticket_pass_prob": 0.9684910757595268,
+        "assigned": 200000,
+        "session_starts": 166201,
+        "session_start_pct": 83.1005,
+        "fixed12": {
+          "safe_entries": 70468,
+          "safe_pct": 35.234,
+          "unauthorized_reaches": 70467,
+          "reach_pct": 35.2335
+        },
+        "fixed525": {
+          "safe_entries": 33343,
+          "safe_pct": 16.6715,
+          "unauthorized_reaches": 0,
+          "reach_pct": 0.0
+        },
+        "state": {
+          "safe_entries": 64406,
+          "safe_pct": 32.203,
+          "unauthorized_reaches": 0,
+          "reach_pct": 0.0
+        }
+      },
+      {
+        "n": 64,
+        "k": 0,
+        "erasure_ell": 0.001,
+        "qber": 0.0,
+        "coherent_bound": 0.007698510169838135,
+        "ticket_pass_prob": 0.9379749638258454,
+        "assigned": 200000,
+        "session_starts": 160908,
+        "session_start_pct": 80.454,
+        "fixed12": {
+          "safe_entries": 68243,
+          "safe_pct": 34.1215,
+          "unauthorized_reaches": 71664,
+          "reach_pct": 35.832
+        },
+        "fixed525": {
+          "safe_entries": 32249,
+          "safe_pct": 16.1245,
+          "unauthorized_reaches": 0,
+          "reach_pct": 0.0
+        },
+        "state": {
+          "safe_entries": 62308,
+          "safe_pct": 31.154,
+          "unauthorized_reaches": 0,
+          "reach_pct": 0.0
+        }
+      },
+      {
+        "n": 128,
+        "k": 0,
+        "erasure_ell": 0.001,
+        "qber": 0.0,
+        "coherent_bound": 5.92670588351012e-05,
+        "ticket_pass_prob": 0.8797970327640962,
+        "assigned": 200000,
+        "session_starts": 150832,
+        "session_start_pct": 75.416,
+        "fixed12": {
+          "safe_entries": 63963,
+          "safe_pct": 31.9815,
+          "unauthorized_reaches": 74000,
+          "reach_pct": 37.0
+        },
+        "fixed525": {
+          "safe_entries": 30232,
+          "safe_pct": 15.116,
+          "unauthorized_reaches": 0,
+          "reach_pct": 0.0
+        },
+        "state": {
+          "safe_entries": 58369,
+          "safe_pct": 29.1845,
+          "unauthorized_reaches": 0,
+          "reach_pct": 0.0
+        }
+      },
+      {
+        "n": 256,
+        "k": 0,
+        "erasure_ell": 0.001,
+        "qber": 0.0,
+        "coherent_bound": 3.512584262963347e-09,
+        "ticket_pass_prob": 0.7740428188605081,
+        "assigned": 200000,
+        "session_starts": 132530,
+        "session_start_pct": 66.265,
+        "fixed12": {
+          "safe_entries": 56063,
+          "safe_pct": 28.0315,
+          "unauthorized_reaches": 78212,
+          "reach_pct": 39.106
+        },
+        "fixed525": {
+          "safe_entries": 26498,
+          "safe_pct": 13.249,
+          "unauthorized_reaches": 0,
+          "reach_pct": 0.0
+        },
+        "state": {
+          "safe_entries": 51211,
+          "safe_pct": 25.6055,
+          "unauthorized_reaches": 0,
+          "reach_pct": 0.0
+        }
+      },
+      {
+        "n": 32,
+        "k": 0,
+        "erasure_ell": 0.005,
+        "qber": 0.0,
+        "coherent_bound": 0.08774115436805088,
+        "ticket_pass_prob": 0.8518018596003469,
+        "assigned": 200000,
+        "session_starts": 145963,
+        "session_start_pct": 72.9815,
+        "fixed12": {
+          "safe_entries": 61827,
+          "safe_pct": 30.9135,
+          "unauthorized_reaches": 75130,
+          "reach_pct": 37.565
+        },
+        "fixed525": {
+          "safe_entries": 29222,
+          "safe_pct": 14.611,
+          "unauthorized_reaches": 0,
+          "reach_pct": 0.0
+        },
+        "state": {
+          "safe_entries": 56440,
+          "safe_pct": 28.22,
+          "unauthorized_reaches": 0,
+          "reach_pct": 0.0
+        }
+      },
+      {
+        "n": 64,
+        "k": 0,
+        "erasure_ell": 0.005,
+        "qber": 0.0,
+        "coherent_bound": 0.007698510169838135,
+        "ticket_pass_prob": 0.7255664080186092,
+        "assigned": 200000,
+        "session_starts": 124236,
+        "session_start_pct": 62.118,
+        "fixed12": {
+          "safe_entries": 52591,
+          "safe_pct": 26.2955,
+          "unauthorized_reaches": 80057,
+          "reach_pct": 40.0285
+        },
+        "fixed525": {
+          "safe_entries": 24826,
+          "safe_pct": 12.413,
+          "unauthorized_reaches": 0,
+          "reach_pct": 0.0
+        },
+        "state": {
+          "safe_entries": 48013,
+          "safe_pct": 24.0065,
+          "unauthorized_reaches": 0,
+          "reach_pct": 0.0
+        }
+      },
+      {
+        "n": 128,
+        "k": 0,
+        "erasure_ell": 0.005,
+        "qber": 0.0,
+        "coherent_bound": 5.92670588351012e-05,
+        "ticket_pass_prob": 0.5264466124450268,
+        "assigned": 200000,
+        "session_starts": 89941,
+        "session_start_pct": 44.9705,
+        "fixed12": {
+          "safe_entries": 38014,
+          "safe_pct": 19.007,
+          "unauthorized_reaches": 87815,
+          "reach_pct": 43.9075
+        },
+        "fixed525": {
+          "safe_entries": 17991,
+          "safe_pct": 8.9955,
+          "unauthorized_reaches": 0,
+          "reach_pct": 0.0
+        },
+        "state": {
+          "safe_entries": 34683,
+          "safe_pct": 17.3415,
+          "unauthorized_reaches": 0,
+          "reach_pct": 0.0
+        }
+      },
+      {
+        "n": 256,
+        "k": 0,
+        "erasure_ell": 0.005,
+        "qber": 0.0,
+        "coherent_bound": 3.512584262963347e-09,
+        "ticket_pass_prob": 0.27714603575484426,
+        "assigned": 200000,
+        "session_starts": 47279,
+        "session_start_pct": 23.6395,
+        "fixed12": {
+          "safe_entries": 19929,
+          "safe_pct": 9.9645,
+          "unauthorized_reaches": 97460,
+          "reach_pct": 48.73
+        },
+        "fixed525": {
+          "safe_entries": 9451,
+          "safe_pct": 4.7255,
+          "unauthorized_reaches": 0,
+          "reach_pct": 0.0
+        },
+        "state": {
+          "safe_entries": 18270,
+          "safe_pct": 9.135,
+          "unauthorized_reaches": 0,
+          "reach_pct": 0.0
+        }
+      },
+      {
+        "n": 32,
+        "k": 0,
+        "erasure_ell": 0.01,
+        "qber": 0.0,
+        "coherent_bound": 0.08774115436805088,
+        "ticket_pass_prob": 0.7249803359578534,
+        "assigned": 200000,
+        "session_starts": 124138,
+        "session_start_pct": 62.069,
+        "fixed12": {
+          "safe_entries": 52559,
+          "safe_pct": 26.2795,
+          "unauthorized_reaches": 80071,
+          "reach_pct": 40.0355
+        },
+        "fixed525": {
+          "safe_entries": 24812,
+          "safe_pct": 12.406,
+          "unauthorized_reaches": 0,
+          "reach_pct": 0.0
+        },
+        "state": {
+          "safe_entries": 47982,
+          "safe_pct": 23.991,
+          "unauthorized_reaches": 0,
+          "reach_pct": 0.0
+        }
+      },
+      {
+        "n": 64,
+        "k": 0,
+        "erasure_ell": 0.01,
+        "qber": 0.0,
+        "coherent_bound": 0.007698510169838135,
+        "ticket_pass_prob": 0.525596487525562,
+        "assigned": 200000,
+        "session_starts": 89782,
+        "session_start_pct": 44.891,
+        "fixed12": {
+          "safe_entries": 37965,
+          "safe_pct": 18.9825,
+          "unauthorized_reaches": 87838,
+          "reach_pct": 43.919
+        },
+        "fixed525": {
+          "safe_entries": 17966,
+          "safe_pct": 8.983,
+          "unauthorized_reaches": 0,
+          "reach_pct": 0.0
+        },
+        "state": {
+          "safe_entries": 34633,
+          "safe_pct": 17.3165,
+          "unauthorized_reaches": 0,
+          "reach_pct": 0.0
+        }
+      },
+      {
+        "n": 128,
+        "k": 0,
+        "erasure_ell": 0.01,
+        "qber": 0.0,
+        "coherent_bound": 5.92670588351012e-05,
+        "ticket_pass_prob": 0.2762516676992083,
+        "assigned": 200000,
+        "session_starts": 47134,
+        "session_start_pct": 23.567,
+        "fixed12": {
+          "safe_entries": 19865,
+          "safe_pct": 9.9325,
+          "unauthorized_reaches": 97503,
+          "reach_pct": 48.7515
+        },
+        "fixed525": {
+          "safe_entries": 9420,
+          "safe_pct": 4.71,
+          "unauthorized_reaches": 0,
+          "reach_pct": 0.0
+        },
+        "state": {
+          "safe_entries": 18216,
+          "safe_pct": 9.108,
+          "unauthorized_reaches": 0,
+          "reach_pct": 0.0
+        }
+      },
+      {
+        "n": 256,
+        "k": 0,
+        "erasure_ell": 0.01,
+        "qber": 0.0,
+        "coherent_bound": 3.512584262963347e-09,
+        "ticket_pass_prob": 0.0763149839065938,
+        "assigned": 200000,
+        "session_starts": 13196,
+        "session_start_pct": 6.598,
+        "fixed12": {
+          "safe_entries": 5664,
+          "safe_pct": 2.832,
+          "unauthorized_reaches": 105158,
+          "reach_pct": 52.579
+        },
+        "fixed525": {
+          "safe_entries": 2640,
+          "safe_pct": 1.32,
+          "unauthorized_reaches": 0,
+          "reach_pct": 0.0
+        },
+        "state": {
+          "safe_entries": 5152,
+          "safe_pct": 2.576,
+          "unauthorized_reaches": 0,
+          "reach_pct": 0.0
+        }
+      }
+    ],
+    "qber_threshold_sweep": [
+      {
+        "group": "zero_tol_ref",
+        "n": 64,
+        "k": 0,
+        "eta": 0.0,
+        "erasure_ell": 0.001,
+        "qber": 0.01,
+        "per_qubit_fail_prob": 0.005995,
+        "coherent_bound": 0.007698510169838135,
+        "ticket_pass_prob": 0.6805631253145038,
+        "assigned": 200000,
+        "session_starts": 116412,
+        "session_start_pct": 58.206,
+        "fixed12": {
+          "safe_entries": 49290,
+          "safe_pct": 24.645,
+          "unauthorized_reaches": 81798,
+          "reach_pct": 40.899
+        },
+        "fixed525": {
+          "safe_entries": 23257,
+          "safe_pct": 11.6285,
+          "unauthorized_reaches": 0,
+          "reach_pct": 0.0
+        },
+        "state": {
+          "safe_entries": 44974,
+          "safe_pct": 22.487,
+          "unauthorized_reaches": 0,
+          "reach_pct": 0.0
+        }
+      },
+      {
+        "group": "zero_tol_ref",
+        "n": 64,
+        "k": 0,
+        "eta": 0.0,
+        "erasure_ell": 0.001,
+        "qber": 0.02,
+        "per_qubit_fail_prob": 0.01099,
+        "coherent_bound": 0.007698510169838135,
+        "ticket_pass_prob": 0.4929963463737808,
+        "assigned": 200000,
+        "session_starts": 84315,
+        "session_start_pct": 42.1575,
+        "fixed12": {
+          "safe_entries": 35700,
+          "safe_pct": 17.85,
+          "unauthorized_reaches": 89031,
+          "reach_pct": 44.5155
+        },
+        "fixed525": {
+          "safe_entries": 16897,
+          "safe_pct": 8.4485,
+          "unauthorized_reaches": 0,
+          "reach_pct": 0.0
+        },
+        "state": {
+          "safe_entries": 32522,
+          "safe_pct": 16.261,
+          "unauthorized_reaches": 0,
+          "reach_pct": 0.0
+        }
+      },
+      {
+        "group": "zero_tol_ref",
+        "n": 64,
+        "k": 0,
+        "eta": 0.0,
+        "erasure_ell": 0.001,
+        "qber": 0.03,
+        "per_qubit_fail_prob": 0.015985,
+        "coherent_bound": 0.007698510169838135,
+        "ticket_pass_prob": 0.3565414269707725,
+        "assigned": 200000,
+        "session_starts": 61011,
+        "session_start_pct": 30.5055,
+        "fixed12": {
+          "safe_entries": 25767,
+          "safe_pct": 12.8835,
+          "unauthorized_reaches": 94270,
+          "reach_pct": 47.135
+        },
+        "fixed525": {
+          "safe_entries": 12191,
+          "safe_pct": 6.0955,
+          "unauthorized_reaches": 0,
+          "reach_pct": 0.0
+        },
+        "state": {
+          "safe_entries": 23554,
+          "safe_pct": 11.777,
+          "unauthorized_reaches": 0,
+          "reach_pct": 0.0
+        }
+      },
+      {
+        "group": "threshold_qber1",
+        "n": 128,
+        "k": 1,
+        "eta": 0.0078125,
+        "erasure_ell": 0.001,
+        "qber": 0.01,
+        "per_qubit_fail_prob": 0.005995,
+        "coherent_bound": 0.011022732204679165,
+        "ticket_pass_prob": 0.8207249225962607,
+        "assigned": 200000,
+        "session_starts": 140512,
+        "session_start_pct": 70.256,
+        "fixed12": {
+          "safe_entries": 59443,
+          "safe_pct": 29.7215,
+          "unauthorized_reaches": 76440,
+          "reach_pct": 38.22
+        },
+        "fixed525": {
+          "safe_entries": 28113,
+          "safe_pct": 14.0565,
+          "unauthorized_reaches": 0,
+          "reach_pct": 0.0
+        },
+        "state": {
+          "safe_entries": 54307,
+          "safe_pct": 27.1535,
+          "unauthorized_reaches": 0,
+          "reach_pct": 0.0
+        }
+      },
+      {
+        "group": "threshold_qber1",
+        "n": 256,
+        "k": 3,
+        "eta": 0.01171875,
+        "erasure_ell": 0.001,
+        "qber": 0.01,
+        "per_qubit_fail_prob": 0.005995,
+        "coherent_bound": 0.0019372850490794364,
+        "ticket_pass_prob": 0.9304971626381746,
+        "assigned": 200000,
+        "session_starts": 159627,
+        "session_start_pct": 79.8135,
+        "fixed12": {
+          "safe_entries": 67669,
+          "safe_pct": 33.8345,
+          "unauthorized_reaches": 71988,
+          "reach_pct": 35.994
+        },
+        "fixed525": {
+          "safe_entries": 31970,
+          "safe_pct": 15.985,
+          "unauthorized_reaches": 0,
+          "reach_pct": 0.0
+        },
+        "state": {
+          "safe_entries": 61796,
+          "safe_pct": 30.898,
+          "unauthorized_reaches": 0,
+          "reach_pct": 0.0
+        }
+      },
+      {
+        "group": "threshold_qber1",
+        "n": 512,
+        "k": 6,
+        "eta": 0.01171875,
+        "erasure_ell": 0.001,
+        "qber": 0.01,
+        "per_qubit_fail_prob": 0.005995,
+        "coherent_bound": 3.7530733613867145e-06,
+        "ticket_pass_prob": 0.9633431766836651,
+        "assigned": 200000,
+        "session_starts": 165295,
+        "session_start_pct": 82.6475,
+        "fixed12": {
+          "safe_entries": 70059,
+          "safe_pct": 35.0295,
+          "unauthorized_reaches": 70677,
+          "reach_pct": 35.3385
+        },
+        "fixed525": {
+          "safe_entries": 33138,
+          "safe_pct": 16.569,
+          "unauthorized_reaches": 0,
+          "reach_pct": 0.0
+        },
+        "state": {
+          "safe_entries": 64026,
+          "safe_pct": 32.013,
+          "unauthorized_reaches": 0,
+          "reach_pct": 0.0
+        }
+      },
+      {
+        "group": "threshold_qber2",
+        "n": 256,
+        "k": 4,
+        "eta": 0.015625,
+        "erasure_ell": 0.001,
+        "qber": 0.02,
+        "per_qubit_fail_prob": 0.01099,
+        "coherent_bound": 0.015406887036018698,
+        "ticket_pass_prob": 0.8466079138108297,
+        "assigned": 200000,
+        "session_starts": 145029,
+        "session_start_pct": 72.5145,
+        "fixed12": {
+          "safe_entries": 61424,
+          "safe_pct": 30.712,
+          "unauthorized_reaches": 75363,
+          "reach_pct": 37.6815
+        },
+        "fixed525": {
+          "safe_entries": 29048,
+          "safe_pct": 14.524,
+          "unauthorized_reaches": 0,
+          "reach_pct": 0.0
+        },
+        "state": {
+          "safe_entries": 56090,
+          "safe_pct": 28.045,
+          "unauthorized_reaches": 0,
+          "reach_pct": 0.0
+        }
+      },
+      {
+        "group": "threshold_qber2",
+        "n": 512,
+        "k": 8,
+        "eta": 0.015625,
+        "erasure_ell": 0.001,
+        "qber": 0.02,
+        "per_qubit_fail_prob": 0.01099,
+        "coherent_bound": 0.00023737216814064105,
+        "ticket_pass_prob": 0.8844577098534226,
+        "assigned": 200000,
+        "session_starts": 151635,
+        "session_start_pct": 75.8175,
+        "fixed12": {
+          "safe_entries": 64323,
+          "safe_pct": 32.1615,
+          "unauthorized_reaches": 73806,
+          "reach_pct": 36.903
+        },
+        "fixed525": {
+          "safe_entries": 30409,
+          "safe_pct": 15.2045,
+          "unauthorized_reaches": 0,
+          "reach_pct": 0.0
+        },
+        "state": {
+          "safe_entries": 58703,
+          "safe_pct": 29.3515,
+          "unauthorized_reaches": 0,
+          "reach_pct": 0.0
+        }
+      },
+      {
+        "group": "threshold_qber2",
+        "n": 512,
+        "k": 10,
+        "eta": 0.01953125,
+        "erasure_ell": 0.001,
+        "qber": 0.02,
+        "per_qubit_fail_prob": 0.01099,
+        "coherent_bound": 0.005290874589005691,
+        "ticket_pass_prob": 0.9716969575903056,
+        "assigned": 200000,
+        "session_starts": 166753,
+        "session_start_pct": 83.3765,
+        "fixed12": {
+          "safe_entries": 70693,
+          "safe_pct": 35.3465,
+          "unauthorized_reaches": 70345,
+          "reach_pct": 35.1725
+        },
+        "fixed525": {
+          "safe_entries": 33437,
+          "safe_pct": 16.7185,
+          "unauthorized_reaches": 0,
+          "reach_pct": 0.0
+        },
+        "state": {
+          "safe_entries": 64604,
+          "safe_pct": 32.302,
+          "unauthorized_reaches": 0,
+          "reach_pct": 0.0
+        }
+      },
+      {
+        "group": "threshold_qber3",
+        "n": 512,
+        "k": 10,
+        "eta": 0.01953125,
+        "erasure_ell": 0.001,
+        "qber": 0.03,
+        "per_qubit_fail_prob": 0.015985,
+        "coherent_bound": 0.005290874589005691,
+        "ticket_pass_prob": 0.798701819100868,
+        "assigned": 200000,
+        "session_starts": 136760,
+        "session_start_pct": 68.38,
+        "fixed12": {
+          "safe_entries": 57896,
+          "safe_pct": 28.948,
+          "unauthorized_reaches": 77258,
+          "reach_pct": 38.629
+        },
+        "fixed525": {
+          "safe_entries": 27361,
+          "safe_pct": 13.6805,
+          "unauthorized_reaches": 0,
+          "reach_pct": 0.0
+        },
+        "state": {
+          "safe_entries": 52872,
+          "safe_pct": 26.436,
+          "unauthorized_reaches": 0,
+          "reach_pct": 0.0
+        }
+      },
+      {
+        "group": "threshold_qber3",
+        "n": 512,
+        "k": 12,
+        "eta": 0.0234375,
+        "erasure_ell": 0.001,
+        "qber": 0.03,
+        "per_qubit_fail_prob": 0.015985,
+        "coherent_bound": 0.051016644192675126,
+        "ticket_pass_prob": 0.9285352808601868,
+        "assigned": 200000,
+        "session_starts": 159263,
+        "session_start_pct": 79.6315,
+        "fixed12": {
+          "safe_entries": 67527,
+          "safe_pct": 33.7635,
+          "unauthorized_reaches": 72061,
+          "reach_pct": 36.0305
+        },
+        "fixed525": {
+          "safe_entries": 31900,
+          "safe_pct": 15.95,
+          "unauthorized_reaches": 0,
+          "reach_pct": 0.0
+        },
+        "state": {
+          "safe_entries": 61663,
+          "safe_pct": 30.8315,
+          "unauthorized_reaches": 0,
+          "reach_pct": 0.0
+        }
+      },
+      {
+        "group": "threshold_qber3",
+        "n": 1024,
+        "k": 24,
+        "eta": 0.0234375,
+        "erasure_ell": 0.001,
+        "qber": 0.03,
+        "per_qubit_fail_prob": 0.015985,
+        "coherent_bound": 0.0026026979846820127,
+        "ticket_pass_prob": 0.9729262529004369,
+        "assigned": 200000,
+        "session_starts": 166958,
+        "session_start_pct": 83.479,
+        "fixed12": {
+          "safe_entries": 70786,
+          "safe_pct": 35.393,
+          "unauthorized_reaches": 70296,
+          "reach_pct": 35.148
+        },
+        "fixed525": {
+          "safe_entries": 33484,
+          "safe_pct": 16.742,
+          "unauthorized_reaches": 0,
+          "reach_pct": 0.0
+        },
+        "state": {
+          "safe_entries": 64685,
+          "safe_pct": 32.3425,
+          "unauthorized_reaches": 0,
+          "reach_pct": 0.0
+        }
+      },
+      {
+        "group": "threshold_qber3",
+        "n": 2048,
+        "k": 48,
+        "eta": 0.0234375,
+        "erasure_ell": 0.001,
+        "qber": 0.03,
+        "per_qubit_fail_prob": 0.015985,
+        "coherent_bound": 6.77403679946781e-06,
+        "ticket_pass_prob": 0.9955981013073911,
+        "assigned": 200000,
+        "session_starts": 170758,
+        "session_start_pct": 85.379,
+        "fixed12": {
+          "safe_entries": 72426,
+          "safe_pct": 36.213,
+          "unauthorized_reaches": 69411,
+          "reach_pct": 34.7055
+        },
+        "fixed525": {
+          "safe_entries": 34261,
+          "safe_pct": 17.1305,
+          "unauthorized_reaches": 0,
+          "reach_pct": 0.0
+        },
+        "state": {
+          "safe_entries": 66173,
+          "safe_pct": 33.0865,
+          "unauthorized_reaches": 0,
+          "reach_pct": 0.0
+        }
+      },
+      {
+        "group": "pure_qber1",
+        "n": 256,
+        "k": 3,
+        "eta": 0.01171875,
+        "erasure_ell": 0.0,
+        "qber": 0.01,
+        "per_qubit_fail_prob": 0.005,
+        "coherent_bound": 0.0019372850490794364,
+        "ticket_pass_prob": 0.9592932290054186,
+        "assigned": 200000,
+        "session_starts": 164571,
+        "session_start_pct": 82.2855,
+        "fixed12": {
+          "safe_entries": 69751,
+          "safe_pct": 34.8755,
+          "unauthorized_reaches": 70844,
+          "reach_pct": 35.422
+        },
+        "fixed525": {
+          "safe_entries": 32985,
+          "safe_pct": 16.4925,
+          "unauthorized_reaches": 0,
+          "reach_pct": 0.0
+        },
+        "state": {
+          "safe_entries": 63738,
+          "safe_pct": 31.869,
+          "unauthorized_reaches": 0,
+          "reach_pct": 0.0
+        }
+      },
+      {
+        "group": "pure_qber2",
+        "n": 512,
+        "k": 8,
+        "eta": 0.015625,
+        "erasure_ell": 0.0,
+        "qber": 0.02,
+        "per_qubit_fail_prob": 0.01,
+        "coherent_bound": 0.00023737216814064105,
+        "ticket_pass_prob": 0.9248031446780843,
+        "assigned": 200000,
+        "session_starts": 158633,
+        "session_start_pct": 79.3165,
+        "fixed12": {
+          "safe_entries": 67273,
+          "safe_pct": 33.6365,
+          "unauthorized_reaches": 72193,
+          "reach_pct": 36.0965
+        },
+        "fixed525": {
+          "safe_entries": 31771,
+          "safe_pct": 15.8855,
+          "unauthorized_reaches": 0,
+          "reach_pct": 0.0
+        },
+        "state": {
+          "safe_entries": 61415,
+          "safe_pct": 30.7075,
+          "unauthorized_reaches": 0,
+          "reach_pct": 0.0
+        }
+      },
+      {
+        "group": "pure_qber3",
+        "n": 1024,
+        "k": 24,
+        "eta": 0.0234375,
+        "erasure_ell": 0.0,
+        "qber": 0.03,
+        "per_qubit_fail_prob": 0.015,
+        "coherent_bound": 0.0026026979846820127,
+        "ticket_pass_prob": 0.986167069058333,
+        "assigned": 200000,
+        "session_starts": 169151,
+        "session_start_pct": 84.5755,
+        "fixed12": {
+          "safe_entries": 71701,
+          "safe_pct": 35.8505,
+          "unauthorized_reaches": 69801,
+          "reach_pct": 34.9005
+        },
+        "fixed525": {
+          "safe_entries": 33922,
+          "safe_pct": 16.961,
+          "unauthorized_reaches": 0,
+          "reach_pct": 0.0
+        },
+        "state": {
+          "safe_entries": 65540,
+          "safe_pct": 32.77,
+          "unauthorized_reaches": 0,
+          "reach_pct": 0.0
+        }
+      },
+      {
+        "group": "pure_qber3",
+        "n": 2048,
+        "k": 48,
+        "eta": 0.0234375,
+        "erasure_ell": 0.0,
+        "qber": 0.03,
+        "per_qubit_fail_prob": 0.015,
+        "coherent_bound": 6.77403679946781e-06,
+        "ticket_pass_prob": 0.9986897516250386,
+        "assigned": 200000,
+        "session_starts": 171297,
+        "session_start_pct": 85.6485,
+        "fixed12": {
+          "safe_entries": 72661,
+          "safe_pct": 36.3305,
+          "unauthorized_reaches": 69286,
+          "reach_pct": 34.643
+        },
+        "fixed525": {
+          "safe_entries": 34373,
+          "safe_pct": 17.1865,
+          "unauthorized_reaches": 0,
+          "reach_pct": 0.0
+        },
+        "state": {
+          "safe_entries": 66384,
+          "safe_pct": 33.192,
+          "unauthorized_reaches": 0,
+          "reach_pct": 0.0
+        }
+      }
+    ]
+  },
+  "extended_stress": {
+    "rows": [
+      {
+        "profile": "nominal",
+        "policy": "fixed12",
+        "assigned": 1152,
+        "safe_entries": 492,
+        "waiting_reaches": 363,
+        "effect_veto_reaches": 0,
+        "unauthorized_reaches": 363,
+        "min_braking_clearance_m": -74.15,
+        "smallest_positive_clearance_m": 1.466666666666665
+      },
+      {
+        "profile": "nominal",
+        "policy": "fixed525",
+        "assigned": 1152,
+        "safe_entries": 216,
+        "waiting_reaches": 0,
+        "effect_veto_reaches": 0,
+        "unauthorized_reaches": 0,
+        "min_braking_clearance_m": 0.09999999999999432,
+        "smallest_positive_clearance_m": 0.09999999999999432
+      },
+      {
+        "profile": "nominal",
+        "policy": "lookup_nominal",
+        "assigned": 1152,
+        "safe_entries": 417,
+        "waiting_reaches": 0,
+        "effect_veto_reaches": 0,
+        "unauthorized_reaches": 0,
+        "min_braking_clearance_m": 17.06666666666666,
+        "smallest_positive_clearance_m": 17.06666666666666
+      },
+      {
+        "profile": "nominal",
+        "policy": "lookup_derated",
+        "assigned": 1152,
+        "safe_entries": 417,
+        "waiting_reaches": 0,
+        "effect_veto_reaches": 0,
+        "unauthorized_reaches": 0,
+        "min_braking_clearance_m": 17.06666666666666,
+        "smallest_positive_clearance_m": 17.06666666666666
+      },
+      {
+        "profile": "nominal",
+        "policy": "lookup_derated_prospective_5m",
+        "assigned": 1152,
+        "safe_entries": 252,
+        "waiting_reaches": 0,
+        "effect_veto_reaches": 0,
+        "unauthorized_reaches": 0,
+        "min_braking_clearance_m": 17.06666666666666,
+        "smallest_positive_clearance_m": 17.06666666666666
+      },
+      {
+        "profile": "nominal",
+        "policy": "state_5m",
+        "assigned": 1152,
+        "safe_entries": 417,
+        "waiting_reaches": 0,
+        "effect_veto_reaches": 0,
+        "unauthorized_reaches": 0,
+        "min_braking_clearance_m": 17.06666666666666,
+        "smallest_positive_clearance_m": 17.06666666666666
+      },
+      {
+        "profile": "nominal",
+        "policy": "state_prospective_5m",
+        "assigned": 1152,
+        "safe_entries": 252,
+        "waiting_reaches": 0,
+        "effect_veto_reaches": 0,
+        "unauthorized_reaches": 0,
+        "min_braking_clearance_m": 17.06666666666666,
+        "smallest_positive_clearance_m": 17.06666666666666
+      },
+      {
+        "profile": "nominal",
+        "policy": "state_matched_6p5m",
+        "assigned": 1152,
+        "safe_entries": 417,
+        "waiting_reaches": 0,
+        "effect_veto_reaches": 0,
+        "unauthorized_reaches": 0,
+        "min_braking_clearance_m": 17.06666666666666,
+        "smallest_positive_clearance_m": 17.06666666666666
+      },
+      {
+        "profile": "brake_minus15_nominal_bound",
+        "policy": "fixed12",
+        "assigned": 1152,
+        "safe_entries": 492,
+        "waiting_reaches": 390,
+        "effect_veto_reaches": 0,
+        "unauthorized_reaches": 390,
+        "min_braking_clearance_m": -84.8264705882353,
+        "smallest_positive_clearance_m": 3.9764705882352906
+      },
+      {
+        "profile": "brake_minus15_nominal_bound",
+        "policy": "fixed525",
+        "assigned": 1152,
+        "safe_entries": 216,
+        "waiting_reaches": 39,
+        "effect_veto_reaches": 0,
+        "unauthorized_reaches": 39,
+        "min_braking_clearance_m": -10.576470588235296,
+        "smallest_positive_clearance_m": 7.17647058823529
+      },
+      {
+        "profile": "brake_minus15_nominal_bound",
+        "policy": "lookup_nominal",
+        "assigned": 1152,
+        "safe_entries": 417,
+        "waiting_reaches": 0,
+        "effect_veto_reaches": 0,
+        "unauthorized_reaches": 0,
+        "min_braking_clearance_m": 6.473529411764716,
+        "smallest_positive_clearance_m": 6.473529411764716
+      },
+      {
+        "profile": "brake_minus15_nominal_bound",
+        "policy": "lookup_derated",
+        "assigned": 1152,
+        "safe_entries": 417,
+        "waiting_reaches": 0,
+        "effect_veto_reaches": 0,
+        "unauthorized_reaches": 0,
+        "min_braking_clearance_m": 6.473529411764716,
+        "smallest_positive_clearance_m": 6.473529411764716
+      },
+      {
+        "profile": "brake_minus15_nominal_bound",
+        "policy": "lookup_derated_prospective_5m",
+        "assigned": 1152,
+        "safe_entries": 252,
+        "waiting_reaches": 0,
+        "effect_veto_reaches": 0,
+        "unauthorized_reaches": 0,
+        "min_braking_clearance_m": 6.473529411764716,
+        "smallest_positive_clearance_m": 6.473529411764716
+      },
+      {
+        "profile": "brake_minus15_nominal_bound",
+        "policy": "state_5m",
+        "assigned": 1152,
+        "safe_entries": 417,
+        "waiting_reaches": 0,
+        "effect_veto_reaches": 0,
+        "unauthorized_reaches": 0,
+        "min_braking_clearance_m": 6.473529411764716,
+        "smallest_positive_clearance_m": 6.473529411764716
+      },
+      {
+        "profile": "brake_minus15_nominal_bound",
+        "policy": "state_prospective_5m",
+        "assigned": 1152,
+        "safe_entries": 252,
+        "waiting_reaches": 0,
+        "effect_veto_reaches": 0,
+        "unauthorized_reaches": 0,
+        "min_braking_clearance_m": 6.473529411764716,
+        "smallest_positive_clearance_m": 6.473529411764716
+      },
+      {
+        "profile": "brake_minus15_nominal_bound",
+        "policy": "state_matched_6p5m",
+        "assigned": 1152,
+        "safe_entries": 417,
+        "waiting_reaches": 0,
+        "effect_veto_reaches": 0,
+        "unauthorized_reaches": 0,
+        "min_braking_clearance_m": 6.473529411764716,
+        "smallest_positive_clearance_m": 6.473529411764716
+      },
+      {
+        "profile": "brake_plus15_nominal_bound",
+        "policy": "fixed12",
+        "assigned": 1152,
+        "safe_entries": 492,
+        "waiting_reaches": 363,
+        "effect_veto_reaches": 0,
+        "unauthorized_reaches": 363,
+        "min_braking_clearance_m": -66.25869565217391,
+        "smallest_positive_clearance_m": 4.249275362318837
+      },
+      {
+        "profile": "brake_plus15_nominal_bound",
+        "policy": "fixed525",
+        "assigned": 1152,
+        "safe_entries": 216,
+        "waiting_reaches": 0,
+        "effect_veto_reaches": 0,
+        "unauthorized_reaches": 0,
+        "min_braking_clearance_m": 7.99130434782608,
+        "smallest_positive_clearance_m": 7.99130434782608
+      },
+      {
+        "profile": "brake_plus15_nominal_bound",
+        "policy": "lookup_nominal",
+        "assigned": 1152,
+        "safe_entries": 417,
+        "waiting_reaches": 0,
+        "effect_veto_reaches": 0,
+        "unauthorized_reaches": 0,
+        "min_braking_clearance_m": 17.88260869565218,
+        "smallest_positive_clearance_m": 17.88260869565218
+      },
+      {
+        "profile": "brake_plus15_nominal_bound",
+        "policy": "lookup_derated",
+        "assigned": 1152,
+        "safe_entries": 417,
+        "waiting_reaches": 0,
+        "effect_veto_reaches": 0,
+        "unauthorized_reaches": 0,
+        "min_braking_clearance_m": 17.88260869565218,
+        "smallest_positive_clearance_m": 17.88260869565218
+      },
+      {
+        "profile": "brake_plus15_nominal_bound",
+        "policy": "lookup_derated_prospective_5m",
+        "assigned": 1152,
+        "safe_entries": 252,
+        "waiting_reaches": 0,
+        "effect_veto_reaches": 0,
+        "unauthorized_reaches": 0,
+        "min_braking_clearance_m": 17.88260869565218,
+        "smallest_positive_clearance_m": 17.88260869565218
+      },
+      {
+        "profile": "brake_plus15_nominal_bound",
+        "policy": "state_5m",
+        "assigned": 1152,
+        "safe_entries": 417,
+        "waiting_reaches": 0,
+        "effect_veto_reaches": 0,
+        "unauthorized_reaches": 0,
+        "min_braking_clearance_m": 17.88260869565218,
+        "smallest_positive_clearance_m": 17.88260869565218
+      },
+      {
+        "profile": "brake_plus15_nominal_bound",
+        "policy": "state_prospective_5m",
+        "assigned": 1152,
+        "safe_entries": 252,
+        "waiting_reaches": 0,
+        "effect_veto_reaches": 0,
+        "unauthorized_reaches": 0,
+        "min_braking_clearance_m": 17.88260869565218,
+        "smallest_positive_clearance_m": 17.88260869565218
+      },
+      {
+        "profile": "brake_plus15_nominal_bound",
+        "policy": "state_matched_6p5m",
+        "assigned": 1152,
+        "safe_entries": 417,
+        "waiting_reaches": 0,
+        "effect_veto_reaches": 0,
+        "unauthorized_reaches": 0,
+        "min_braking_clearance_m": 17.88260869565218,
+        "smallest_positive_clearance_m": 17.88260869565218
+      },
+      {
+        "profile": "bounded_combined_small_bias",
+        "policy": "fixed12",
+        "assigned": 1152,
+        "safe_entries": 480,
+        "waiting_reaches": 402,
+        "effect_veto_reaches": 0,
+        "unauthorized_reaches": 402,
+        "min_braking_clearance_m": -86.2976847252583,
+        "smallest_positive_clearance_m": 1.8524947795047737
+      },
+      {
+        "profile": "bounded_combined_small_bias",
+        "policy": "fixed525",
+        "assigned": 1152,
+        "safe_entries": 216,
+        "waiting_reaches": 78,
+        "effect_veto_reaches": 0,
+        "unauthorized_reaches": 78,
+        "min_braking_clearance_m": -19.739793382309365,
+        "smallest_positive_clearance_m": 6.416543649100404
+      },
+      {
+        "profile": "bounded_combined_small_bias",
+        "policy": "lookup_nominal",
+        "assigned": 1152,
+        "safe_entries": 417,
+        "waiting_reaches": 42,
+        "effect_veto_reaches": 0,
+        "unauthorized_reaches": 42,
+        "min_braking_clearance_m": -1.0610980847982034,
+        "smallest_positive_clearance_m": 1.0369842540910668
+      },
+      {
+        "profile": "bounded_combined_small_bias",
+        "policy": "lookup_derated",
+        "assigned": 1152,
+        "safe_entries": 351,
+        "waiting_reaches": 0,
+        "effect_veto_reaches": 0,
+        "unauthorized_reaches": 0,
+        "min_braking_clearance_m": 18.29159373853586,
+        "smallest_positive_clearance_m": 18.29159373853586
+      },
+      {
+        "profile": "bounded_combined_small_bias",
+        "policy": "lookup_derated_prospective_5m",
+        "assigned": 1152,
+        "safe_entries": 200,
+        "waiting_reaches": 0,
+        "effect_veto_reaches": 0,
+        "unauthorized_reaches": 0,
+        "min_braking_clearance_m": 18.29159373853586,
+        "smallest_positive_clearance_m": 18.29159373853586
+      },
+      {
+        "profile": "bounded_combined_small_bias",
+        "policy": "state_5m",
+        "assigned": 1152,
+        "safe_entries": 364,
+        "waiting_reaches": 0,
+        "effect_veto_reaches": 0,
+        "unauthorized_reaches": 0,
+        "min_braking_clearance_m": 16.879288285081223,
+        "smallest_positive_clearance_m": 16.879288285081223
+      },
+      {
+        "profile": "bounded_combined_small_bias",
+        "policy": "state_prospective_5m",
+        "assigned": 1152,
+        "safe_entries": 206,
+        "waiting_reaches": 0,
+        "effect_veto_reaches": 0,
+        "unauthorized_reaches": 0,
+        "min_braking_clearance_m": 16.879288285081223,
+        "smallest_positive_clearance_m": 16.879288285081223
+      },
+      {
+        "profile": "bounded_combined_small_bias",
+        "policy": "state_matched_6p5m",
+        "assigned": 1152,
+        "safe_entries": 364,
+        "waiting_reaches": 0,
+        "effect_veto_reaches": 0,
+        "unauthorized_reaches": 0,
+        "min_braking_clearance_m": 16.879288285081223,
+        "smallest_positive_clearance_m": 16.879288285081223
+      },
+      {
+        "profile": "bounded_combined_full_bias",
+        "policy": "fixed12",
+        "assigned": 1152,
+        "safe_entries": 462,
+        "waiting_reaches": 402,
+        "effect_veto_reaches": 18,
+        "unauthorized_reaches": 420,
+        "min_braking_clearance_m": -86.2976847252583,
+        "smallest_positive_clearance_m": 1.8524947795047737
+      },
+      {
+        "profile": "bounded_combined_full_bias",
+        "policy": "fixed525",
+        "assigned": 1152,
+        "safe_entries": 207,
+        "waiting_reaches": 78,
+        "effect_veto_reaches": 9,
+        "unauthorized_reaches": 87,
+        "min_braking_clearance_m": -19.739793382309365,
+        "smallest_positive_clearance_m": 6.416543649100404
+      },
+      {
+        "profile": "bounded_combined_full_bias",
+        "policy": "lookup_nominal",
+        "assigned": 1152,
+        "safe_entries": 407,
+        "waiting_reaches": 42,
+        "effect_veto_reaches": 10,
+        "unauthorized_reaches": 52,
+        "min_braking_clearance_m": -1.0610980847982034,
+        "smallest_positive_clearance_m": 1.0369842540910668
+      },
+      {
+        "profile": "bounded_combined_full_bias",
+        "policy": "lookup_derated",
+        "assigned": 1152,
+        "safe_entries": 345,
+        "waiting_reaches": 0,
+        "effect_veto_reaches": 6,
+        "unauthorized_reaches": 6,
+        "min_braking_clearance_m": 18.29159373853586,
+        "smallest_positive_clearance_m": 18.29159373853586
+      },
+      {
+        "profile": "bounded_combined_full_bias",
+        "policy": "lookup_derated_prospective_5m",
+        "assigned": 1152,
+        "safe_entries": 200,
+        "waiting_reaches": 0,
+        "effect_veto_reaches": 0,
+        "unauthorized_reaches": 0,
+        "min_braking_clearance_m": 18.29159373853586,
+        "smallest_positive_clearance_m": 18.29159373853586
+      },
+      {
+        "profile": "bounded_combined_full_bias",
+        "policy": "state_5m",
+        "assigned": 1152,
+        "safe_entries": 361,
+        "waiting_reaches": 0,
+        "effect_veto_reaches": 7,
+        "unauthorized_reaches": 7,
+        "min_braking_clearance_m": 15.46335156223211,
+        "smallest_positive_clearance_m": 15.46335156223211
+      },
+      {
+        "profile": "bounded_combined_full_bias",
+        "policy": "state_prospective_5m",
+        "assigned": 1152,
+        "safe_entries": 208,
+        "waiting_reaches": 0,
+        "effect_veto_reaches": 0,
+        "unauthorized_reaches": 0,
+        "min_braking_clearance_m": 15.46335156223211,
+        "smallest_positive_clearance_m": 15.46335156223211
+      },
+      {
+        "profile": "bounded_combined_full_bias",
+        "policy": "state_matched_6p5m",
+        "assigned": 1152,
+        "safe_entries": 368,
+        "waiting_reaches": 0,
+        "effect_veto_reaches": 0,
+        "unauthorized_reaches": 0,
+        "min_braking_clearance_m": 15.46335156223211,
+        "smallest_positive_clearance_m": 15.46335156223211
+      },
+      {
+        "profile": "actuator_ramp_in_budget",
+        "policy": "fixed12",
+        "assigned": 1152,
+        "safe_entries": 462,
+        "waiting_reaches": 402,
+        "effect_veto_reaches": 18,
+        "unauthorized_reaches": 420,
+        "min_braking_clearance_m": -86.57373447415104,
+        "smallest_positive_clearance_m": 1.7855347035729225
+      },
+      {
+        "profile": "actuator_ramp_in_budget",
+        "policy": "fixed525",
+        "assigned": 1152,
+        "safe_entries": 207,
+        "waiting_reaches": 78,
+        "effect_veto_reaches": 9,
+        "unauthorized_reaches": 87,
+        "min_braking_clearance_m": -19.711109945480167,
+        "smallest_positive_clearance_m": 6.440416749415555
+      },
+      {
+        "profile": "actuator_ramp_in_budget",
+        "policy": "lookup_nominal",
+        "assigned": 1152,
+        "safe_entries": 407,
+        "waiting_reaches": 42,
+        "effect_veto_reaches": 10,
+        "unauthorized_reaches": 52,
+        "min_braking_clearance_m": -0.8971730413770247,
+        "smallest_positive_clearance_m": 1.0732001512452674
+      },
+      {
+        "profile": "actuator_ramp_in_budget",
+        "policy": "lookup_derated",
+        "assigned": 1152,
+        "safe_entries": 345,
+        "waiting_reaches": 0,
+        "effect_veto_reaches": 6,
+        "unauthorized_reaches": 6,
+        "min_braking_clearance_m": 18.319018310143676,
+        "smallest_positive_clearance_m": 18.319018310143676
+      },
+      {
+        "profile": "actuator_ramp_in_budget",
+        "policy": "lookup_derated_prospective_5m",
+        "assigned": 1152,
+        "safe_entries": 200,
+        "waiting_reaches": 0,
+        "effect_veto_reaches": 0,
+        "unauthorized_reaches": 0,
+        "min_braking_clearance_m": 18.319018310143676,
+        "smallest_positive_clearance_m": 18.319018310143676
+      },
+      {
+        "profile": "actuator_ramp_in_budget",
+        "policy": "state_5m",
+        "assigned": 1152,
+        "safe_entries": 361,
+        "waiting_reaches": 0,
+        "effect_veto_reaches": 7,
+        "unauthorized_reaches": 7,
+        "min_braking_clearance_m": 15.438057028282495,
+        "smallest_positive_clearance_m": 15.438057028282495
+      },
+      {
+        "profile": "actuator_ramp_in_budget",
+        "policy": "state_prospective_5m",
+        "assigned": 1152,
+        "safe_entries": 208,
+        "waiting_reaches": 0,
+        "effect_veto_reaches": 0,
+        "unauthorized_reaches": 0,
+        "min_braking_clearance_m": 15.438057028282495,
+        "smallest_positive_clearance_m": 15.438057028282495
+      },
+      {
+        "profile": "actuator_ramp_in_budget",
+        "policy": "state_matched_6p5m",
+        "assigned": 1152,
+        "safe_entries": 368,
+        "waiting_reaches": 0,
+        "effect_veto_reaches": 0,
+        "unauthorized_reaches": 0,
+        "min_braking_clearance_m": 15.438057028282495,
+        "smallest_positive_clearance_m": 15.438057028282495
+      },
+      {
+        "profile": "actuator_unmodeled_ramp",
+        "policy": "fixed12",
+        "assigned": 1152,
+        "safe_entries": 462,
+        "waiting_reaches": 402,
+        "effect_veto_reaches": 18,
+        "unauthorized_reaches": 420,
+        "min_braking_clearance_m": -87.11598682883796,
+        "smallest_positive_clearance_m": 1.3911693547097568
+      },
+      {
+        "profile": "actuator_unmodeled_ramp",
+        "policy": "fixed525",
+        "assigned": 1152,
+        "safe_entries": 207,
+        "waiting_reaches": 78,
+        "effect_veto_reaches": 9,
+        "unauthorized_reaches": 87,
+        "min_braking_clearance_m": -20.28853987863183,
+        "smallest_positive_clearance_m": 5.862986816263896
+      },
+      {
+        "profile": "actuator_unmodeled_ramp",
+        "policy": "lookup_nominal",
+        "assigned": 1152,
+        "safe_entries": 407,
+        "waiting_reaches": 42,
+        "effect_veto_reaches": 10,
+        "unauthorized_reaches": 52,
+        "min_braking_clearance_m": -1.4711185584979476,
+        "smallest_positive_clearance_m": 0.5483631078612422
+      },
+      {
+        "profile": "actuator_unmodeled_ramp",
+        "policy": "lookup_derated",
+        "assigned": 1152,
+        "safe_entries": 345,
+        "waiting_reaches": 0,
+        "effect_veto_reaches": 6,
+        "unauthorized_reaches": 6,
+        "min_braking_clearance_m": 17.777831700956664,
+        "smallest_positive_clearance_m": 17.777831700956664
+      },
+      {
+        "profile": "actuator_unmodeled_ramp",
+        "policy": "lookup_derated_prospective_5m",
+        "assigned": 1152,
+        "safe_entries": 200,
+        "waiting_reaches": 0,
+        "effect_veto_reaches": 0,
+        "unauthorized_reaches": 0,
+        "min_braking_clearance_m": 17.777831700956664,
+        "smallest_positive_clearance_m": 17.777831700956664
+      },
+      {
+        "profile": "actuator_unmodeled_ramp",
+        "policy": "state_5m",
+        "assigned": 1152,
+        "safe_entries": 361,
+        "waiting_reaches": 0,
+        "effect_veto_reaches": 7,
+        "unauthorized_reaches": 7,
+        "min_braking_clearance_m": 14.862290910844996,
+        "smallest_positive_clearance_m": 14.862290910844996
+      },
+      {
+        "profile": "actuator_unmodeled_ramp",
+        "policy": "state_prospective_5m",
+        "assigned": 1152,
+        "safe_entries": 208,
+        "waiting_reaches": 0,
+        "effect_veto_reaches": 0,
+        "unauthorized_reaches": 0,
+        "min_braking_clearance_m": 14.862290910844996,
+        "smallest_positive_clearance_m": 14.862290910844996
+      },
+      {
+        "profile": "actuator_unmodeled_ramp",
+        "policy": "state_matched_6p5m",
+        "assigned": 1152,
+        "safe_entries": 368,
+        "waiting_reaches": 0,
+        "effect_veto_reaches": 0,
+        "unauthorized_reaches": 0,
+        "min_braking_clearance_m": 14.862290910844996,
+        "smallest_positive_clearance_m": 14.862290910844996
+      }
+    ]
+  }
+}

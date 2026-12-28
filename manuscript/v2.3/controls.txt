@@ -1,0 +1,11 @@
+fixed t, min clearance m, entries 5.25 0.09999999999999432 216
+fixed t, min clearance m, entries 3.9 14.950000000000003 144
+fixed t, min clearance m, entries 3.85 15.5 144
+eps, trigger, admissions, fixed-age sym precheck, common worst-age with b=0 [sym,0,band], b=.05u [sym,0,band] 0 live 417 252 [0, 381, 417] [0, 126, 417]
+eps, trigger, admissions, fixed-age sym precheck, common worst-age with b=0 [sym,0,band], b=.05u [sym,0,band] 0 lookup 417 252 [0, 381, 417] [0, 126, 417]
+live-only lookup-only 0 0
+eps, trigger, admissions, fixed-age sym precheck, common worst-age with b=0 [sym,0,band], b=.05u [sym,0,band] 0.05 live 368 208 [0, 306, 368] [0, 121, 368]
+eps, trigger, admissions, fixed-age sym precheck, common worst-age with b=0 [sym,0,band], b=.05u [sym,0,band] 0.05 lookup 351 200 [0, 291, 351] [0, 117, 351]
+live-only lookup-only 17 0
+48 age corners, fresh 24
+PASS boundary probes

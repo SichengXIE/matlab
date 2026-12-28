@@ -1,0 +1,17 @@
+age_ms,rx_ms,src_ms,upper_ms,stage,result,count
+92,-2,-2,96,effect,once,480
+92,-2,-2,96,receipt,once,480
+92,-2,2,92,effect,once,480
+92,-2,2,92,receipt,once,480
+92,2,-2,100,effect,once,480
+92,2,-2,100,receipt,once,480
+92,2,2,96,effect,once,480
+92,2,2,96,receipt,once,480
+96,-2,-2,100,effect,once,480
+96,-2,-2,100,receipt,once,480
+96,-2,2,96,effect,once,480
+96,-2,2,96,receipt,once,480
+96,2,-2,104,effect,veto,480
+96,2,-2,104,receipt,inhibit,480
+96,2,2,100,effect,once,480
+96,2,2,100,receipt,once,480

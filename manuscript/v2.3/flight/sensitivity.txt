@@ -1,0 +1,18 @@
+envelope mean trip ms 9903.75 minimum clearance coarse/fine 22.43429286640509 22.43134559032179 min slack 0.297344610331745
+pitch20 mean trip ms 9903.75 minimum clearance coarse/fine 21.095098851393313 21.090241463523355 min slack 0.297344610331745
+envelope 0 first positive ms 6518 6286 6043 5345 4296
+envelope 0.1 first positive ms 3734 3563 3355 2705 1805
+compact mean trip ms 10969.166666666666 minimum clearance coarse/fine 18.23429286640493 18.23134559032163 min slack 0.29854130870386086
+compact_pitch20 mean trip ms 10969.166666666666 minimum clearance coarse/fine 16.595098851393143 16.590241463523185 min slack 0.10614884885584708
+compact 0 first positive ms 7168 7036 6936 6636 6195
+compact 0.1 first positive ms 4384 4313 4213 3905 3505
+serial mean trip ms 9790.833333333334 minimum clearance coarse/fine 22.554292866405095 22.551345590321795 min slack 0.29693305885228405
+serial_pitch20 mean trip ms 9790.833333333334 minimum clearance coarse/fine 21.149407876476648 21.145175556975722 min slack 0.29693305885228405
+serial 0 first positive ms 6419 6236 5943 5244 4146
+serial 0.1 first positive ms 3684 3463 3255 2605 1655
+serial_compact mean trip ms 10892.083333333334 minimum clearance coarse/fine 18.654292866404948 18.651345590321647 min slack 0.29897338634107395
+serial_compact_pitch20 mean trip ms 10892.083333333334 minimum clearance coarse/fine 16.859561499641565 16.854297487774268 min slack 0.12811806256594682
+serial_compact 0 first positive ms 7069 6986 6886 6543 6142
+serial_compact 0.1 first positive ms 4334 4234 4113 3813 3455
+envelope 10 m/s, 6 s gap (pp) 13.697455178689177
+compact 10 m/s, 6 s gap (pp) -0.6066004965768923

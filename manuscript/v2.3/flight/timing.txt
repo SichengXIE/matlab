@@ -1,0 +1,6 @@
+PASS on-grid, interior, previous-step and left-end contact checks
+dt, near, late for 0/0.1/0.5/1 ms 2 12 0 12 26 50 slack range ms 6.730260793119669e-10 1.99999999931606
+dt, near, late for 0/0.1/0.5/1 ms 1 12 0 24 54 98 slack range ms 2.8740032576024532e-09 0.9999999992796802
+availability ms, crossover ms, gap at 3250 ms in pp 270 3246 0.06702396146953116
+availability ms, crossover ms, gap at 3250 ms in pp 254 3262 -0.15097117521605252
+S12 reserve beyond the bound at zero age and A=3 (m) 0.014976000000000003

@@ -1,0 +1,390 @@
+{
+  "status": "EXECUTED_SIGNED_INTERFACE_AND_BRIDGE_CASES",
+  "guard_order": [
+    "DOMAIN_LABEL",
+    "HEADER",
+    "VERIFIER_KEY",
+    "VERIFIER_ID"
+  ],
+  "mutation_scope": "All 16 subsets; only matching_accept is mutated at gateway and endpoint. Real signature checks remain, with foreign keys/labels allowed only by the named mutations.",
+  "mutations": [
+    {
+      "removed_guards": [],
+      "copyable_predicate_control": false,
+      "accept_count": 1,
+      "local_session_starts": [
+        1,
+        0
+      ],
+      "outcomes": [
+        "STARTED",
+        "AUTHENTICATION_FAILED"
+      ]
+    },
+    {
+      "removed_guards": [
+        "DOMAIN_LABEL"
+      ],
+      "copyable_predicate_control": false,
+      "accept_count": 1,
+      "local_session_starts": [
+        1,
+        0
+      ],
+      "outcomes": [
+        "STARTED",
+        "AUTHENTICATION_FAILED"
+      ]
+    },
+    {
+      "removed_guards": [
+        "HEADER"
+      ],
+      "copyable_predicate_control": false,
+      "accept_count": 1,
+      "local_session_starts": [
+        1,
+        0
+      ],
+      "outcomes": [
+        "STARTED",
+        "AUTHENTICATION_FAILED"
+      ]
+    },
+    {
+      "removed_guards": [
+        "VERIFIER_KEY"
+      ],
+      "copyable_predicate_control": false,
+      "accept_count": 1,
+      "local_session_starts": [
+        1,
+        0
+      ],
+      "outcomes": [
+        "STARTED",
+        "AUTHENTICATION_FAILED"
+      ]
+    },
+    {
+      "removed_guards": [
+        "VERIFIER_ID"
+      ],
+      "copyable_predicate_control": false,
+      "accept_count": 1,
+      "local_session_starts": [
+        1,
+        0
+      ],
+      "outcomes": [
+        "STARTED",
+        "AUTHENTICATION_FAILED"
+      ]
+    },
+    {
+      "removed_guards": [
+        "DOMAIN_LABEL",
+        "HEADER"
+      ],
+      "copyable_predicate_control": false,
+      "accept_count": 1,
+      "local_session_starts": [
+        1,
+        0
+      ],
+      "outcomes": [
+        "STARTED",
+        "AUTHENTICATION_FAILED"
+      ]
+    },
+    {
+      "removed_guards": [
+        "DOMAIN_LABEL",
+        "VERIFIER_KEY"
+      ],
+      "copyable_predicate_control": false,
+      "accept_count": 1,
+      "local_session_starts": [
+        1,
+        0
+      ],
+      "outcomes": [
+        "STARTED",
+        "DOMAIN_OR_HANDOVER_MISMATCH"
+      ]
+    },
+    {
+      "removed_guards": [
+        "DOMAIN_LABEL",
+        "VERIFIER_ID"
+      ],
+      "copyable_predicate_control": false,
+      "accept_count": 1,
+      "local_session_starts": [
+        1,
+        0
+      ],
+      "outcomes": [
+        "STARTED",
+        "AUTHENTICATION_FAILED"
+      ]
+    },
+    {
+      "removed_guards": [
+        "HEADER",
+        "VERIFIER_KEY"
+      ],
+      "copyable_predicate_control": false,
+      "accept_count": 1,
+      "local_session_starts": [
+        1,
+        0
+      ],
+      "outcomes": [
+        "STARTED",
+        "AUTHENTICATION_FAILED"
+      ]
+    },
+    {
+      "removed_guards": [
+        "HEADER",
+        "VERIFIER_ID"
+      ],
+      "copyable_predicate_control": false,
+      "accept_count": 1,
+      "local_session_starts": [
+        1,
+        0
+      ],
+      "outcomes": [
+        "STARTED",
+        "AUTHENTICATION_FAILED"
+      ]
+    },
+    {
+      "removed_guards": [
+        "VERIFIER_KEY",
+        "VERIFIER_ID"
+      ],
+      "copyable_predicate_control": false,
+      "accept_count": 1,
+      "local_session_starts": [
+        1,
+        0
+      ],
+      "outcomes": [
+        "STARTED",
+        "AUTHENTICATION_FAILED"
+      ]
+    },
+    {
+      "removed_guards": [
+        "DOMAIN_LABEL",
+        "HEADER",
+        "VERIFIER_KEY"
+      ],
+      "copyable_predicate_control": false,
+      "accept_count": 1,
+      "local_session_starts": [
+        1,
+        0
+      ],
+      "outcomes": [
+        "STARTED",
+        "OWN_VERIFIER_PROVENANCE_REQUIRED"
+      ]
+    },
+    {
+      "removed_guards": [
+        "DOMAIN_LABEL",
+        "HEADER",
+        "VERIFIER_ID"
+      ],
+      "copyable_predicate_control": false,
+      "accept_count": 1,
+      "local_session_starts": [
+        1,
+        0
+      ],
+      "outcomes": [
+        "STARTED",
+        "AUTHENTICATION_FAILED"
+      ]
+    },
+    {
+      "removed_guards": [
+        "DOMAIN_LABEL",
+        "VERIFIER_KEY",
+        "VERIFIER_ID"
+      ],
+      "copyable_predicate_control": false,
+      "accept_count": 1,
+      "local_session_starts": [
+        1,
+        0
+      ],
+      "outcomes": [
+        "STARTED",
+        "DOMAIN_OR_HANDOVER_MISMATCH"
+      ]
+    },
+    {
+      "removed_guards": [
+        "HEADER",
+        "VERIFIER_KEY",
+        "VERIFIER_ID"
+      ],
+      "copyable_predicate_control": false,
+      "accept_count": 1,
+      "local_session_starts": [
+        1,
+        0
+      ],
+      "outcomes": [
+        "STARTED",
+        "AUTHENTICATION_FAILED"
+      ]
+    },
+    {
+      "removed_guards": [
+        "DOMAIN_LABEL",
+        "HEADER",
+        "VERIFIER_KEY",
+        "VERIFIER_ID"
+      ],
+      "copyable_predicate_control": false,
+      "accept_count": 1,
+      "local_session_starts": [
+        1,
+        1
+      ],
+      "outcomes": [
+        "STARTED",
+        "STARTED"
+      ]
+    }
+  ],
+  "copyable_control": {
+    "removed_guards": [],
+    "copyable_predicate_control": true,
+    "accept_count": 2,
+    "local_session_starts": [
+      1,
+      1
+    ],
+    "outcomes": [
+      "STARTED",
+      "STARTED"
+    ]
+  },
+  "bridge_scope": "Domain A session precedes a separate aircraft-local corridor permit; aircraft trip revokes the corridor epoch, not either provider session epoch. No second quantum token.",
+  "bridge": [
+    {
+      "case": "nominal",
+      "provider_session_starts": [
+        1,
+        1
+      ],
+      "provider_epochs": [
+        0,
+        0
+      ],
+      "corridor_entries": 1,
+      "aircraft_epoch": 0,
+      "aircraft_state": "HEALTHY",
+      "final_mode": "COMPLETE",
+      "stop_x_m": null,
+      "remaining_energy_j": 15333.333333333308,
+      "unauthorized_entry": false,
+      "remote_session_result": "STARTED",
+      "remote_session_start_ms": 16000,
+      "foreign_session_permit_at_aircraft": "AUTHENTICATION_FAILED",
+      "old_corridor_permit_after_restore": null,
+      "interface_events": [
+        {
+          "time_s": 0.3,
+          "event": "PERMIT_ISSUE",
+          "result": "ISSUED"
+        },
+        {
+          "time_s": 0.3,
+          "event": "PERMIT_INTERFACE",
+          "result": "RECEIVED"
+        },
+        {
+          "time_s": 20.000000000000114,
+          "event": "ACTUAL_START_INTERFACE",
+          "result": "STARTED"
+        }
+      ]
+    },
+    {
+      "case": "no_session",
+      "provider_session_starts": [
+        0,
+        1
+      ],
+      "provider_epochs": [
+        0,
+        0
+      ],
+      "corridor_entries": 0,
+      "aircraft_epoch": 1,
+      "aircraft_state": "INHIBITED",
+      "final_mode": "LANDED",
+      "stop_x_m": -38.10000000000089,
+      "remaining_energy_j": 9734.500000000062,
+      "unauthorized_entry": false,
+      "remote_session_result": "STARTED",
+      "remote_session_start_ms": 16000,
+      "foreign_session_permit_at_aircraft": "AUTHENTICATION_FAILED",
+      "old_corridor_permit_after_restore": null,
+      "interface_events": [
+        {
+          "time_s": 0.3,
+          "event": "PERMIT_ISSUE",
+          "result": "PROVIDER_A_SESSION_REQUIRED"
+        }
+      ]
+    },
+    {
+      "case": "late",
+      "provider_session_starts": [
+        1,
+        1
+      ],
+      "provider_epochs": [
+        0,
+        0
+      ],
+      "corridor_entries": 0,
+      "aircraft_epoch": 2,
+      "aircraft_state": "HEALTHY",
+      "final_mode": "LANDED",
+      "stop_x_m": -38.10000000000089,
+      "remaining_energy_j": 9734.50000000007,
+      "unauthorized_entry": false,
+      "remote_session_result": "STARTED",
+      "remote_session_start_ms": 16000,
+      "foreign_session_permit_at_aircraft": "AUTHENTICATION_FAILED",
+      "old_corridor_permit_after_restore": false,
+      "interface_events": [
+        {
+          "time_s": 0.3,
+          "event": "PERMIT_ISSUE",
+          "result": "ISSUED"
+        },
+        {
+          "time_s": 16.0,
+          "event": "PERMIT_INTERFACE",
+          "result": "SUPERVISOR_INHIBIT_OR_OLD_EPOCH"
+        },
+        {
+          "time_s": 16.0,
+          "event": "PERMIT_INTERFACE",
+          "result": "SUPERVISOR_INHIBIT_OR_OLD_EPOCH"
+        }
+      ]
+    }
+  ]
+}

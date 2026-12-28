@@ -1,0 +1,1124 @@
+{
+  "primary_input_sha256": "76a3576c1f40ea60dff969cfe23943fc8a5313f533dd1dfee6b6cf5f4039f70a",
+  "handoff": {
+    "rows": [
+      {
+        "scheme": "timed_copyable",
+        "policy": "fixed12",
+        "assigned": 200000,
+        "dual_starts": 66446,
+        "session_starts": 171520,
+        "safe_entries": 72748,
+        "unauthorized_reaches": 69239,
+        "issues": 171520,
+        "delivered": 159968
+      },
+      {
+        "scheme": "timed_copyable",
+        "policy": "fixed525",
+        "assigned": 200000,
+        "dual_starts": 66446,
+        "session_starts": 171520,
+        "safe_entries": 34409,
+        "unauthorized_reaches": 0,
+        "issues": 171520,
+        "delivered": 159968
+      },
+      {
+        "scheme": "timed_copyable",
+        "policy": "state",
+        "assigned": 200000,
+        "dual_starts": 66446,
+        "session_starts": 171520,
+        "safe_entries": 66466,
+        "unauthorized_reaches": 0,
+        "issues": 171520,
+        "delivered": 159968
+      },
+      {
+        "scheme": "timed_qmt",
+        "policy": "fixed12",
+        "assigned": 200000,
+        "dual_starts": 498,
+        "session_starts": 160908,
+        "safe_entries": 68243,
+        "unauthorized_reaches": 71664,
+        "issues": 160908,
+        "delivered": 150051
+      },
+      {
+        "scheme": "timed_qmt",
+        "policy": "fixed525",
+        "assigned": 200000,
+        "dual_starts": 498,
+        "session_starts": 160908,
+        "safe_entries": 32249,
+        "unauthorized_reaches": 0,
+        "issues": 160908,
+        "delivered": 150051
+      },
+      {
+        "scheme": "timed_qmt",
+        "policy": "state",
+        "assigned": 200000,
+        "dual_starts": 498,
+        "session_starts": 160908,
+        "safe_entries": 62308,
+        "unauthorized_reaches": 0,
+        "issues": 160908,
+        "delivered": 150051
+      }
+    ],
+    "per_replication": [
+      {
+        "replication": 0,
+        "timed_copyable_fixed12": {
+          "safe_entries": 3596,
+          "unauthorized_reaches": 3507,
+          "issues": 8544,
+          "delivered": 7997
+        },
+        "timed_copyable_fixed525": {
+          "safe_entries": 1684,
+          "unauthorized_reaches": 0,
+          "issues": 8544,
+          "delivered": 7997
+        },
+        "timed_copyable_state": {
+          "safe_entries": 3265,
+          "unauthorized_reaches": 0,
+          "issues": 8544,
+          "delivered": 7997
+        },
+        "timed_qmt_fixed12": {
+          "safe_entries": 3396,
+          "unauthorized_reaches": 3598,
+          "issues": 8018,
+          "delivered": 7506
+        },
+        "timed_qmt_fixed525": {
+          "safe_entries": 1582,
+          "unauthorized_reaches": 0,
+          "issues": 8018,
+          "delivered": 7506
+        },
+        "timed_qmt_state": {
+          "safe_entries": 3073,
+          "unauthorized_reaches": 0,
+          "issues": 8018,
+          "delivered": 7506
+        }
+      },
+      {
+        "replication": 1,
+        "timed_copyable_fixed12": {
+          "safe_entries": 3682,
+          "unauthorized_reaches": 3433,
+          "issues": 8603,
+          "delivered": 8055
+        },
+        "timed_copyable_fixed525": {
+          "safe_entries": 1745,
+          "unauthorized_reaches": 0,
+          "issues": 8603,
+          "delivered": 8055
+        },
+        "timed_copyable_state": {
+          "safe_entries": 3355,
+          "unauthorized_reaches": 0,
+          "issues": 8603,
+          "delivered": 8055
+        },
+        "timed_qmt_fixed12": {
+          "safe_entries": 3441,
+          "unauthorized_reaches": 3549,
+          "issues": 8034,
+          "delivered": 7517
+        },
+        "timed_qmt_fixed525": {
+          "safe_entries": 1629,
+          "unauthorized_reaches": 0,
+          "issues": 8034,
+          "delivered": 7517
+        },
+        "timed_qmt_state": {
+          "safe_entries": 3117,
+          "unauthorized_reaches": 0,
+          "issues": 8034,
+          "delivered": 7517
+        }
+      },
+      {
+        "replication": 2,
+        "timed_copyable_fixed12": {
+          "safe_entries": 3659,
+          "unauthorized_reaches": 3414,
+          "issues": 8579,
+          "delivered": 7998
+        },
+        "timed_copyable_fixed525": {
+          "safe_entries": 1678,
+          "unauthorized_reaches": 0,
+          "issues": 8579,
+          "delivered": 7998
+        },
+        "timed_copyable_state": {
+          "safe_entries": 3244,
+          "unauthorized_reaches": 0,
+          "issues": 8579,
+          "delivered": 7998
+        },
+        "timed_qmt_fixed12": {
+          "safe_entries": 3435,
+          "unauthorized_reaches": 3551,
+          "issues": 8062,
+          "delivered": 7518
+        },
+        "timed_qmt_fixed525": {
+          "safe_entries": 1578,
+          "unauthorized_reaches": 0,
+          "issues": 8062,
+          "delivered": 7518
+        },
+        "timed_qmt_state": {
+          "safe_entries": 3060,
+          "unauthorized_reaches": 0,
+          "issues": 8062,
+          "delivered": 7518
+        }
+      },
+      {
+        "replication": 3,
+        "timed_copyable_fixed12": {
+          "safe_entries": 3601,
+          "unauthorized_reaches": 3457,
+          "issues": 8601,
+          "delivered": 8017
+        },
+        "timed_copyable_fixed525": {
+          "safe_entries": 1731,
+          "unauthorized_reaches": 0,
+          "issues": 8601,
+          "delivered": 8017
+        },
+        "timed_copyable_state": {
+          "safe_entries": 3319,
+          "unauthorized_reaches": 0,
+          "issues": 8601,
+          "delivered": 8017
+        },
+        "timed_qmt_fixed12": {
+          "safe_entries": 3383,
+          "unauthorized_reaches": 3575,
+          "issues": 8072,
+          "delivered": 7529
+        },
+        "timed_qmt_fixed525": {
+          "safe_entries": 1626,
+          "unauthorized_reaches": 0,
+          "issues": 8072,
+          "delivered": 7529
+        },
+        "timed_qmt_state": {
+          "safe_entries": 3118,
+          "unauthorized_reaches": 0,
+          "issues": 8072,
+          "delivered": 7529
+        }
+      },
+      {
+        "replication": 4,
+        "timed_copyable_fixed12": {
+          "safe_entries": 3647,
+          "unauthorized_reaches": 3465,
+          "issues": 8567,
+          "delivered": 7980
+        },
+        "timed_copyable_fixed525": {
+          "safe_entries": 1809,
+          "unauthorized_reaches": 0,
+          "issues": 8567,
+          "delivered": 7980
+        },
+        "timed_copyable_state": {
+          "safe_entries": 3320,
+          "unauthorized_reaches": 0,
+          "issues": 8567,
+          "delivered": 7980
+        },
+        "timed_qmt_fixed12": {
+          "safe_entries": 3413,
+          "unauthorized_reaches": 3596,
+          "issues": 8041,
+          "delivered": 7489
+        },
+        "timed_qmt_fixed525": {
+          "safe_entries": 1687,
+          "unauthorized_reaches": 0,
+          "issues": 8041,
+          "delivered": 7489
+        },
+        "timed_qmt_state": {
+          "safe_entries": 3108,
+          "unauthorized_reaches": 0,
+          "issues": 8041,
+          "delivered": 7489
+        }
+      },
+      {
+        "replication": 5,
+        "timed_copyable_fixed12": {
+          "safe_entries": 3645,
+          "unauthorized_reaches": 3413,
+          "issues": 8583,
+          "delivered": 8025
+        },
+        "timed_copyable_fixed525": {
+          "safe_entries": 1697,
+          "unauthorized_reaches": 0,
+          "issues": 8583,
+          "delivered": 8025
+        },
+        "timed_copyable_state": {
+          "safe_entries": 3310,
+          "unauthorized_reaches": 0,
+          "issues": 8583,
+          "delivered": 8025
+        },
+        "timed_qmt_fixed12": {
+          "safe_entries": 3423,
+          "unauthorized_reaches": 3531,
+          "issues": 8051,
+          "delivered": 7523
+        },
+        "timed_qmt_fixed525": {
+          "safe_entries": 1594,
+          "unauthorized_reaches": 0,
+          "issues": 8051,
+          "delivered": 7523
+        },
+        "timed_qmt_state": {
+          "safe_entries": 3098,
+          "unauthorized_reaches": 0,
+          "issues": 8051,
+          "delivered": 7523
+        }
+      },
+      {
+        "replication": 6,
+        "timed_copyable_fixed12": {
+          "safe_entries": 3648,
+          "unauthorized_reaches": 3503,
+          "issues": 8601,
+          "delivered": 7988
+        },
+        "timed_copyable_fixed525": {
+          "safe_entries": 1748,
+          "unauthorized_reaches": 0,
+          "issues": 8601,
+          "delivered": 7988
+        },
+        "timed_copyable_state": {
+          "safe_entries": 3342,
+          "unauthorized_reaches": 0,
+          "issues": 8601,
+          "delivered": 7988
+        },
+        "timed_qmt_fixed12": {
+          "safe_entries": 3427,
+          "unauthorized_reaches": 3616,
+          "issues": 8092,
+          "delivered": 7515
+        },
+        "timed_qmt_fixed525": {
+          "safe_entries": 1646,
+          "unauthorized_reaches": 0,
+          "issues": 8092,
+          "delivered": 7515
+        },
+        "timed_qmt_state": {
+          "safe_entries": 3149,
+          "unauthorized_reaches": 0,
+          "issues": 8092,
+          "delivered": 7515
+        }
+      },
+      {
+        "replication": 7,
+        "timed_copyable_fixed12": {
+          "safe_entries": 3663,
+          "unauthorized_reaches": 3476,
+          "issues": 8566,
+          "delivered": 7982
+        },
+        "timed_copyable_fixed525": {
+          "safe_entries": 1695,
+          "unauthorized_reaches": 0,
+          "issues": 8566,
+          "delivered": 7982
+        },
+        "timed_copyable_state": {
+          "safe_entries": 3260,
+          "unauthorized_reaches": 0,
+          "issues": 8566,
+          "delivered": 7982
+        },
+        "timed_qmt_fixed12": {
+          "safe_entries": 3426,
+          "unauthorized_reaches": 3607,
+          "issues": 8027,
+          "delivered": 7480
+        },
+        "timed_qmt_fixed525": {
+          "safe_entries": 1574,
+          "unauthorized_reaches": 0,
+          "issues": 8027,
+          "delivered": 7480
+        },
+        "timed_qmt_state": {
+          "safe_entries": 3045,
+          "unauthorized_reaches": 0,
+          "issues": 8027,
+          "delivered": 7480
+        }
+      },
+      {
+        "replication": 8,
+        "timed_copyable_fixed12": {
+          "safe_entries": 3651,
+          "unauthorized_reaches": 3485,
+          "issues": 8588,
+          "delivered": 8009
+        },
+        "timed_copyable_fixed525": {
+          "safe_entries": 1769,
+          "unauthorized_reaches": 0,
+          "issues": 8588,
+          "delivered": 8009
+        },
+        "timed_copyable_state": {
+          "safe_entries": 3398,
+          "unauthorized_reaches": 0,
+          "issues": 8588,
+          "delivered": 8009
+        },
+        "timed_qmt_fixed12": {
+          "safe_entries": 3427,
+          "unauthorized_reaches": 3616,
+          "issues": 8052,
+          "delivered": 7503
+        },
+        "timed_qmt_fixed525": {
+          "safe_entries": 1662,
+          "unauthorized_reaches": 0,
+          "issues": 8052,
+          "delivered": 7503
+        },
+        "timed_qmt_state": {
+          "safe_entries": 3188,
+          "unauthorized_reaches": 0,
+          "issues": 8052,
+          "delivered": 7503
+        }
+      },
+      {
+        "replication": 9,
+        "timed_copyable_fixed12": {
+          "safe_entries": 3607,
+          "unauthorized_reaches": 3446,
+          "issues": 8551,
+          "delivered": 7967
+        },
+        "timed_copyable_fixed525": {
+          "safe_entries": 1649,
+          "unauthorized_reaches": 0,
+          "issues": 8551,
+          "delivered": 7967
+        },
+        "timed_copyable_state": {
+          "safe_entries": 3260,
+          "unauthorized_reaches": 0,
+          "issues": 8551,
+          "delivered": 7967
+        },
+        "timed_qmt_fixed12": {
+          "safe_entries": 3388,
+          "unauthorized_reaches": 3565,
+          "issues": 8010,
+          "delivered": 7467
+        },
+        "timed_qmt_fixed525": {
+          "safe_entries": 1548,
+          "unauthorized_reaches": 0,
+          "issues": 8010,
+          "delivered": 7467
+        },
+        "timed_qmt_state": {
+          "safe_entries": 3059,
+          "unauthorized_reaches": 0,
+          "issues": 8010,
+          "delivered": 7467
+        }
+      },
+      {
+        "replication": 10,
+        "timed_copyable_fixed12": {
+          "safe_entries": 3586,
+          "unauthorized_reaches": 3460,
+          "issues": 8604,
+          "delivered": 8015
+        },
+        "timed_copyable_fixed525": {
+          "safe_entries": 1697,
+          "unauthorized_reaches": 0,
+          "issues": 8604,
+          "delivered": 8015
+        },
+        "timed_copyable_state": {
+          "safe_entries": 3334,
+          "unauthorized_reaches": 0,
+          "issues": 8604,
+          "delivered": 8015
+        },
+        "timed_qmt_fixed12": {
+          "safe_entries": 3383,
+          "unauthorized_reaches": 3581,
+          "issues": 8123,
+          "delivered": 7567
+        },
+        "timed_qmt_fixed525": {
+          "safe_entries": 1600,
+          "unauthorized_reaches": 0,
+          "issues": 8123,
+          "delivered": 7567
+        },
+        "timed_qmt_state": {
+          "safe_entries": 3141,
+          "unauthorized_reaches": 0,
+          "issues": 8123,
+          "delivered": 7567
+        }
+      },
+      {
+        "replication": 11,
+        "timed_copyable_fixed12": {
+          "safe_entries": 3578,
+          "unauthorized_reaches": 3453,
+          "issues": 8563,
+          "delivered": 7996
+        },
+        "timed_copyable_fixed525": {
+          "safe_entries": 1675,
+          "unauthorized_reaches": 0,
+          "issues": 8563,
+          "delivered": 7996
+        },
+        "timed_copyable_state": {
+          "safe_entries": 3320,
+          "unauthorized_reaches": 0,
+          "issues": 8563,
+          "delivered": 7996
+        },
+        "timed_qmt_fixed12": {
+          "safe_entries": 3361,
+          "unauthorized_reaches": 3565,
+          "issues": 7999,
+          "delivered": 7459
+        },
+        "timed_qmt_fixed525": {
+          "safe_entries": 1583,
+          "unauthorized_reaches": 0,
+          "issues": 7999,
+          "delivered": 7459
+        },
+        "timed_qmt_state": {
+          "safe_entries": 3116,
+          "unauthorized_reaches": 0,
+          "issues": 7999,
+          "delivered": 7459
+        }
+      },
+      {
+        "replication": 12,
+        "timed_copyable_fixed12": {
+          "safe_entries": 3628,
+          "unauthorized_reaches": 3530,
+          "issues": 8622,
+          "delivered": 8022
+        },
+        "timed_copyable_fixed525": {
+          "safe_entries": 1702,
+          "unauthorized_reaches": 0,
+          "issues": 8622,
+          "delivered": 8022
+        },
+        "timed_copyable_state": {
+          "safe_entries": 3289,
+          "unauthorized_reaches": 0,
+          "issues": 8622,
+          "delivered": 8022
+        },
+        "timed_qmt_fixed12": {
+          "safe_entries": 3395,
+          "unauthorized_reaches": 3664,
+          "issues": 8119,
+          "delivered": 7543
+        },
+        "timed_qmt_fixed525": {
+          "safe_entries": 1591,
+          "unauthorized_reaches": 0,
+          "issues": 8119,
+          "delivered": 7543
+        },
+        "timed_qmt_state": {
+          "safe_entries": 3080,
+          "unauthorized_reaches": 0,
+          "issues": 8119,
+          "delivered": 7543
+        }
+      },
+      {
+        "replication": 13,
+        "timed_copyable_fixed12": {
+          "safe_entries": 3640,
+          "unauthorized_reaches": 3481,
+          "issues": 8568,
+          "delivered": 7986
+        },
+        "timed_copyable_fixed525": {
+          "safe_entries": 1713,
+          "unauthorized_reaches": 0,
+          "issues": 8568,
+          "delivered": 7986
+        },
+        "timed_copyable_state": {
+          "safe_entries": 3332,
+          "unauthorized_reaches": 0,
+          "issues": 8568,
+          "delivered": 7986
+        },
+        "timed_qmt_fixed12": {
+          "safe_entries": 3424,
+          "unauthorized_reaches": 3606,
+          "issues": 8047,
+          "delivered": 7501
+        },
+        "timed_qmt_fixed525": {
+          "safe_entries": 1609,
+          "unauthorized_reaches": 0,
+          "issues": 8047,
+          "delivered": 7501
+        },
+        "timed_qmt_state": {
+          "safe_entries": 3123,
+          "unauthorized_reaches": 0,
+          "issues": 8047,
+          "delivered": 7501
+        }
+      },
+      {
+        "replication": 14,
+        "timed_copyable_fixed12": {
+          "safe_entries": 3597,
+          "unauthorized_reaches": 3456,
+          "issues": 8570,
+          "delivered": 8009
+        },
+        "timed_copyable_fixed525": {
+          "safe_entries": 1725,
+          "unauthorized_reaches": 0,
+          "issues": 8570,
+          "delivered": 8009
+        },
+        "timed_copyable_state": {
+          "safe_entries": 3299,
+          "unauthorized_reaches": 0,
+          "issues": 8570,
+          "delivered": 8009
+        },
+        "timed_qmt_fixed12": {
+          "safe_entries": 3380,
+          "unauthorized_reaches": 3565,
+          "issues": 8039,
+          "delivered": 7512
+        },
+        "timed_qmt_fixed525": {
+          "safe_entries": 1616,
+          "unauthorized_reaches": 0,
+          "issues": 8039,
+          "delivered": 7512
+        },
+        "timed_qmt_state": {
+          "safe_entries": 3098,
+          "unauthorized_reaches": 0,
+          "issues": 8039,
+          "delivered": 7512
+        }
+      },
+      {
+        "replication": 15,
+        "timed_copyable_fixed12": {
+          "safe_entries": 3773,
+          "unauthorized_reaches": 3439,
+          "issues": 8592,
+          "delivered": 8027
+        },
+        "timed_copyable_fixed525": {
+          "safe_entries": 1793,
+          "unauthorized_reaches": 0,
+          "issues": 8592,
+          "delivered": 8027
+        },
+        "timed_copyable_state": {
+          "safe_entries": 3452,
+          "unauthorized_reaches": 0,
+          "issues": 8592,
+          "delivered": 8027
+        },
+        "timed_qmt_fixed12": {
+          "safe_entries": 3531,
+          "unauthorized_reaches": 3566,
+          "issues": 8046,
+          "delivered": 7519
+        },
+        "timed_qmt_fixed525": {
+          "safe_entries": 1673,
+          "unauthorized_reaches": 0,
+          "issues": 8046,
+          "delivered": 7519
+        },
+        "timed_qmt_state": {
+          "safe_entries": 3224,
+          "unauthorized_reaches": 0,
+          "issues": 8046,
+          "delivered": 7519
+        }
+      },
+      {
+        "replication": 16,
+        "timed_copyable_fixed12": {
+          "safe_entries": 3625,
+          "unauthorized_reaches": 3414,
+          "issues": 8561,
+          "delivered": 7999
+        },
+        "timed_copyable_fixed525": {
+          "safe_entries": 1735,
+          "unauthorized_reaches": 0,
+          "issues": 8561,
+          "delivered": 7999
+        },
+        "timed_copyable_state": {
+          "safe_entries": 3361,
+          "unauthorized_reaches": 0,
+          "issues": 8561,
+          "delivered": 7999
+        },
+        "timed_qmt_fixed12": {
+          "safe_entries": 3377,
+          "unauthorized_reaches": 3545,
+          "issues": 8014,
+          "delivered": 7492
+        },
+        "timed_qmt_fixed525": {
+          "safe_entries": 1601,
+          "unauthorized_reaches": 0,
+          "issues": 8014,
+          "delivered": 7492
+        },
+        "timed_qmt_state": {
+          "safe_entries": 3131,
+          "unauthorized_reaches": 0,
+          "issues": 8014,
+          "delivered": 7492
+        }
+      },
+      {
+        "replication": 17,
+        "timed_copyable_fixed12": {
+          "safe_entries": 3659,
+          "unauthorized_reaches": 3442,
+          "issues": 8584,
+          "delivered": 7992
+        },
+        "timed_copyable_fixed525": {
+          "safe_entries": 1781,
+          "unauthorized_reaches": 0,
+          "issues": 8584,
+          "delivered": 7992
+        },
+        "timed_copyable_state": {
+          "safe_entries": 3358,
+          "unauthorized_reaches": 0,
+          "issues": 8584,
+          "delivered": 7992
+        },
+        "timed_qmt_fixed12": {
+          "safe_entries": 3427,
+          "unauthorized_reaches": 3565,
+          "issues": 8043,
+          "delivered": 7488
+        },
+        "timed_qmt_fixed525": {
+          "safe_entries": 1670,
+          "unauthorized_reaches": 0,
+          "issues": 8043,
+          "delivered": 7488
+        },
+        "timed_qmt_state": {
+          "safe_entries": 3149,
+          "unauthorized_reaches": 0,
+          "issues": 8043,
+          "delivered": 7488
+        }
+      },
+      {
+        "replication": 18,
+        "timed_copyable_fixed12": {
+          "safe_entries": 3606,
+          "unauthorized_reaches": 3493,
+          "issues": 8538,
+          "delivered": 7946
+        },
+        "timed_copyable_fixed525": {
+          "safe_entries": 1738,
+          "unauthorized_reaches": 0,
+          "issues": 8538,
+          "delivered": 7946
+        },
+        "timed_copyable_state": {
+          "safe_entries": 3318,
+          "unauthorized_reaches": 0,
+          "issues": 8538,
+          "delivered": 7946
+        },
+        "timed_qmt_fixed12": {
+          "safe_entries": 3382,
+          "unauthorized_reaches": 3618,
+          "issues": 8005,
+          "delivered": 7453
+        },
+        "timed_qmt_fixed525": {
+          "safe_entries": 1635,
+          "unauthorized_reaches": 0,
+          "issues": 8005,
+          "delivered": 7453
+        },
+        "timed_qmt_state": {
+          "safe_entries": 3095,
+          "unauthorized_reaches": 0,
+          "issues": 8005,
+          "delivered": 7453
+        }
+      },
+      {
+        "replication": 19,
+        "timed_copyable_fixed12": {
+          "safe_entries": 3657,
+          "unauthorized_reaches": 3472,
+          "issues": 8535,
+          "delivered": 7958
+        },
+        "timed_copyable_fixed525": {
+          "safe_entries": 1645,
+          "unauthorized_reaches": 0,
+          "issues": 8535,
+          "delivered": 7958
+        },
+        "timed_copyable_state": {
+          "safe_entries": 3330,
+          "unauthorized_reaches": 0,
+          "issues": 8535,
+          "delivered": 7958
+        },
+        "timed_qmt_fixed12": {
+          "safe_entries": 3424,
+          "unauthorized_reaches": 3585,
+          "issues": 8014,
+          "delivered": 7470
+        },
+        "timed_qmt_fixed525": {
+          "safe_entries": 1545,
+          "unauthorized_reaches": 0,
+          "issues": 8014,
+          "delivered": 7470
+        },
+        "timed_qmt_state": {
+          "safe_entries": 3136,
+          "unauthorized_reaches": 0,
+          "issues": 8014,
+          "delivered": 7470
+        }
+      }
+    ],
+    "seeds": {
+      "domain_streams": [
+        1729,
+        "rep",
+        154
+      ],
+      "retention": [
+        1729,
+        "rep",
+        7
+      ],
+      "mission_cell_and_delay": [
+        1729,
+        "rep",
+        204
+      ]
+    },
+    "downstream_loss_probability": 0.06666666666666667,
+    "issue_floor_ms": 300
+  },
+  "radio_reweight": {
+    "source_doi": "10.1109/ACCESS.2023.3235067",
+    "table": 2,
+    "time_origin": "An additional nonnegative downlink lag on the 14 finite permit times. Lost/rejected mass stays fixed.",
+    "weight_rule": "95% at worst at the measured quantile; remaining 5% may arrive arbitrarily late. Compare with the zero-additional-lag limit.",
+    "rows": [
+      {
+        "network": "remote_5g",
+        "downlink_p95_ms": 152.88,
+        "policy": "fixed12",
+        "grid_cases": 1152,
+        "admissions_at_zero_jitter": 492,
+        "admissions_at_p95": 432,
+        "admissions_lower_pct": 35.625,
+        "admissions_upper_pct": 42.708333333333336,
+        "reaches_lower_pct": 31.510416666666668,
+        "reaches_upper_pct": 34.869791666666664
+      },
+      {
+        "network": "remote_5g",
+        "downlink_p95_ms": 152.88,
+        "policy": "fixed525",
+        "grid_cases": 1152,
+        "admissions_at_zero_jitter": 216,
+        "admissions_at_p95": 216,
+        "admissions_lower_pct": 17.8125,
+        "admissions_upper_pct": 18.75,
+        "reaches_lower_pct": 0.0,
+        "reaches_upper_pct": 0.0
+      },
+      {
+        "network": "remote_5g",
+        "downlink_p95_ms": 152.88,
+        "policy": "state",
+        "grid_cases": 1152,
+        "admissions_at_zero_jitter": 417,
+        "admissions_at_p95": 411,
+        "admissions_lower_pct": 33.893229166666664,
+        "admissions_upper_pct": 36.197916666666664,
+        "reaches_lower_pct": 0.0,
+        "reaches_upper_pct": 0.0
+      },
+      {
+        "network": "public_lte",
+        "downlink_p95_ms": 135.88,
+        "policy": "fixed12",
+        "grid_cases": 1152,
+        "admissions_at_zero_jitter": 492,
+        "admissions_at_p95": 432,
+        "admissions_lower_pct": 35.625,
+        "admissions_upper_pct": 42.708333333333336,
+        "reaches_lower_pct": 31.510416666666668,
+        "reaches_upper_pct": 34.869791666666664
+      },
+      {
+        "network": "public_lte",
+        "downlink_p95_ms": 135.88,
+        "policy": "fixed525",
+        "grid_cases": 1152,
+        "admissions_at_zero_jitter": 216,
+        "admissions_at_p95": 216,
+        "admissions_lower_pct": 17.8125,
+        "admissions_upper_pct": 18.75,
+        "reaches_lower_pct": 0.0,
+        "reaches_upper_pct": 0.0
+      },
+      {
+        "network": "public_lte",
+        "downlink_p95_ms": 135.88,
+        "policy": "state",
+        "grid_cases": 1152,
+        "admissions_at_zero_jitter": 417,
+        "admissions_at_p95": 414,
+        "admissions_lower_pct": 34.14062499999999,
+        "admissions_upper_pct": 36.197916666666664,
+        "reaches_lower_pct": 0.0,
+        "reaches_upper_pct": 0.0
+      }
+    ]
+  },
+  "kinematic_stress": [
+    {
+      "profile": "nominal",
+      "policy": "fixed12",
+      "assigned": 1152,
+      "safe_entries": 492,
+      "unauthorized_reaches": 363,
+      "effect_veto_reaches": 0,
+      "min_braking_clearance_m": -74.15
+    },
+    {
+      "profile": "nominal",
+      "policy": "fixed525",
+      "assigned": 1152,
+      "safe_entries": 216,
+      "unauthorized_reaches": 0,
+      "effect_veto_reaches": 0,
+      "min_braking_clearance_m": 0.09999999999999432
+    },
+    {
+      "profile": "nominal",
+      "policy": "state",
+      "assigned": 1152,
+      "safe_entries": 417,
+      "unauthorized_reaches": 0,
+      "effect_veto_reaches": 0,
+      "min_braking_clearance_m": 17.06666666666666
+    },
+    {
+      "profile": "brake_minus15_nominal_bound",
+      "policy": "fixed12",
+      "assigned": 1152,
+      "safe_entries": 492,
+      "unauthorized_reaches": 390,
+      "effect_veto_reaches": 0,
+      "min_braking_clearance_m": -84.8264705882353
+    },
+    {
+      "profile": "brake_minus15_nominal_bound",
+      "policy": "fixed525",
+      "assigned": 1152,
+      "safe_entries": 216,
+      "unauthorized_reaches": 39,
+      "effect_veto_reaches": 0,
+      "min_braking_clearance_m": -10.576470588235296
+    },
+    {
+      "profile": "brake_minus15_nominal_bound",
+      "policy": "state",
+      "assigned": 1152,
+      "safe_entries": 417,
+      "unauthorized_reaches": 0,
+      "effect_veto_reaches": 0,
+      "min_braking_clearance_m": 6.473529411764716
+    },
+    {
+      "profile": "brake_plus15_nominal_bound",
+      "policy": "fixed12",
+      "assigned": 1152,
+      "safe_entries": 492,
+      "unauthorized_reaches": 363,
+      "effect_veto_reaches": 0,
+      "min_braking_clearance_m": -66.25869565217391
+    },
+    {
+      "profile": "brake_plus15_nominal_bound",
+      "policy": "fixed525",
+      "assigned": 1152,
+      "safe_entries": 216,
+      "unauthorized_reaches": 0,
+      "effect_veto_reaches": 0,
+      "min_braking_clearance_m": 7.99130434782608
+    },
+    {
+      "profile": "brake_plus15_nominal_bound",
+      "policy": "state",
+      "assigned": 1152,
+      "safe_entries": 417,
+      "unauthorized_reaches": 0,
+      "effect_veto_reaches": 0,
+      "min_braking_clearance_m": 17.88260869565218
+    },
+    {
+      "profile": "bounded_combined_small_bias",
+      "policy": "fixed12",
+      "assigned": 1152,
+      "safe_entries": 480,
+      "unauthorized_reaches": 402,
+      "effect_veto_reaches": 0,
+      "min_braking_clearance_m": -86.2976847252583
+    },
+    {
+      "profile": "bounded_combined_small_bias",
+      "policy": "fixed525",
+      "assigned": 1152,
+      "safe_entries": 216,
+      "unauthorized_reaches": 78,
+      "effect_veto_reaches": 0,
+      "min_braking_clearance_m": -19.739793382309365
+    },
+    {
+      "profile": "bounded_combined_small_bias",
+      "policy": "state",
+      "assigned": 1152,
+      "safe_entries": 364,
+      "unauthorized_reaches": 0,
+      "effect_veto_reaches": 0,
+      "min_braking_clearance_m": 16.879288285081223
+    },
+    {
+      "profile": "bounded_combined_full_bias",
+      "policy": "fixed12",
+      "assigned": 1152,
+      "safe_entries": 462,
+      "unauthorized_reaches": 420,
+      "effect_veto_reaches": 18,
+      "min_braking_clearance_m": -86.2976847252583
+    },
+    {
+      "profile": "bounded_combined_full_bias",
+      "policy": "fixed525",
+      "assigned": 1152,
+      "safe_entries": 207,
+      "unauthorized_reaches": 87,
+      "effect_veto_reaches": 9,
+      "min_braking_clearance_m": -19.739793382309365
+    },
+    {
+      "profile": "bounded_combined_full_bias",
+      "policy": "state",
+      "assigned": 1152,
+      "safe_entries": 361,
+      "unauthorized_reaches": 7,
+      "effect_veto_reaches": 7,
+      "min_braking_clearance_m": 15.46335156223211
+    }
+  ],
+  "signed_effect_veto": {
+    "pair": "effect_guard_bias",
+    "stratum": "sensitivity_fixture",
+    "assignment": "early_delivery",
+    "policy": "state_based",
+    "closing_speed_m_s": 11.0,
+    "braking_m_s2": 1.0,
+    "nav_true_age_ms": 96,
+    "nav_age_upper_ms": 100,
+    "nav_position_bias_m": -2.0,
+    "nav_receiver_error_ms": 0,
+    "nav_source_error_ms": 0,
+    "provider_decision": "ACCEPT",
+    "delivery_s": 0.4,
+    "signed_issue_result": "ISSUED",
+    "signed_delivery_result": "RECEIVED",
+    "permit_queued_s": 0.4,
+    "corridor_entry_s": null,
+    "timely_entry": false,
+    "unauthorized_boundary_reach": true,
+    "min_boundary_clearance_m": -20.35,
+    "terminal_mode": "COMPLETE",
+    "energy_remaining_j": 17448.181818,
+    "stop_position_m": null,
+    "trip_reason": null,
+    "trip_s": null,
+    "epoch_commit_s": null,
+    "brake_start_s": null,
+    "sim_trigger_to_commit_ms": null,
+    "sim_commit_to_brake_ms": null,
+    "wall_supervisor_commit_ms": null,
+    "end_epoch": 0
+  }
+}
