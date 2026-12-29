@@ -10,6 +10,21 @@ How long can an aircraft wait for two providers to agree before it must brake? T
 
 飞机在必须制动前，还能等两家服务商协调多久？本研究将地面量子授权与经典飞控连接起来，分别评估服务域重复启动和飞机实际进入走廊两类事件。
 
+## v2.3 submission / v2.3 投稿修订版
+
+[Paper and supplement / 论文与补充材料](submissions/v2.3/manuscript/v2.3/Draf-v2.3.pdf) · [LaTeX](submissions/v2.3/manuscript/v2.3/Draf-v2.3.tex) · [Reproduction guide / 复现指南](submissions/v2.3/README.md)
+
+Run the v2.3 checks from the submission directory with Python 3.12 in a virtual environment. The Zenodo badge above identifies the earlier preprint. The results and quick start below refer to that earlier workflow.
+
+请在 Python 3.12 虚拟环境中进入投稿目录复现 v2.3。上方 Zenodo 徽章对应早期预印本，下方保留此前版本的结果和运行方法。
+
+```sh
+cd submissions/v2.3
+shasum -a 256 -c manuscript/v2.3/REPLAY.sha256
+python -m pip install -r quantum_avionics/reproduce/requirements.txt
+python -B manuscript/v2.3/reproduce.py
+```
+
 ## Results and scope / 结果与适用范围
 
 | Scenario / 场景 | Result / 结果 |

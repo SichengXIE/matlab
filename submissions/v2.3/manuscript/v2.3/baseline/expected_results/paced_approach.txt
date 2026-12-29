@@ -1,0 +1,19 @@
+41 targets in [24.50,26.50] m passed
+v, switch, coast, d17, margins 6 13.15 16.15 25.05 1.7 0.65
+v, switch, coast, d17, margins 7 9.0 13.0 25.0 10.7 0.6
+v, switch, coast, d17, margins 8 6.3 11.3 25.0 15.4 0.6
+v, switch, coast, d17, margins 9 4.3 10.3 25.2 18.2 0.8
+v, switch, coast, d17, margins 10 2.75 9.75 25.25 19.5 0.85
+v, switch, coast, d17, margins 11 1.5 9.5 25.0 19.6 0.6
+min margin bound, max d17 0.6 25.25
+trip range, min terminal clearance 17.3 19.75 15.05
+latest entry at 420 ms issue, next tick 21.375
+eligible per issue time 300..420 ms: 864/1080
+binary lower %, ceiling %, gap pp 30.876055709 19.805555556 11.070500154
+slow2 lower %, ceiling %, gap pp 51.012613780 32.305555556 18.707058225
+paced3 lower %, ceiling %, gap pp 64.436985828 40.500000000 23.936985828
+conditional gap pp (exogenous delivery) 24.03698582767312
+matched no-release expected %, policy gap pp 34.3489902784 30.087995549273128
+A starts, binary, paced, immediate classical binary, immediate classical paced 160908 62308 128730 66466 137249
+B starts, binary, paced, immediate classical binary, immediate classical paced 161254 62335 129049 66502 137575
+min sampled %, random priority no-release % 64.365 34.31225

@@ -1,0 +1,6 @@
+pki_pop_local 171520 171520 85.76
+timed_copyable 171520 171520 85.76
+timed_qmt 160908 160908 80.454
+atomic_center 148149 26037 13.0185
+trusted_holder_state 171520 171520 85.76
+single_owner 145774 145774 72.887

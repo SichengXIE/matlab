@@ -1,0 +1,14 @@
+ready, at minimum, conditional, overall, endpoint product 0.9980559384 0.9953395226 0.9914069814 0.9894796252 0.9934045212
+policy None earliest/latest 417 414 gain/loss 0 0 entry bracket (%) 30.876056 31.099795
+matched isolation ceiling (%) and separation (pp) 19.805556 11.070500
+policy 5 earliest/latest 540 531 gain/loss 123 0 entry bracket (%) 39.601898 40.273116
+matched isolation ceiling (%) and separation (pp) 25.500000 14.101898
+policy 2 earliest/latest 687 684 gain/loss 270 0 entry bracket (%) 51.012614 51.236353
+matched isolation ceiling (%) and separation (pp) 32.305556 18.707058
+policy 0 earliest/latest 864 864 gain/loss 447 0 entry bracket (%) 64.436986 64.436986
+matched isolation ceiling (%) and separation (pp) 40.500000 23.936986
+providers 2 service/entry ceilings (%) 50.500000 19.805556
+providers 3 service/entry ceilings (%) 34.000000 13.537037
+providers 4 service/entry ceilings (%) 25.750000 10.402778
+providers 5 service/entry ceilings (%) 20.800000 8.522222
+providers 8 service/entry ceilings (%) 13.375000 5.701389

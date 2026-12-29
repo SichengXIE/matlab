@@ -1,0 +1,27 @@
+{
+  "timely_once": {
+    "A": 480,
+    "B": 480
+  },
+  "tie_blocked": {
+    "A": 480,
+    "B": 480
+  },
+  "late_blocked": {
+    "A": 480,
+    "B": 480
+  },
+  "lost_unissued": {
+    "A": 2,
+    "B": 2
+  },
+  "reopened_blocked": {
+    "A": 960,
+    "B": 960
+  },
+  "restored_blocked": {
+    "A": 960,
+    "B": 960
+  },
+  "stale_starts": 0
+}
