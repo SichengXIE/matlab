@@ -1,0 +1,543 @@
+{
+  "seed": 1729,
+  "replications": 20,
+  "trials_per_replication": 10000,
+  "n": 64,
+  "rows": [
+    {
+      "scheme": "PKI_POP_LOCAL",
+      "sync_delay_ms": 0,
+      "dual_count": 0,
+      "trials": 200000,
+      "dual_rate": 0.0,
+      "wilson_95": [
+        0.0,
+        1.9206925190409658e-05
+      ],
+      "zero_count_one_sided_95": 1.497854918818187e-05,
+      "reference_joint_upper": null
+    },
+    {
+      "scheme": "CENTRAL_ATOMIC",
+      "sync_delay_ms": 0,
+      "dual_count": 0,
+      "trials": 200000,
+      "dual_rate": 0.0,
+      "wilson_95": [
+        0.0,
+        1.9206925190409658e-05
+      ],
+      "zero_count_one_sided_95": 1.497854918818187e-05,
+      "reference_joint_upper": null
+    },
+    {
+      "scheme": "TRUSTED_ONE_TIME",
+      "sync_delay_ms": 0,
+      "dual_count": 0,
+      "trials": 200000,
+      "dual_rate": 0.0,
+      "wilson_95": [
+        0.0,
+        1.9206925190409658e-05
+      ],
+      "zero_count_one_sided_95": 1.497854918818187e-05,
+      "reference_joint_upper": null
+    },
+    {
+      "scheme": "SINGLE_OWNER",
+      "sync_delay_ms": 0,
+      "dual_count": 0,
+      "trials": 200000,
+      "dual_rate": 0.0,
+      "wilson_95": [
+        0.0,
+        1.9206925190409658e-05
+      ],
+      "zero_count_one_sided_95": 1.497854918818187e-05,
+      "reference_joint_upper": null
+    },
+    {
+      "scheme": "QMT_TIMED_REFERENCE",
+      "sync_delay_ms": 0,
+      "dual_count": 0,
+      "trials": 200000,
+      "dual_rate": 0.0,
+      "wilson_95": [
+        0.0,
+        1.9206925190409658e-05
+      ],
+      "zero_count_one_sided_95": 1.497854918818187e-05,
+      "reference_joint_upper": 0.007698510169838135
+    },
+    {
+      "scheme": "PKI_POP_LOCAL",
+      "sync_delay_ms": 100,
+      "dual_count": 51092,
+      "trials": 200000,
+      "dual_rate": 0.25546,
+      "wilson_95": [
+        0.2535533667355506,
+        0.25737602698742157
+      ],
+      "zero_count_one_sided_95": null,
+      "reference_joint_upper": null
+    },
+    {
+      "scheme": "CENTRAL_ATOMIC",
+      "sync_delay_ms": 100,
+      "dual_count": 0,
+      "trials": 200000,
+      "dual_rate": 0.0,
+      "wilson_95": [
+        0.0,
+        1.9206925190409658e-05
+      ],
+      "zero_count_one_sided_95": 1.497854918818187e-05,
+      "reference_joint_upper": null
+    },
+    {
+      "scheme": "TRUSTED_ONE_TIME",
+      "sync_delay_ms": 100,
+      "dual_count": 0,
+      "trials": 200000,
+      "dual_rate": 0.0,
+      "wilson_95": [
+        0.0,
+        1.9206925190409658e-05
+      ],
+      "zero_count_one_sided_95": 1.497854918818187e-05,
+      "reference_joint_upper": null
+    },
+    {
+      "scheme": "SINGLE_OWNER",
+      "sync_delay_ms": 100,
+      "dual_count": 0,
+      "trials": 200000,
+      "dual_rate": 0.0,
+      "wilson_95": [
+        0.0,
+        1.9206925190409658e-05
+      ],
+      "zero_count_one_sided_95": 1.497854918818187e-05,
+      "reference_joint_upper": null
+    },
+    {
+      "scheme": "QMT_TIMED_REFERENCE",
+      "sync_delay_ms": 100,
+      "dual_count": 503,
+      "trials": 200000,
+      "dual_rate": 0.002515,
+      "wilson_95": [
+        0.0023048389088961728,
+        0.0027442714054605293
+      ],
+      "zero_count_one_sided_95": null,
+      "reference_joint_upper": 0.007698510169838135
+    },
+    {
+      "scheme": "PKI_POP_LOCAL",
+      "sync_delay_ms": 500,
+      "dual_count": 153626,
+      "trials": 200000,
+      "dual_rate": 0.76813,
+      "wilson_95": [
+        0.7662752822701812,
+        0.7699744178241162
+      ],
+      "zero_count_one_sided_95": null,
+      "reference_joint_upper": null
+    },
+    {
+      "scheme": "CENTRAL_ATOMIC",
+      "sync_delay_ms": 500,
+      "dual_count": 0,
+      "trials": 200000,
+      "dual_rate": 0.0,
+      "wilson_95": [
+        0.0,
+        1.9206925190409658e-05
+      ],
+      "zero_count_one_sided_95": 1.497854918818187e-05,
+      "reference_joint_upper": null
+    },
+    {
+      "scheme": "TRUSTED_ONE_TIME",
+      "sync_delay_ms": 500,
+      "dual_count": 0,
+      "trials": 200000,
+      "dual_rate": 0.0,
+      "wilson_95": [
+        0.0,
+        1.9206925190409658e-05
+      ],
+      "zero_count_one_sided_95": 1.497854918818187e-05,
+      "reference_joint_upper": null
+    },
+    {
+      "scheme": "SINGLE_OWNER",
+      "sync_delay_ms": 500,
+      "dual_count": 0,
+      "trials": 200000,
+      "dual_rate": 0.0,
+      "wilson_95": [
+        0.0,
+        1.9206925190409658e-05
+      ],
+      "zero_count_one_sided_95": 1.497854918818187e-05,
+      "reference_joint_upper": null
+    },
+    {
+      "scheme": "QMT_TIMED_REFERENCE",
+      "sync_delay_ms": 500,
+      "dual_count": 503,
+      "trials": 200000,
+      "dual_rate": 0.002515,
+      "wilson_95": [
+        0.0023048389088961728,
+        0.0027442714054605293
+      ],
+      "zero_count_one_sided_95": null,
+      "reference_joint_upper": 0.007698510169838135
+    },
+    {
+      "scheme": "PKI_POP_LOCAL",
+      "sync_delay_ms": 1000,
+      "dual_count": 153626,
+      "trials": 200000,
+      "dual_rate": 0.76813,
+      "wilson_95": [
+        0.7662752822701812,
+        0.7699744178241162
+      ],
+      "zero_count_one_sided_95": null,
+      "reference_joint_upper": null
+    },
+    {
+      "scheme": "CENTRAL_ATOMIC",
+      "sync_delay_ms": 1000,
+      "dual_count": 0,
+      "trials": 200000,
+      "dual_rate": 0.0,
+      "wilson_95": [
+        0.0,
+        1.9206925190409658e-05
+      ],
+      "zero_count_one_sided_95": 1.497854918818187e-05,
+      "reference_joint_upper": null
+    },
+    {
+      "scheme": "TRUSTED_ONE_TIME",
+      "sync_delay_ms": 1000,
+      "dual_count": 0,
+      "trials": 200000,
+      "dual_rate": 0.0,
+      "wilson_95": [
+        0.0,
+        1.9206925190409658e-05
+      ],
+      "zero_count_one_sided_95": 1.497854918818187e-05,
+      "reference_joint_upper": null
+    },
+    {
+      "scheme": "SINGLE_OWNER",
+      "sync_delay_ms": 1000,
+      "dual_count": 0,
+      "trials": 200000,
+      "dual_rate": 0.0,
+      "wilson_95": [
+        0.0,
+        1.9206925190409658e-05
+      ],
+      "zero_count_one_sided_95": 1.497854918818187e-05,
+      "reference_joint_upper": null
+    },
+    {
+      "scheme": "QMT_TIMED_REFERENCE",
+      "sync_delay_ms": 1000,
+      "dual_count": 503,
+      "trials": 200000,
+      "dual_rate": 0.002515,
+      "wilson_95": [
+        0.0023048389088961728,
+        0.0027442714054605293
+      ],
+      "zero_count_one_sided_95": null,
+      "reference_joint_upper": 0.007698510169838135
+    },
+    {
+      "scheme": "PKI_POP_LOCAL",
+      "sync_delay_ms": 3000,
+      "dual_count": 153626,
+      "trials": 200000,
+      "dual_rate": 0.76813,
+      "wilson_95": [
+        0.7662752822701812,
+        0.7699744178241162
+      ],
+      "zero_count_one_sided_95": null,
+      "reference_joint_upper": null
+    },
+    {
+      "scheme": "CENTRAL_ATOMIC",
+      "sync_delay_ms": 3000,
+      "dual_count": 0,
+      "trials": 200000,
+      "dual_rate": 0.0,
+      "wilson_95": [
+        0.0,
+        1.9206925190409658e-05
+      ],
+      "zero_count_one_sided_95": 1.497854918818187e-05,
+      "reference_joint_upper": null
+    },
+    {
+      "scheme": "TRUSTED_ONE_TIME",
+      "sync_delay_ms": 3000,
+      "dual_count": 0,
+      "trials": 200000,
+      "dual_rate": 0.0,
+      "wilson_95": [
+        0.0,
+        1.9206925190409658e-05
+      ],
+      "zero_count_one_sided_95": 1.497854918818187e-05,
+      "reference_joint_upper": null
+    },
+    {
+      "scheme": "SINGLE_OWNER",
+      "sync_delay_ms": 3000,
+      "dual_count": 0,
+      "trials": 200000,
+      "dual_rate": 0.0,
+      "wilson_95": [
+        0.0,
+        1.9206925190409658e-05
+      ],
+      "zero_count_one_sided_95": 1.497854918818187e-05,
+      "reference_joint_upper": null
+    },
+    {
+      "scheme": "QMT_TIMED_REFERENCE",
+      "sync_delay_ms": 3000,
+      "dual_count": 503,
+      "trials": 200000,
+      "dual_rate": 0.002515,
+      "wilson_95": [
+        0.0023048389088961728,
+        0.0027442714054605293
+      ],
+      "zero_count_one_sided_95": null,
+      "reference_joint_upper": 0.007698510169838135
+    },
+    {
+      "scheme": "PKI_POP_LOCAL",
+      "sync_delay_ms": 10000,
+      "dual_count": 153626,
+      "trials": 200000,
+      "dual_rate": 0.76813,
+      "wilson_95": [
+        0.7662752822701812,
+        0.7699744178241162
+      ],
+      "zero_count_one_sided_95": null,
+      "reference_joint_upper": null
+    },
+    {
+      "scheme": "CENTRAL_ATOMIC",
+      "sync_delay_ms": 10000,
+      "dual_count": 0,
+      "trials": 200000,
+      "dual_rate": 0.0,
+      "wilson_95": [
+        0.0,
+        1.9206925190409658e-05
+      ],
+      "zero_count_one_sided_95": 1.497854918818187e-05,
+      "reference_joint_upper": null
+    },
+    {
+      "scheme": "TRUSTED_ONE_TIME",
+      "sync_delay_ms": 10000,
+      "dual_count": 0,
+      "trials": 200000,
+      "dual_rate": 0.0,
+      "wilson_95": [
+        0.0,
+        1.9206925190409658e-05
+      ],
+      "zero_count_one_sided_95": 1.497854918818187e-05,
+      "reference_joint_upper": null
+    },
+    {
+      "scheme": "SINGLE_OWNER",
+      "sync_delay_ms": 10000,
+      "dual_count": 0,
+      "trials": 200000,
+      "dual_rate": 0.0,
+      "wilson_95": [
+        0.0,
+        1.9206925190409658e-05
+      ],
+      "zero_count_one_sided_95": 1.497854918818187e-05,
+      "reference_joint_upper": null
+    },
+    {
+      "scheme": "QMT_TIMED_REFERENCE",
+      "sync_delay_ms": 10000,
+      "dual_count": 503,
+      "trials": 200000,
+      "dual_rate": 0.002515,
+      "wilson_95": [
+        0.0023048389088961728,
+        0.0027442714054605293
+      ],
+      "zero_count_one_sided_95": null,
+      "reference_joint_upper": 0.007698510169838135
+    }
+  ],
+  "last_sync_replication_counts": [
+    {
+      "PKI_POP_LOCAL": 7655,
+      "CENTRAL_ATOMIC": 0,
+      "TRUSTED_ONE_TIME": 0,
+      "SINGLE_OWNER": 0,
+      "QMT_TIMED_REFERENCE": 27
+    },
+    {
+      "PKI_POP_LOCAL": 7712,
+      "CENTRAL_ATOMIC": 0,
+      "TRUSTED_ONE_TIME": 0,
+      "SINGLE_OWNER": 0,
+      "QMT_TIMED_REFERENCE": 31
+    },
+    {
+      "PKI_POP_LOCAL": 7676,
+      "CENTRAL_ATOMIC": 0,
+      "TRUSTED_ONE_TIME": 0,
+      "SINGLE_OWNER": 0,
+      "QMT_TIMED_REFERENCE": 21
+    },
+    {
+      "PKI_POP_LOCAL": 7672,
+      "CENTRAL_ATOMIC": 0,
+      "TRUSTED_ONE_TIME": 0,
+      "SINGLE_OWNER": 0,
+      "QMT_TIMED_REFERENCE": 31
+    },
+    {
+      "PKI_POP_LOCAL": 7641,
+      "CENTRAL_ATOMIC": 0,
+      "TRUSTED_ONE_TIME": 0,
+      "SINGLE_OWNER": 0,
+      "QMT_TIMED_REFERENCE": 22
+    },
+    {
+      "PKI_POP_LOCAL": 7666,
+      "CENTRAL_ATOMIC": 0,
+      "TRUSTED_ONE_TIME": 0,
+      "SINGLE_OWNER": 0,
+      "QMT_TIMED_REFERENCE": 31
+    },
+    {
+      "PKI_POP_LOCAL": 7612,
+      "CENTRAL_ATOMIC": 0,
+      "TRUSTED_ONE_TIME": 0,
+      "SINGLE_OWNER": 0,
+      "QMT_TIMED_REFERENCE": 29
+    },
+    {
+      "PKI_POP_LOCAL": 7752,
+      "CENTRAL_ATOMIC": 0,
+      "TRUSTED_ONE_TIME": 0,
+      "SINGLE_OWNER": 0,
+      "QMT_TIMED_REFERENCE": 24
+    },
+    {
+      "PKI_POP_LOCAL": 7666,
+      "CENTRAL_ATOMIC": 0,
+      "TRUSTED_ONE_TIME": 0,
+      "SINGLE_OWNER": 0,
+      "QMT_TIMED_REFERENCE": 22
+    },
+    {
+      "PKI_POP_LOCAL": 7656,
+      "CENTRAL_ATOMIC": 0,
+      "TRUSTED_ONE_TIME": 0,
+      "SINGLE_OWNER": 0,
+      "QMT_TIMED_REFERENCE": 30
+    },
+    {
+      "PKI_POP_LOCAL": 7640,
+      "CENTRAL_ATOMIC": 0,
+      "TRUSTED_ONE_TIME": 0,
+      "SINGLE_OWNER": 0,
+      "QMT_TIMED_REFERENCE": 19
+    },
+    {
+      "PKI_POP_LOCAL": 7692,
+      "CENTRAL_ATOMIC": 0,
+      "TRUSTED_ONE_TIME": 0,
+      "SINGLE_OWNER": 0,
+      "QMT_TIMED_REFERENCE": 25
+    },
+    {
+      "PKI_POP_LOCAL": 7706,
+      "CENTRAL_ATOMIC": 0,
+      "TRUSTED_ONE_TIME": 0,
+      "SINGLE_OWNER": 0,
+      "QMT_TIMED_REFERENCE": 19
+    },
+    {
+      "PKI_POP_LOCAL": 7676,
+      "CENTRAL_ATOMIC": 0,
+      "TRUSTED_ONE_TIME": 0,
+      "SINGLE_OWNER": 0,
+      "QMT_TIMED_REFERENCE": 27
+    },
+    {
+      "PKI_POP_LOCAL": 7713,
+      "CENTRAL_ATOMIC": 0,
+      "TRUSTED_ONE_TIME": 0,
+      "SINGLE_OWNER": 0,
+      "QMT_TIMED_REFERENCE": 21
+    },
+    {
+      "PKI_POP_LOCAL": 7744,
+      "CENTRAL_ATOMIC": 0,
+      "TRUSTED_ONE_TIME": 0,
+      "SINGLE_OWNER": 0,
+      "QMT_TIMED_REFERENCE": 25
+    },
+    {
+      "PKI_POP_LOCAL": 7608,
+      "CENTRAL_ATOMIC": 0,
+      "TRUSTED_ONE_TIME": 0,
+      "SINGLE_OWNER": 0,
+      "QMT_TIMED_REFERENCE": 28
+    },
+    {
+      "PKI_POP_LOCAL": 7715,
+      "CENTRAL_ATOMIC": 0,
+      "TRUSTED_ONE_TIME": 0,
+      "SINGLE_OWNER": 0,
+      "QMT_TIMED_REFERENCE": 29
+    },
+    {
+      "PKI_POP_LOCAL": 7684,
+      "CENTRAL_ATOMIC": 0,
+      "TRUSTED_ONE_TIME": 0,
+      "SINGLE_OWNER": 0,
+      "QMT_TIMED_REFERENCE": 16
+    },
+    {
+      "PKI_POP_LOCAL": 7740,
+      "CENTRAL_ATOMIC": 0,
+      "TRUSTED_ONE_TIME": 0,
+      "SINGLE_OWNER": 0,
+      "QMT_TIMED_REFERENCE": 26
+    }
+  ],
+  "last_sync_eligible": 69606,
+  "scope": "One preassigned token and two honest verifiers; malicious holder for PoP; quantum joint-input relaxation as reference.",
+  "classical_zero_scope": "Configured atomic/trusted-state/unique-owner models, not arbitrary implementations."
+}

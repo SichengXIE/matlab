@@ -1,0 +1,227 @@
+{
+  "input_sha256": "76a3576c1f40ea60dff969cfe23943fc8a5313f533dd1dfee6b6cf5f4039f70a",
+  "assigned": 1152,
+  "initial_distance_m": 120.0,
+  "sample_period_ms": 50,
+  "fixed_settings": 441,
+  "distinct_fixed_outcomes": 36,
+  "exact_fixed_regimes": 73,
+  "fixed_frontier_points": 8,
+  "same_continuous_and_sampled_frontier": true,
+  "state_dominates_fixed_frontier_points": 3,
+  "fixed_12_s": {
+    "boundary_reaches": 363,
+    "admissions": 492,
+    "assigned": 1152,
+    "admission_pct": 42.70833333
+  },
+  "state": {
+    "boundary_reaches": 0,
+    "admissions": 417,
+    "assigned": 1152,
+    "admission_pct": 36.19791667
+  },
+  "best_zero_reach_fixed": {
+    "boundary_reaches": 0,
+    "admissions": 216,
+    "assigned": 1152,
+    "admission_pct": 18.75,
+    "last_safe_grid_wait_s": 5.25,
+    "continuum_safety_upper_exclusive_s": 5.259090909090909
+  },
+  "fixed_with_at_least_state_admissions": {
+    "boundary_reaches": 300,
+    "admissions": 432,
+    "assigned": 1152,
+    "admission_pct": 37.5,
+    "first_grid_wait_s": 10.55
+  },
+  "fixed_frontier": [
+    {
+      "min_grid_wait_s": 5.05,
+      "max_grid_wait_s": 5.25,
+      "matching_grid_settings": 5,
+      "dominated_by_state": true,
+      "boundary_reaches": 0,
+      "admissions": 216,
+      "assigned": 1152,
+      "admission_pct": 18.75
+    },
+    {
+      "min_grid_wait_s": 7.05,
+      "max_grid_wait_s": 7.05,
+      "matching_grid_settings": 1,
+      "dominated_by_state": true,
+      "boundary_reaches": 72,
+      "admissions": 288,
+      "assigned": 1152,
+      "admission_pct": 25.0
+    },
+    {
+      "min_grid_wait_s": 9.05,
+      "max_grid_wait_s": 9.3,
+      "matching_grid_settings": 6,
+      "dominated_by_state": true,
+      "boundary_reaches": 231,
+      "admissions": 360,
+      "assigned": 1152,
+      "admission_pct": 31.25
+    },
+    {
+      "min_grid_wait_s": 10.55,
+      "max_grid_wait_s": 10.8,
+      "matching_grid_settings": 6,
+      "dominated_by_state": false,
+      "boundary_reaches": 300,
+      "admissions": 432,
+      "assigned": 1152,
+      "admission_pct": 37.5
+    },
+    {
+      "min_grid_wait_s": 12.1,
+      "max_grid_wait_s": 12.15,
+      "matching_grid_settings": 2,
+      "dominated_by_state": false,
+      "boundary_reaches": 333,
+      "admissions": 588,
+      "assigned": 1152,
+      "admission_pct": 51.04166667
+    },
+    {
+      "min_grid_wait_s": 13.05,
+      "max_grid_wait_s": 13.45,
+      "matching_grid_settings": 9,
+      "dominated_by_state": false,
+      "boundary_reaches": 354,
+      "admissions": 636,
+      "assigned": 1152,
+      "admission_pct": 55.20833333
+    },
+    {
+      "min_grid_wait_s": 15.05,
+      "max_grid_wait_s": 15.2,
+      "matching_grid_settings": 4,
+      "dominated_by_state": false,
+      "boundary_reaches": 402,
+      "admissions": 660,
+      "assigned": 1152,
+      "admission_pct": 57.29166667
+    },
+    {
+      "min_grid_wait_s": 16.55,
+      "max_grid_wait_s": 16.8,
+      "matching_grid_settings": 6,
+      "dominated_by_state": false,
+      "boundary_reaches": 420,
+      "admissions": 684,
+      "assigned": 1152,
+      "admission_pct": 59.375
+    }
+  ],
+  "paired_table": [
+    {
+      "fixed_12_s": "admitted",
+      "state_admitted": 354,
+      "state_not_admitted": 138
+    },
+    {
+      "fixed_12_s": "not_admitted",
+      "state_admitted": 63,
+      "state_not_admitted": 597
+    }
+  ],
+  "coarse_speed": [
+    {
+      "closing_speed_m_s": 6.0,
+      "assigned": 192,
+      "fixed_admissions": 84,
+      "state_admissions": 126,
+      "fixed_pct": 43.75,
+      "state_pct": 65.625,
+      "delta_admissions": 42,
+      "delta_pp": 21.875
+    },
+    {
+      "closing_speed_m_s": 7.0,
+      "assigned": 192,
+      "fixed_admissions": 84,
+      "state_admissions": 102,
+      "fixed_pct": 43.75,
+      "state_pct": 53.125,
+      "delta_admissions": 18,
+      "delta_pp": 9.375
+    },
+    {
+      "closing_speed_m_s": 8.0,
+      "assigned": 192,
+      "fixed_admissions": 84,
+      "state_admissions": 63,
+      "fixed_pct": 43.75,
+      "state_pct": 32.8125,
+      "delta_admissions": -21,
+      "delta_pp": -10.9375
+    },
+    {
+      "closing_speed_m_s": 9.0,
+      "assigned": 192,
+      "fixed_admissions": 84,
+      "state_admissions": 48,
+      "fixed_pct": 43.75,
+      "state_pct": 25.0,
+      "delta_admissions": -36,
+      "delta_pp": -18.75
+    },
+    {
+      "closing_speed_m_s": 10.0,
+      "assigned": 192,
+      "fixed_admissions": 84,
+      "state_admissions": 42,
+      "fixed_pct": 43.75,
+      "state_pct": 21.875,
+      "delta_admissions": -42,
+      "delta_pp": -21.875
+    },
+    {
+      "closing_speed_m_s": 11.0,
+      "assigned": 192,
+      "fixed_admissions": 72,
+      "state_admissions": 36,
+      "fixed_pct": 37.5,
+      "state_pct": 18.75,
+      "delta_admissions": -36,
+      "delta_pp": -18.75
+    }
+  ],
+  "speed_breakpoints": [
+    {
+      "from_sign": 1,
+      "to_sign": 0,
+      "model_speed_m_s": 7.314037395490566,
+      "braking_m_s2": 2.0,
+      "delivery_s": 12.05,
+      "bracket_speed_m_s": [
+        7.31,
+        7.32
+      ]
+    },
+    {
+      "from_sign": 0,
+      "to_sign": -1,
+      "model_speed_m_s": 7.337085666918589,
+      "braking_m_s2": 2.0,
+      "delivery_s": 12.0,
+      "bracket_speed_m_s": [
+        7.33,
+        7.34
+      ]
+    }
+  ],
+  "fixed_crossing_phase_counts": {
+    "after_fixed_trip": 135,
+    "at_or_before_fixed_trip": 228
+  },
+  "signed_replay_records": {
+    "fixed_threshold": 5376,
+    "speed_zoom": 1536
+  }
+}

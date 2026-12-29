@@ -1,0 +1,171 @@
+\resizebox{\textwidth}{!}{%
+\begin{tikzpicture}[x=1cm, y=1cm, font=\sffamily, >=Stealth, every node/.style={inner sep=0pt, outer sep=0pt}]
+
+\definecolor{pltInk}{RGB}{26,26,26}
+\definecolor{pltSub}{RGB}{72,78,86}
+\definecolor{pltMute}{RGB}{138,146,156}
+\definecolor{pltRule}{RGB}{204,210,218}
+\definecolor{pltBlue}{RGB}{60,84,136}
+\definecolor{pltBlueTint}{RGB}{244,247,251}
+\definecolor{pltTeal}{RGB}{0,139,116}
+\definecolor{pltTealTint}{RGB}{242,249,247}
+\definecolor{pltRed}{RGB}{207,74,54}
+\definecolor{pltRedMid}{RGB}{224,116,86}
+\definecolor{pltRedDark}{RGB}{152,32,28}
+\definecolor{pltCoral}{RGB}{232,163,150}
+\definecolor{pltGray}{RGB}{184,191,200}
+\definecolor{pltSlate}{RGB}{98,108,120}
+
+\useasboundingbox (0,0) rectangle (18.2,6.55);
+\node[anchor=west, font=\sffamily\fontsize{8.2}{9.6}\selectfont, text=pltInk] at (1.450,6.15) {\textbf{(a)}\hspace{4pt}Exclusivity--admission--safety frontier across $(n,\ell)$};
+\draw[pltInk, line width=0.6pt] (1.450,1.280) -- (8.650,1.280);
+\draw[pltInk, line width=0.6pt] (1.450,1.280) -- (1.450,5.500);
+\draw[pltRule, line width=0.4pt, dash pattern=on 1.5pt off 2.0pt] (2.0532,1.280) -- (2.0532,5.540);
+\node[anchor=south, font=\sffamily\fontsize{6.4}{7.5}\selectfont, text=pltSub] at (2.0532,5.620) {$n=256$};
+\draw[pltRule, line width=0.4pt, dash pattern=on 1.5pt off 2.0pt] (5.4730,1.280) -- (5.4730,5.540);
+\node[anchor=south, font=\sffamily\fontsize{6.4}{7.5}\selectfont, text=pltSub] at (5.4730,5.620) {$128$};
+\draw[pltRule, line width=0.4pt, dash pattern=on 1.5pt off 2.0pt] (7.1828,1.280) -- (7.1828,5.540);
+\node[anchor=south, font=\sffamily\fontsize{6.4}{7.5}\selectfont, text=pltSub] at (7.1828,5.620) {$64$};
+\draw[pltRule, line width=0.4pt, dash pattern=on 1.5pt off 2.0pt] (8.0378,1.280) -- (8.0378,5.540);
+\node[anchor=south, font=\sffamily\fontsize{6.4}{7.5}\selectfont, text=pltSub] at (8.0378,5.620) {$32$};
+\draw[pltInk, line width=0.55pt] (1.6118,1.280) -- (1.6118,1.170);
+\node[anchor=north, font=\sffamily\fontsize{6.8}{8.0}\selectfont, text=pltInk] at (1.6118,1.110) {$10^{-9}$};
+\draw[pltInk, line width=0.55pt] (4.0388,1.280) -- (4.0388,1.170);
+\node[anchor=north, font=\sffamily\fontsize{6.8}{8.0}\selectfont, text=pltInk] at (4.0388,1.110) {$10^{-6}$};
+\draw[pltInk, line width=0.55pt] (6.4657,1.280) -- (6.4657,1.170);
+\node[anchor=north, font=\sffamily\fontsize{6.8}{8.0}\selectfont, text=pltInk] at (6.4657,1.110) {$10^{-3}$};
+\draw[pltInk, line width=0.55pt] (8.0837,1.280) -- (8.0837,1.170);
+\node[anchor=north, font=\sffamily\fontsize{6.8}{8.0}\selectfont, text=pltInk] at (8.0837,1.110) {$10^{-1}$};
+\node[anchor=north, font=\sffamily\fontsize{7.4}{8.6}\selectfont, text=pltInk] at (5.050,0.52) {Two-verifier coherent bound $B_n$ (tighter $\leftarrow$)};
+\draw[pltInk, line width=0.55pt] (1.450,1.2800) -- (1.340,1.2800);
+\node[anchor=east, font=\sffamily\fontsize{7.0}{8.2}\selectfont, text=pltInk] at (1.270,1.2800) {0};
+\draw[pltInk, line width=0.55pt] (1.450,2.1974) -- (1.340,2.1974);
+\node[anchor=east, font=\sffamily\fontsize{7.0}{8.2}\selectfont, text=pltInk] at (1.270,2.1974) {10};
+\draw[pltInk, line width=0.55pt] (1.450,3.1148) -- (1.340,3.1148);
+\node[anchor=east, font=\sffamily\fontsize{7.0}{8.2}\selectfont, text=pltInk] at (1.270,3.1148) {20};
+\draw[pltInk, line width=0.55pt] (1.450,4.0322) -- (1.340,4.0322);
+\node[anchor=east, font=\sffamily\fontsize{7.0}{8.2}\selectfont, text=pltInk] at (1.270,4.0322) {30};
+\draw[pltInk, line width=0.55pt] (1.450,4.9496) -- (1.340,4.9496);
+\node[anchor=east, font=\sffamily\fontsize{7.0}{8.2}\selectfont, text=pltInk] at (1.270,4.9496) {40};
+\node[rotate=90, anchor=south, font=\sffamily\fontsize{7.5}{8.8}\selectfont, text=pltInk] at (0.58,3.390) {Safe on-time admission (\%)};
+\fill[pltTeal, opacity=0.075] (2.0532,3.6290) -- (5.4730,3.9574) -- (7.1828,4.1380) -- (8.0378,4.2343) -- (8.0378,2.8094) -- (7.1828,2.7592) -- (5.4730,2.6667) -- (2.0532,2.4955) -- cycle;
+\draw[pltRed!55, line width=0.75pt, dash pattern=on 1.5pt off 1.5pt] (2.0532,2.1941) -- (5.4730,3.0237) -- (7.1828,3.6923) -- (8.0378,4.1160);
+\draw[pltTeal!65, line width=0.85pt, dash pattern=on 1.5pt off 1.5pt] (2.0532,2.1180) -- (5.4730,2.8709) -- (7.1828,3.4823) -- (8.0378,3.8689);
+\draw[pltBlue!65, line width=0.75pt, dash pattern=on 1.5pt off 1.5pt] (2.0532,1.7135) -- (5.4730,2.1052) -- (7.1828,2.4188) -- (8.0378,2.6204);
+\filldraw[fill={rgb,255:red,145;green,31;blue,32}, draw=white, line width=0.35pt] (1.9872,2.1281) rectangle (2.1192,2.2601);
+\filldraw[fill=pltTeal!75, draw=white, line width=0.35pt] (2.0532,2.1180) circle (0.058cm);
+\filldraw[fill=pltBlue!75, draw=white, line width=0.35pt] (2.0532,1.6455) -- (2.1212,1.7135) -- (2.0532,1.7815) -- (1.9852,1.7135) -- cycle;
+\filldraw[fill={rgb,255:red,171;green,58;blue,47}, draw=white, line width=0.35pt] (5.4070,2.9577) rectangle (5.5390,3.0897);
+\filldraw[fill=pltTeal!75, draw=white, line width=0.35pt] (5.4730,2.8709) circle (0.058cm);
+\filldraw[fill=pltBlue!75, draw=white, line width=0.35pt] (5.4730,2.0372) -- (5.5410,2.1052) -- (5.4730,2.1732) -- (5.4050,2.1052) -- cycle;
+\filldraw[fill={rgb,255:red,192;green,79;blue,59}, draw=white, line width=0.35pt] (7.1168,3.6263) rectangle (7.2488,3.7583);
+\filldraw[fill=pltTeal!75, draw=white, line width=0.35pt] (7.1828,3.4823) circle (0.058cm);
+\filldraw[fill=pltBlue!75, draw=white, line width=0.35pt] (7.1828,2.3508) -- (7.2508,2.4188) -- (7.1828,2.4868) -- (7.1148,2.4188) -- cycle;
+\filldraw[fill={rgb,255:red,205;green,92;blue,67}, draw=white, line width=0.35pt] (7.9718,4.0500) rectangle (8.1038,4.1820);
+\filldraw[fill=pltTeal!75, draw=white, line width=0.35pt] (8.0378,3.8689) circle (0.058cm);
+\filldraw[fill=pltBlue!75, draw=white, line width=0.35pt] (8.0378,2.5524) -- (8.1058,2.6204) -- (8.0378,2.6884) -- (7.9698,2.6204) -- cycle;
+\draw[pltRed, line width=1.05pt, dash pattern=on 3.5pt off 1.8pt] (2.0532,3.8516) -- (5.4730,4.2140) -- (7.1828,4.4103) -- (8.0378,4.5123);
+\draw[pltTeal, line width=1.45pt] (2.0532,3.6290) -- (5.4730,3.9574) -- (7.1828,4.1380) -- (8.0378,4.2343);
+\draw[pltBlue, line width=1.10pt, dash pattern=on 2.5pt off 1.6pt] (2.0532,2.4955) -- (5.4730,2.6667) -- (7.1828,2.7592) -- (8.0378,2.8094);
+\filldraw[fill={rgb,255:red,197;green,84;blue,62}, draw=white, line width=0.45pt] (1.9672,3.7656) rectangle (2.1392,3.9376);
+\filldraw[fill=pltTeal, draw=white, line width=0.45pt] (2.0532,3.6290) circle (0.080cm);
+\filldraw[fill=pltBlue, draw=white, line width=0.45pt] (2.0532,2.4055) -- (2.1432,2.4955) -- (2.0532,2.5855) -- (1.9632,2.4955) -- cycle;
+\filldraw[fill={rgb,255:red,208;green,96;blue,69}, draw=white, line width=0.45pt] (5.3870,4.1280) rectangle (5.5590,4.3000);
+\filldraw[fill=pltTeal, draw=white, line width=0.45pt] (5.4730,3.9574) circle (0.080cm);
+\filldraw[fill=pltBlue, draw=white, line width=0.45pt] (5.4730,2.5767) -- (5.5630,2.6667) -- (5.4730,2.7567) -- (5.3830,2.6667) -- cycle;
+\filldraw[fill={rgb,255:red,214;green,102;blue,72}, draw=white, line width=0.45pt] (7.0968,4.3243) rectangle (7.2688,4.4963);
+\filldraw[fill=pltTeal, draw=white, line width=0.45pt] (7.1828,4.1380) circle (0.080cm);
+\filldraw[fill=pltBlue, draw=white, line width=0.45pt] (7.1828,2.6692) -- (7.2728,2.7592) -- (7.1828,2.8492) -- (7.0928,2.7592) -- cycle;
+\filldraw[fill={rgb,255:red,217;green,105;blue,74}, draw=white, line width=0.45pt] (7.9518,4.4263) rectangle (8.1238,4.5983);
+\filldraw[fill=pltTeal, draw=white, line width=0.45pt] (8.0378,4.2343) circle (0.080cm);
+\filldraw[fill=pltBlue, draw=white, line width=0.45pt] (8.0378,2.7194) -- (8.1278,2.8094) -- (8.0378,2.8994) -- (7.9478,2.8094) -- cycle;
+\node[anchor=south, font=\sffamily\fontsize{6.2}{7.2}\selectfont, text=pltRedDark] at (2.1732,3.9916) {39.1\% reach};
+\node[anchor=south, font=\sffamily\fontsize{6.2}{7.2}\selectfont, text=pltRed] at (5.4730,4.3540) {37.0\%};
+\node[anchor=south, font=\sffamily\fontsize{6.2}{7.2}\selectfont, text=pltRed] at (7.9378,4.6523) {35.2\%};
+\draw[pltRedDark!70, line width=0.45pt] (2.1232,2.1241) -- (3.2032,1.5552);
+\node[anchor=west, font=\sffamily\fontsize{6.1}{7.1}\selectfont, text=pltRedDark] at (3.2732,1.5552) {48.7\% reach ($\ell=0.005, n=256$)};
+\node[anchor=center, font=\sffamily\fontsize{6.4}{7.5}\bfseries\selectfont, text=pltTeal] at (3.800,3.2799) {0\% reach ($\sim$1.93$\times$ gain)};
+\draw[pltRed, line width=1.0pt, dash pattern=on 3.2pt off 1.5pt] (1.680,5.298) -- (2.160,5.298);
+\filldraw[fill=pltRed, draw=white, line width=0.4pt] (1.855,5.233) rectangle (1.985,5.363);
+\node[anchor=west, font=\sffamily\fontsize{6.4}{7.4}\selectfont, text=pltInk] at (2.260,5.298) {Fixed 12 s (35--49\% reach)};
+\draw[pltTeal, line width=1.35pt] (1.680,4.998) -- (2.160,4.998);
+\filldraw[fill=pltTeal, draw=white, line width=0.4pt] (1.920,4.998) circle (0.065cm);
+\node[anchor=west, font=\sffamily\fontsize{6.4}{7.4}\selectfont, text=pltInk] at (2.260,4.998) {State gate (0\% reach)};
+\draw[pltBlue, line width=1.05pt, dash pattern=on 2.3pt off 1.4pt] (1.680,4.698) -- (2.160,4.698);
+\filldraw[fill=pltBlue, draw=white, line width=0.4pt] (1.920,4.626) -- (1.992,4.698) -- (1.920,4.770) -- (1.848,4.698) -- cycle;
+\node[anchor=west, font=\sffamily\fontsize{6.4}{7.4}\selectfont, text=pltInk] at (2.260,4.698) {Fixed 5.25 s (0\% reach)};
+\node[anchor=east, font=\sffamily\fontsize{6.0}{7.0}\selectfont, text=pltSub] at (8.590,5.023) {Solid: $\ell=0.001$; dotted: $\ell=0.005$};
+\node[anchor=west, font=\sffamily\fontsize{8.2}{9.6}\selectfont, text=pltInk] at (10.850,6.15) {\textbf{(b)}\hspace{4pt}Noise-tolerant threshold recovery ($\ell=0.001$)};
+\draw[pltInk, line width=0.6pt] (10.850,1.280) -- (17.950,1.280);
+\draw[pltInk, line width=0.6pt] (10.850,1.280) -- (10.850,5.500);
+\draw[pltInk, line width=0.55pt] (10.8500,1.280) -- (10.8500,1.170);
+\node[anchor=north, font=\sffamily\fontsize{6.8}{8.0}\selectfont, text=pltInk] at (10.8500,1.110) {$10^{-6}$};
+\draw[pltInk, line width=0.55pt] (13.4796,1.280) -- (13.4796,1.170);
+\node[anchor=north, font=\sffamily\fontsize{6.8}{8.0}\selectfont, text=pltInk] at (13.4796,1.110) {$10^{-4}$};
+\draw[pltInk, line width=0.55pt] (16.1093,1.280) -- (16.1093,1.170);
+\node[anchor=north, font=\sffamily\fontsize{6.8}{8.0}\selectfont, text=pltInk] at (16.1093,1.110) {$10^{-2}$};
+\draw[pltInk, line width=0.55pt] (17.4241,1.280) -- (17.4241,1.170);
+\node[anchor=north, font=\sffamily\fontsize{6.8}{8.0}\selectfont, text=pltInk] at (17.4241,1.110) {$10^{-1}$};
+\node[anchor=north, font=\sffamily\fontsize{7.4}{8.6}\selectfont, text=pltInk] at (14.400,0.52) {Threshold coherent bound $B_{n,k}$ (tighter $\leftarrow$)};
+\draw[pltInk, line width=0.55pt] (10.850,1.2800) -- (10.740,1.2800);
+\node[anchor=east, font=\sffamily\fontsize{7.0}{8.2}\selectfont, text=pltInk] at (10.670,1.2800) {0};
+\draw[pltInk, line width=0.55pt] (10.850,2.1974) -- (10.740,2.1974);
+\node[anchor=east, font=\sffamily\fontsize{7.0}{8.2}\selectfont, text=pltInk] at (10.670,2.1974) {10};
+\draw[pltInk, line width=0.55pt] (10.850,3.1148) -- (10.740,3.1148);
+\node[anchor=east, font=\sffamily\fontsize{7.0}{8.2}\selectfont, text=pltInk] at (10.670,3.1148) {20};
+\draw[pltInk, line width=0.55pt] (10.850,4.0322) -- (10.740,4.0322);
+\node[anchor=east, font=\sffamily\fontsize{7.0}{8.2}\selectfont, text=pltInk] at (10.670,4.0322) {30};
+\draw[pltInk, line width=0.55pt] (10.850,4.9496) -- (10.740,4.9496);
+\node[anchor=east, font=\sffamily\fontsize{7.0}{8.2}\selectfont, text=pltInk] at (10.670,4.9496) {40};
+\node[rotate=90, anchor=south, font=\sffamily\fontsize{7.5}{8.8}\selectfont, text=pltInk] at (9.95,3.390) {Safe on-time admission (\%)};
+\draw[pltMute, line width=0.75pt, ->] (15.9599,4.0180) -- (15.9599,2.4804);
+\filldraw[fill=white, draw=pltSlate, line width=0.75pt] (15.9599,3.3429) circle (0.066cm);
+\filldraw[fill=white, draw=pltSlate, line width=0.75pt] (15.9599,2.7718) circle (0.066cm);
+\filldraw[fill=white, draw=pltSlate, line width=0.75pt] (15.9599,2.3604) circle (0.066cm);
+\node[anchor=west, align=left, font=\sffamily\fontsize{6.1}{7.1}\selectfont, text=pltSub] at (16.1099,3.2524) {Zero-tol. $n=64$\\[-0.5pt](QBER 1--3\%)};
+\draw[pltBlue, line width=1.0pt, dash pattern=on 2.5pt off 1.5pt] (11.6052,2.8000) -- (11.9424,2.8515) -- (13.9733,2.6748) -- (15.3406,2.8159) -- (15.7457,2.8137) -- (17.0398,2.7432);
+\filldraw[fill=pltBlue, draw=white, line width=0.4pt] (11.6052,2.7280) -- (11.6772,2.8000) -- (11.6052,2.8720) -- (11.5332,2.8000) -- cycle;
+\filldraw[fill=pltBlue, draw=white, line width=0.4pt] (11.9424,2.7795) -- (12.0144,2.8515) -- (11.9424,2.9235) -- (11.8704,2.8515) -- cycle;
+\filldraw[fill=pltBlue, draw=white, line width=0.4pt] (13.9733,2.6028) -- (14.0453,2.6748) -- (13.9733,2.7468) -- (13.9013,2.6748) -- cycle;
+\filldraw[fill=pltBlue, draw=white, line width=0.4pt] (15.3406,2.7439) -- (15.4126,2.8159) -- (15.3406,2.8879) -- (15.2686,2.8159) -- cycle;
+\filldraw[fill=pltBlue, draw=white, line width=0.4pt] (15.7457,2.7417) -- (15.8177,2.8137) -- (15.7457,2.8857) -- (15.6737,2.8137) -- cycle;
+\filldraw[fill=pltBlue, draw=white, line width=0.4pt] (17.0398,2.6712) -- (17.1118,2.7432) -- (17.0398,2.8152) -- (16.9678,2.7432) -- cycle;
+\node[anchor=south west, font=\sffamily\fontsize{6.4}{7.5}\selectfont, text=pltBlue] at (11.2458,2.9772) {Fixed 5.25 s (0\% reach)};
+\draw[pltTeal, line width=1.4pt] (11.6052,4.2168) -- (15.1721,4.1146) -- (16.1649,3.7710);
+\filldraw[fill=pltTeal, draw=white, line width=0.45pt] (11.6052,4.2168) circle (0.080cm);
+\filldraw[fill=pltTeal, draw=white, line width=0.45pt] (15.1721,4.1146) circle (0.080cm);
+\filldraw[fill=pltTeal, draw=white, line width=0.45pt] (16.1649,3.7710) circle (0.080cm);
+\draw[pltBlue, line width=1.2pt] (13.9733,3.9727) -- (15.7457,4.2434) -- (16.3561,3.8528);
+\filldraw[fill=pltBlue, draw=white, line width=0.45pt] (13.8993,3.8987) rectangle (14.0473,4.0467);
+\filldraw[fill=pltBlue, draw=white, line width=0.45pt] (15.6717,4.1694) rectangle (15.8197,4.3174);
+\filldraw[fill=pltBlue, draw=white, line width=0.45pt] (16.2821,3.7788) rectangle (16.4301,3.9268);
+\draw[pltSlate, line width=1.15pt] (11.9424,4.3153) -- (15.3406,4.2471) -- (15.7457,3.7052) -- (17.0398,4.1085);
+\filldraw[fill=pltSlate, draw=white, line width=0.45pt] (11.9424,4.4073) -- (11.8574,4.2453) -- (12.0274,4.2453) -- cycle;
+\filldraw[fill=pltSlate, draw=white, line width=0.45pt] (15.3406,4.3391) -- (15.2556,4.1771) -- (15.4256,4.1771) -- cycle;
+\filldraw[fill=pltSlate, draw=white, line width=0.45pt] (15.7457,3.7972) -- (15.6607,3.6352) -- (15.8307,3.6352) -- cycle;
+\filldraw[fill=pltSlate, draw=white, line width=0.45pt] (17.0398,4.2005) -- (16.9548,4.0385) -- (17.1248,4.0385) -- cycle;
+\node[anchor=north, font=\sffamily\fontsize{6.2}{7.2}\selectfont, text=pltTeal] at (11.6052,4.0368) {(512, 6)};
+\draw[pltTeal!70, line width=0.4pt] (15.1321,4.0346) -- (15.0321,3.7386);
+\node[anchor=east, font=\sffamily\fontsize{6.2}{7.2}\selectfont, text=pltTeal] at (14.9921,3.7203) {(256, 3)};
+\node[anchor=north east, font=\sffamily\fontsize{6.2}{7.2}\selectfont, text=pltBlue] at (13.9133,3.8127) {(512, 8)};
+\draw[pltBlue!70, line width=0.4pt] (15.7857,4.3434) -- (16.0857,4.8028);
+\node[anchor=south, font=\sffamily\fontsize{6.2}{7.2}\selectfont, text=pltBlue] at (16.1057,4.8395) {(512, 10)};
+\draw[pltSlate!70, line width=0.4pt] (11.9724,4.4253) -- (12.2924,4.8395);
+\node[anchor=south, font=\sffamily\fontsize{6.2}{7.2}\selectfont, text=pltSlate] at (12.3624,4.8762) {(2048, 48)};
+\draw[pltSlate!70, line width=0.4pt] (15.3006,4.3571) -- (14.8606,4.8211);
+\node[anchor=south, font=\sffamily\fontsize{6.2}{7.2}\selectfont, text=pltSlate] at (14.8006,4.8578) {(1024, 24)};
+\draw[pltSlate!70, line width=0.4pt] (15.6957,3.6152) -- (15.5857,3.2799);
+\node[anchor=east, font=\sffamily\fontsize{6.1}{7.1}\selectfont, text=pltSlate] at (15.5457,3.2616) {(512, 10)};
+\node[anchor=south, font=\sffamily\fontsize{6.2}{7.2}\selectfont, text=pltSlate] at (16.9998,4.2885) {(512, 12)};
+\node[anchor=west, font=\sffamily\fontsize{6.4}{7.4}\bfseries\selectfont, text=pltInk] at (11.120,2.497) {State gate (0\% reach), $(n,k)$:};
+\draw[pltTeal, line width=1.35pt] (11.120,2.197) -- (11.560,2.197);
+\filldraw[fill=pltTeal, draw=white, line width=0.4pt] (11.340,2.197) circle (0.064cm);
+\node[anchor=west, font=\sffamily\fontsize{6.4}{7.4}\selectfont, text=pltInk] at (11.660,2.197) {1\% QBER};
+\draw[pltBlue, line width=1.15pt] (11.120,1.897) -- (11.560,1.897);
+\filldraw[fill=pltBlue, draw=white, line width=0.4pt] (11.280,1.837) rectangle (11.400,1.957);
+\node[anchor=west, font=\sffamily\fontsize{6.4}{7.4}\selectfont, text=pltInk] at (11.660,1.897) {2\% QBER};
+\draw[pltSlate, line width=1.1pt] (11.120,1.597) -- (11.560,1.597);
+\filldraw[fill=pltSlate, draw=white, line width=0.4pt] (11.340,1.669) -- (11.272,1.543) -- (11.408,1.543) -- cycle;
+\node[anchor=west, font=\sffamily\fontsize{6.4}{7.4}\selectfont, text=pltInk] at (11.660,1.597) {3\% QBER};
+\end{tikzpicture}%
+}%
